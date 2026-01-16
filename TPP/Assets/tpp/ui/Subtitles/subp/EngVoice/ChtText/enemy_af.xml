@@ -1,0 +1,4451 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SubpFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Entries>
+    <Entry Id="4527777" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="敵方裝甲車！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="6689780" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="狗屎！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="11121683" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="跟隨我！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="14842417" Priority="11" Flags="769" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="我聽不懂英文！放我走！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="17156713" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="沒事了，">
+          <Timing Start="0" End="67" />
+        </Line>
+        <Line Text="他們離開了！">
+          <Timing Start="89" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="22089677" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="十一點鐘方向！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="24837924" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="發現敵人！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="42247591" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="該死的！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="43607460" Priority="11" Flags="770" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="怎麼還沒到？">
+          <Timing Start="70" End="169" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="46477086" Priority="11" Flags="770" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="過來這裡！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="68020804" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="我沒事！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="71481800" Priority="11" Flags="770" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="你這懶惰的……">
+          <Timing Start="100" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="75162158" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="跟我來！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="80260845" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="我找到他了！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="86018610" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="加油啊，士兵！">
+          <Timing Start="0" End="90" />
+        </Line>
+        <Line Text="只是皮肉傷！">
+          <Timing Start="135" End="241" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="87494409" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="散開來！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="90414974" Priority="11" Flags="770" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="怎麼那麼慢……">
+          <Timing Start="100" End="196" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="97351826" Priority="11" Flags="770" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="檢查那裡">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="104663944" Priority="11" Flags="770" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="發生什麼事了，長官？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="112292758" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="敵人！">
+          <Timing Start="49" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="112702774" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="你還好嗎？！">
+          <Timing Start="80" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="133771341" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="你還好嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="143366771" Priority="11" Flags="770" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="慢死了……">
+          <Timing Start="54" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="152991372" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="收到！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="157527699" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="兩點鐘方向！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="163421536" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="敵人在上面！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="165579974" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="給我現身！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="167750641" Priority="11" Flags="770" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="沒問題">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="178547730" Priority="11" Flags="770" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="過去看看吧">
+          <Timing Start="0" End="78" />
+        </Line>
+        <Line Text="跟我走">
+          <Timing Start="138" End="194" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="179685849" Priority="11" Flags="770" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="收到">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="180523778" Priority="11" Flags="770" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="回去你們的崗位">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="189150170" Priority="11" Flags="770" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="我要出發了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="190968652" Priority="11" Flags="770" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="你去吧，我在這裡等你">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="199075001" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="別動！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="201066189" Priority="11" Flags="770" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="不等了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="205009993" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="我去確認！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="246781406" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="喂！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="252004642" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="安全了，都安全了！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="254738531" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="你沒事的">
+          <Timing Start="0" End="67" />
+        </Line>
+        <Line Text="你不會有事的！">
+          <Timing Start="133" End="225" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="259821706" Priority="11" Flags="770" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="謝謝Boss">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="293789092" Priority="11" Flags="770" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="快滾！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="294716299" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="等著！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="301548794" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="快──呃──快來啊！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="305357562" Priority="11" Flags="770" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="進去">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="311864893" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="十點鐘方向！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="328923879" Priority="11" Flags="770" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="不……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="334662238" Priority="11" Flags="769" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="幫個忙">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="337357161" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="兩點鐘方向！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="340324516" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="到他的側翼！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="361709373" Priority="11" Flags="770" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="安全了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="370467449" Priority="11" Flags="769" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="等等！">
+          <Timing Start="0" End="39" />
+        </Line>
+        <Line Text="別開槍！">
+          <Timing Start="53" End="142" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="376895054" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="分散開來！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="380142718" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="敵人！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="381381195" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="我去處理！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="398473713" Priority="11" Flags="770" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="走">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="425025065" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="你沒事吧？！">
+          <Timing Start="110" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="447378167" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="那是什麼東西？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="452322009" Priority="11" Flags="769" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="過來一下">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="464899638" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="十二點鐘方向！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="475365927" Priority="11" Flags="769" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="我聽不懂英文……對不起！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="478270765" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="不要開槍！">
+          <Timing Start="0" End="80" />
+        </Line>
+        <Line Text="我投降">
+          <Timing Start="91" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="480329871" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="找到人了沒？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="480513164" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="七點鐘方向！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="482181673" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="有敵人！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="484929551" Priority="11" Flags="770" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="喂！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="494793584" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="九點鐘方向！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="499448429" Priority="11" Flags="770" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="去查看那邊">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="512783168" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="喂……看看那邊">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="539985845" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="這邊！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="543469248" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="547033293" Priority="11" Flags="769" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="拜託，不要開槍……！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="553603281" Priority="11" Flags="770" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="這是我的榮幸，Boss">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="554542475" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="八點鐘方向！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="561367366" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="564204688" Priority="11" Flags="770" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="喂，午覺時間結束了！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="565063660" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="等著！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="567865322" Priority="11" Flags="770" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="快點起來吧">
+          <Timing Start="0" End="134" />
+        </Line>
+        <Line Text="你也知道規定啊，同志">
+          <Timing Start="205" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="577540728" Priority="11" Flags="770" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="到外面">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="583759826" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="這是什麼鬼東西？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="585629188" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="把人放了！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="591157312" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="三點鐘方向！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="600766300" Priority="11" Flags="770" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="這邊沒人">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="610553939" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="該死的！">
+          <Timing Start="0" End="50" />
+        </Line>
+        <Line Text="我中彈了！">
+          <Timing Start="120" End="235" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="610798990" Priority="11" Flags="770" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="快點">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="626648253" Priority="11" Flags="770" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="我的錯覺，沒東西">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="633356409" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="以我為準！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="652811031" Priority="11" Flags="770" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="收到">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="674068104" Priority="11" Flags="770" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="站起來！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="697974526" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="沒看到目標！">
+          <Timing Start="40" End="129" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="711109845" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="一點鐘方向！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="732577549" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="三點鐘方向！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="733747243" Priority="11" Flags="770" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="停">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="746044889" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="敵人來襲！所有人保持戒備！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="746468343" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="撐住，我來了！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="757746985" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="搞什麼……？！">
+          <Timing Start="0" End="78" />
+        </Line>
+        <Line Text="被攻擊了！">
+          <Timing Start="83" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="760305555" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="我去檢查看看！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="760546344" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="你在哪裡！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="769966738" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="躲在這啊！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="775505920" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="狗屎！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="780814052" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="敵人在左邊！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="783699963" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="上面！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="785610098" Priority="11" Flags="770" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="該死……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="790304596" Priority="11" Flags="770" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="怎麼了？">
+          <Timing Start="90" End="149" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="802649876" Priority="11" Flags="770" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="現在不是睡覺時間，長官">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="805947388" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="散開！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="831254227" Priority="11" Flags="770" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="他在哪裡……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="833474649" Priority="11" Flags="770" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="回去你的崗位">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="840355753" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="喂……看那邊">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="851488583" Priority="11" Flags="770" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="不等了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="861384458" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="別動！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="864255311" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="往前！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="881593684" Priority="11" Flags="770" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="你沒膽嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="881613182" Priority="11" Flags="770" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="等等">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="883259673" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="有線索嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="891563261" Priority="11" Flags="770" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="我會殺了那混蛋……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="895973385" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="坐下！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="909277126" Priority="11" Flags="770" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="返回你的崗位">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="922931082" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="喂，走這邊！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="932202896" Priority="11" Flags="770" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="發生什麼事了，軍官同志？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="963753360" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="那是什麼？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="965440214" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="兩點鐘方向！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="971254256" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="快滾！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="976419995" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="出來打啊！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="978045618" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="起來！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="988875915" Priority="11" Flags="770" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="好，交給你了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="995851837" Priority="11" Flags="770" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，那樣不太對……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="995913918" Priority="11" Flags="770" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="安全了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1008814323" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="重新整隊！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1013306680" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="你的目標是什麼？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1024385905" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="敵人在前方！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1029548608" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="別讓他脫逃！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1033209821" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="看到入侵者的蹤跡 保持警戒">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1035949709" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="注意！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1036202064" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="敵人在後方！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1043955618" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="你在哪裡？！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1053925191" Priority="11" Flags="770" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="謝謝你，Boss">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1059152751" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="別動！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1061410370" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="給我出來！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1073996785" Priority="11" Flags="770" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="不……不……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1086528904" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="前面！前面！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1091816271" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="快走開啊！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1098294839" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="包抄他！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1098388942" Priority="11" Flags="770" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="最好瞧一下，跟我來">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1100187193" Priority="11" Flags="770" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="等夠久了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1101828830" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="是哪個天殺的……？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1116728222" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="快──快來人啊！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1117207485" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="別開槍，">
+          <Timing Start="0" End="80" />
+        </Line>
+        <Line Text="不要開槍！">
+          <Timing Start="139" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1138747972" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="那邊是什麼東西？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1159191139" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="上面，上面！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1171224566" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="供出你的目的！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1175474221" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="小心！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1176347664" Priority="11" Flags="769" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="喂">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1177587062" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="知道了！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1188449216" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="是在耍我嗎？！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1190543807" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="什麼鬼？！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1198049384" Priority="11" Flags="770" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="等一下">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1208082481" Priority="11" Flags="770" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="快點">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1212276188" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="我要把氣球射下來，別動！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1213383959" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="喂！你還好嗎？！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1219626445" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="我還好！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1220942701" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="小心！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1224217501" Priority="11" Flags="770" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="你在吠個什麼勁啊？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1227612790" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="發現敵人！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1235886768" Priority="11" Flags="770" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="這是在搞什麼鬼？">
+          <Timing Start="69" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1237667079" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="有敵人！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1241793365" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="該死的！你在哪裡？！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1243260585" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="撤退啦！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1253713095" Priority="11" Flags="770" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="謝謝Boss">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1259765290" Priority="11" Flags="770" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="到外面">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1260579411" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="九點鐘方向！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1267317647" Priority="11" Flags="770" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="這樣不對啊，Boss！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1267876018" Priority="11" Flags="770" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="沒事了，這裡只有我跟你">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1271016075" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="追上去！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1278503231" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="十二點鐘方向！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1281040120" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="獵殺他！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1286738502" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="站住！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1305382424" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="敵人來襲！所有人保持警戒！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1322509950" Priority="11" Flags="770" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="出來">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1323294455" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="給我振作點！你聽到了沒有？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1326667641" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="趴下！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1349305292" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="整隊！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1355154193" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="還行嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1383792739" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="怎麼了？！">
+          <Timing Start="49" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1389036083" Priority="11" Flags="770" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="沒事，當我沒說">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1390249969" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="檢查彈藥！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1406323296" Priority="11" Flags="770" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="你聞到什麼了？小子">
+          <Timing Start="0" End="110" />
+        </Line>
+        <Line Text="怎麼了？">
+          <Timing Start="170" End="236" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1406748589" Priority="11" Flags="770" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="喂！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1408313510" Priority="11" Flags="770" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="剛才那個人已經離開了，長官">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1412478161" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="放了他！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1428421286" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="被攻擊了！大家保持戒備！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1449405669" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="發現敵人！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1450754192" Priority="11" Flags="770" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="收到">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1454840308" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="一點鐘方向！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1467288602" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="喂……你瞧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1471583545" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="六點鐘方向！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1478450493" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="六點鐘方向！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1482068131" Priority="11" Flags="770" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="嘿，">
+          <Timing Start="0" End="50" />
+        </Line>
+        <Line Text="這是什麼新把戲？">
+          <Timing Start="139" End="240" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1486437066" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="我去檢查！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1488703393" Priority="11" Flags="770" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="我要回去了 小心點">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1488996201" Priority="11" Flags="770" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="該死的……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1500656021" Priority="11" Flags="770" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="檢查一下吧，跟我走">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1503764962" Priority="11" Flags="770" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="不……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1503813874" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="一點鐘方向！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1520192145" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="進去裡面！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1531044606" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="等著！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1541418346" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="喂……你看">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1541924545" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="快！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1550236936" Priority="11" Flags="770" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="抱歉，軍官同志，可是，呃……">
+          <Timing Start="0" End="143" />
+        </Line>
+        <Line Text="請問您在做什麼？">
+          <Timing Start="188" End="287" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1554723840" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="敵方開火了！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1557998979" Priority="11" Flags="770" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="喂，午覺時間過了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1604030113" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="來我這裡！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1604517151" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="安全了！安全了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1619903130" Priority="11" Flags="769" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="別 別開槍……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1619983841" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="搜索完畢，搜索完畢">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1620243492" Priority="11" Flags="769" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="過來">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1628170876" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="你以為可以躲在他後面？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1629640348" Priority="11" Flags="770" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="長官，起來了！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1629986702" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="找到了！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1642890200" Priority="11" Flags="770" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="你在搞什麼東西？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1650709654" Priority="11" Flags="770" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="沒，這裡沒東西">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1652912969" Priority="11" Flags="770" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="怎麼會拖那麼久……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1661410193" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="整隊以我為準！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1661415796" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="快──快來人啊！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1667656146" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="抓到你了！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1673893197" Priority="11" Flags="770" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="就位！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1682221288" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="敵人在右邊！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1690585257" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="朝目標移動！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1695676188" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="不要擋路！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1695955232" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="坦克車！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1698479011" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="進去裡面！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1714004136" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="有狙擊手！">
+          <Timing Start="54" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1714224769" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="戰鬥直昇機來了！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1715670701" Priority="11" Flags="770" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="我準備好了，Boss">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1723895877" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="喂──是誰？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1734513423" Priority="11" Flags="770" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="進去">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1738131118" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="放了他，你這個孬種！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1743837485" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="你一定會後悔的！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1761388828" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="該死的！遭受攻擊！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1768026404" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="退後！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1777671662" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="跟在我旁邊！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1780588669" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="搜索區域！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1780643823" Priority="11" Flags="770" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="我當作沒看到吧，長官同志">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1796573588" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="喂──那邊那是誰？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1798075336" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="去死吧！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1810540001" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="去死吧！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1822356546" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="彈藥足夠嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1829015329" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="收到！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1836566644" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="向前推進！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1840059487" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="散開來！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1840273645" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="敵人的坦克！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1843596292" Priority="11" Flags="770" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="慢吞吞……">
+          <Timing Start="84" End="233" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1847468778" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="敵人！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1848860921" Priority="11" Flags="770" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="整隊！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1849531113" Priority="11" Flags="770" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="走">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1854078043" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="跟緊！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1855128060" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="快！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1868249321" Priority="11" Flags="770" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="謝謝你，Boss">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1878351425" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="裝甲車！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1878508011" Priority="11" Flags="770" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="盡量看吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1879870933" Priority="11" Flags="770" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="不要手下留情！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1882578671" Priority="11" Flags="770" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="整隊！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1896890919" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="這是什麼狗屁！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1915435392" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="停止射擊，停止射擊！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1918193792" Priority="11" Flags="770" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="時間到了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1920407130" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="該死！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1923481177" Priority="11" Flags="770" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="給我起來啊！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1927408792" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="該死的……">
+          <Timing Start="62" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1929632260" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="閉嘴，死傢伙">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1930261491" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="把人揪出來！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1932039021" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="搜索完畢！搜索完畢！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1940149273" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="八點鐘方向！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1963231110" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="殺了他！上啊！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1973176603" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="撤退！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1982268045" Priority="11" Flags="770" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="沒有">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1988340372" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="安全了！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1995405985" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="四點鐘方向！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1997486044" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="十點鐘方向！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2006717118" Priority="11" Flags="770" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="我過去看仔細一點">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2009929436" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="十一點鐘方向！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2014145737" Priority="11" Flags="770" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="走">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2014331149" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="敵方直昇機！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2017172027" Priority="11" Flags="770" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，你還好嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2024933414" Priority="11" Flags="770" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="我要回去崗位 保持戒備">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2026613184" Priority="11" Flags="770" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="我當作沒看到吧，長官">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2027996408" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="搜索完畢，搜索完畢！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2028020193" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="看到入侵者的蹤跡 全員戒備">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2036100174" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們遭受攻擊了！所有人保持戒備！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2044480633" Priority="11" Flags="770" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="他媽的給我起來！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2048107229" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="四點鐘方向！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2061407404" Priority="11" Flags="770" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="情勢掌握住了，長官">
+          <Timing Start="0" End="120" />
+        </Line>
+        <Line Text="您受傷了嗎？">
+          <Timing Start="163" End="236" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2066182272" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="好啦，好啦，我去看看">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2080512896" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="搞什麼鬼？！">
+          <Timing Start="85" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2092743152" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="該死的！">
+          <Timing Start="0" End="105" />
+        </Line>
+        <Line Text="手榴彈！">
+          <Timing Start="127" End="274" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2094810893" Priority="11" Flags="770" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="不可能……不可能……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2097131283" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="十點鐘方向！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2111508223" Priority="11" Flags="770" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="這邊我來">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2121598121" Priority="11" Flags="770" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="就位！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2125066291" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="十一點鐘方向！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2143985853" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="下面！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2161369914" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="知道了！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2164609654" Priority="11" Flags="770" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="收到">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2169875438" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="十點鐘方向！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2177379049" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="有敵人！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2177568179" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="什麼鬼東西！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2185961804" Priority="11" Flags="770" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="你去那邊看看">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2191276363" Priority="11" Flags="770" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="不等了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2200466127" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="收到！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2208275147" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="如果你有種的話，就出來打啊！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2223813729" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="小心！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2227719671" Priority="11" Flags="770" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，那應該不是……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2228525890" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="你在哪裡？！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2237823991" Priority="11" Flags="770" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="現在不是睡覺時間">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2248140912" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="搞什麼……？！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2250548094" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="收到！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2250836680" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="進去裡面！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2256819542" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="右邊，右邊！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2267226514" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="我去檢查一下！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2270157040" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="別動！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2274918860" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="七點鐘方向！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2277482610" Priority="11" Flags="770" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="剛才那個人已經離開了，長官">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2290688017" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="不！">
+          <Timing Start="0" End="50" />
+        </Line>
+        <Line Text="不！撐著點！">
+          <Timing Start="68" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2295425096" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="什麼也沒有">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2295892575" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="他在這裡！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2296843700" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="繞過去！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2301231057" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="我要真相！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2310576059" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="被攻擊了！">
+          <Timing Start="100" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2310856062" Priority="11" Flags="770" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="返回你的崗位">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2321304063" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="別躲了！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2325737728" Priority="11" Flags="770" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="給我他媽的起來啊！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2329189714" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="我來了，撐住啊！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2333052060" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="我很好！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2335276358" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="前進！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2336779806" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="喂，那個人是誰？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2342934638" Priority="11" Flags="770" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="沒事了 他走了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2344051472" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="別開槍！你贏了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2352000331" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="你躲在哪裡？！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2353069712" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="退後！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2360502586" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="發生什麼事了？！">
+          <Timing Start="130" End="191" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2361441076" Priority="11" Flags="770" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="安全了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2363656265" Priority="11" Flags="770" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="起床啦，寶貝！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2364145941" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="別想說謊！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2367664082" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="去死吧！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2368668079" Priority="11" Flags="770" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="抱歉，長官 可是，呃……請問您在做什麼？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2372647581" Priority="11" Flags="770" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="這是在開什麼玩笑？">
+          <Timing Start="118" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2380207696" Priority="11" Flags="770" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="去檢查那邊">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2389973361" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="喂──那是什麼人？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2393475909" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="快！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2400405108" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="發現入侵者的蹤跡 保持警戒">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2409458801" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="開始說啊！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2420639744" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="起來！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2426704763" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="喂！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2429011209" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="九點鐘方向！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2432564426" Priority="11" Flags="770" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="馬上過去">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2437226960" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="兩點鐘方向！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2454272725" Priority="11" Flags="769" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="我……我不想死……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2467833116" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="三點鐘方向！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2469758502" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="五點鐘方向！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2470486198" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="收到！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2471373360" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="安全了！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2474761181" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="敵人倒下了！">
+          <Timing Start="0" End="210" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2477168839" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="這邊！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2484113083" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="左！邊！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2485632597" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="怎樣？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2498717125" Priority="11" Flags="770" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="到外面">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2500130049" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="坐下！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2502572832" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="快啊！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2509848322" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="在這裡！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2511518015" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="好，我過去看看就是了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2532114259" Priority="11" Flags="770" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="我過去看看">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2537030583" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="不要亂動，我馬上把你救下來……！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2550069352" Priority="11" Flags="770" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="起來！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2558454561" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="敵人坦克！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2566818095" Priority="11" Flags="770" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="不等你了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2567626602" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="過來這裡！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2572609840" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="追上去！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2573183486" Priority="11" Flags="770" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="來啊，開槍啊">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2576656147" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="他媽的……！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2585536007" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="這裡什麼都沒有">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2587493204" Priority="11" Flags="769" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="這邊">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2589503269" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="收到！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2593737561" Priority="11" Flags="769" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="那 那是什麼意思？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2597756363" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="後面，後面！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2604930422" Priority="11" Flags="770" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="過來一下！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2632590252" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="坐下！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2648510740" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="六點鐘方向！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2650355608" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="該死！手榴彈！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2654727694" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="好啦，我過去看看">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2659264760" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="走啊，走啊！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2659730006" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="八點鐘方向！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2661550340" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="三點鐘方向！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2669648130" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2670123441" Priority="11" Flags="770" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="喂！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2673184275" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="小心！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2677508245" Priority="11" Flags="770" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="你看到什麼了嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2682458383" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="找到他了！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2689650785" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="狗屎！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2704184014" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="立刻趴下！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2715996651" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="什麼東西……？！有槍手！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2751402394" Priority="11" Flags="770" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="快把我殺了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2754316676" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="裝甲車！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2758452779" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="手榴彈！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2761592737" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="夠了！給我閉嘴！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2764941402" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="這裡！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2768324467" Priority="11" Flags="770" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="出來">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2792722449" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="撐住啊">
+          <Timing Start="0" End="100" />
+        </Line>
+        <Line Text="這點小傷殺不死你的，對不對？">
+          <Timing Start="119" End="307" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2800242288" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="安全了！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2812244599" Priority="11" Flags="770" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="喂，你聞到什麼了嗎？是什麼？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2815548840" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="出來啊！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2815741509" Priority="11" Flags="770" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="我去確認一下">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2821326823" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="誰過來一下？一個人就行了！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2833016331" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="喂！把我放下去！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2834597291" Priority="11" Flags="770" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="走開！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2840053768" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="等等，別開槍！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2857003290" Priority="11" Flags="770" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="他遲到了……">
+          <Timing Start="79" End="149" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2859292139" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="上了！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2863851698" Priority="11" Flags="770" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="沒事">
+          <Timing Start="0" End="55" />
+        </Line>
+        <Line Text="我大概眼花了">
+          <Timing Start="72" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2864750602" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="快啊！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2871292264" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="走啊！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2890873622" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="起來！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2904952955" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="敵人在下面！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2927226771" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="敵人！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2937025875" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="看上面！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2945070754" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="下面，下面！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2956111904" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="六點鐘方向！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2962451820" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="停止射擊，停止射擊！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2970500953" Priority="11" Flags="770" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="沒發現">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2973433916" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="快現身！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2982118783" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="我過去看看！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2987192740" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="狙擊手！">
+          <Timing Start="75" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2987513515" Priority="11" Flags="770" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="給我起來啊……">
+          <Timing Start="124" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2991035470" Priority="11" Flags="770" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="出來">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2991506891" Priority="11" Flags="770" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="等等">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2992825332" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="快點說！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2998165231" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="快追上去！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2998580949" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="放了他！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3012052545" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="我去確認！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3013164621" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="這裡沒東西">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3025610350" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="往前推進！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3042368380" Priority="11" Flags="770" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="安全了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3045181802" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="搞什麼……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3053951890" Priority="11" Flags="770" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="我去看一下">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3055855950" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="快出來！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3072106181" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="你彈匣還夠嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3092204572" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="小心！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3093562947" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="把他解決掉！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3099287757" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="發現敵人！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3104115377" Priority="11" Flags="770" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="我過去看看">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3104553152" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="我要真相！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3109373949" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="過來這裡！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3115057941" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="有敵人！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3118525003" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="他完蛋了！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3119878660" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="躲在這啊！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3126915553" Priority="11" Flags="770" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="怎麼啦？小子">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3128693997" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="快啊！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3133627513" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="夠了，立刻出來！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3147504700" Priority="11" Flags="770" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="噓！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3159961230" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="小心手榴彈！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3167819302" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="敵人倒下了！">
+          <Timing Start="0" End="135" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3168118095" Priority="11" Flags="770" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="這裡！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3178410910" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="在前面！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3181778557" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="在後方！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3183387942" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="知道了！我去確認！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3192827572" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="七點鐘方向！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3193896487" Priority="11" Flags="770" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="放輕鬆，敵人走了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3238281448" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="後面！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3250230303" Priority="11" Flags="770" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="我要走了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3250618407" Priority="11" Flags="770" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="進去">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3258606316" Priority="11" Flags="770" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="同志，起床了！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3272734302" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="給我說！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3279130053" Priority="11" Flags="770" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="快點">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3281795488" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="包抄他！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3287620752" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="敵人！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3296633274" Priority="11" Flags="770" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="到外面">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3300694446" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="七點鐘方向！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3317130635" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="安全了！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3348524462" Priority="11" Flags="770" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss……？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3350593785" Priority="11" Flags="770" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="沒問題">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3350618835" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="快啊！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3351332243" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="加油，撐住啊！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3351846561" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="狗娘養的……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3373593136" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="別想說謊！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3378979849" Priority="11" Flags="770" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="喂，快起床！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3381988959" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="供出你的任務！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3402286098" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="跟我走！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3403164300" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="左邊，左邊！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3405976615" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="敵人的戰鬥直昇機！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3406390205" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="該死的！是誘靶？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3408710585" Priority="11" Flags="770" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="給我起來啊！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3411661685" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="一點鐘方向！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3415218672" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="別跟丟！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3424454453" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="等著！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3440709790" Priority="11" Flags="769" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="喂">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3442516650" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="五點鐘方向！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3444436139" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="衝啊，衝啊！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3452310833" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="停止射擊，停止射擊！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3454006104" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="醫……醫生馬上就來了！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3471131853" Priority="11" Flags="770" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，很抱歉，可是……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3490475320" Priority="11" Flags="770" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="這裡沒有別人">
+          <Timing Start="0" End="106" />
+        </Line>
+        <Line Text="你安全了，老兄">
+          <Timing Start="122" End="206" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3520036376" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="十二點鐘方向！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3524638749" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="喂！來人啊！救我！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3530351625" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3539956230" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="狗屎！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3543486054" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="有狙擊手啊！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3546691284" Priority="11" Flags="770" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="噓！噓！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3546880561" Priority="11" Flags="769" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="喂">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3563149513" Priority="11" Flags="770" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="我要回去崗位 保持警戒">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3564905136" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="別動！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3572915842" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="他躲在哪裡？！">
+          <Timing Start="49" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3575488455" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="知道啦，我去看看">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3579624534" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="看來有人來過這裡 保持警覺">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3582767493" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="你會後悔的！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3582788754" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="搜索完畢，搜索完畢">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3583572571" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="敵人倒下了！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3589049110" Priority="11" Flags="770" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="喂，">
+          <Timing Start="0" End="33" />
+        </Line>
+        <Line Text="怎麼啦？">
+          <Timing Start="46" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3590657254" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="我還行！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3597720796" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="說！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3610640540" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="進去裡面！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3613082701" Priority="11" Flags="769" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="我不懂英文……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3615405240" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="啊──！手榴彈！">
+          <Timing Start="40" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3619361929" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="看下面！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3632128384" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="放了他！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3634529362" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="你看……">
+          <Timing Start="0" End="55" />
+        </Line>
+        <Line Text="你覺得那是什麼？">
+          <Timing Start="83" End="162" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3635505821" Priority="11" Flags="770" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="快來幫我！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3643540348" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="八點鐘方向！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3657776203" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="只是該死的人偶！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3659341512" Priority="11" Flags="770" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="有看到什麼人嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3664960329" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="阻止他！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3674506096" Priority="11" Flags="770" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="怎麼還沒有來？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3682184853" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="發現坦克車！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3695279244" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="敵人倒下了！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3695764558" Priority="11" Flags="770" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="指導幾招吧，Boss">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3698443338" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="狗屎！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3707161209" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="地毯式搜索！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3713131835" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="閉上你的嘴！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3717112322" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="該死的，快來救我啊！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3720688584" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="去把人找出來！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3722717510" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="手榴彈！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3727649549" Priority="11" Flags="770" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="振作點啊，Boss！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3732760806" Priority="11" Flags="770" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="要過去了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3734145065" Priority="11" Flags="770" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="喂，">
+          <Timing Start="0" End="51" />
+        </Line>
+        <Line Text="瑜珈教室在隔壁">
+          <Timing Start="97" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3735979097" Priority="11" Flags="770" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="怎麼會……">
+          <Timing Start="75" End="175" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3744930078" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="別讓他逃了！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3756841382" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="快追上去！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3766477721" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="喂！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3772113283" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="趴下！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3774738594" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="有人在耍我們！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3777504067" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="坐下！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3778931981" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="還好嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3785107844" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="你躲在哪裡？！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3794905210" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="小心手榴彈！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3806339920" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="正前方！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3816237809" Priority="11" Flags="770" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="拜託……快起來！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3823105652" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="你沒事吧？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3831566351" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="向前衝！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3832446245" Priority="11" Flags="770" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="快點">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3833503726" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="搞什麼……？！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3836612429" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="你想死嗎？！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3850381564" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="四點鐘方向！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3852472873" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="眼睛睜大！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3857906403" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="安全了，安全了！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3870627387" Priority="11" Flags="770" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="走">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3877967506" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="呃？手榴彈！">
+          <Timing Start="113" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3884972247" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="十二點鐘方向！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3896480876" Priority="11" Flags="770" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="起來！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3901022226" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="發現裝甲車！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3907337043" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="停止射擊！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3930646695" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="喂！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3936465021" Priority="11" Flags="770" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="起來！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3945522334" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="十一點鐘方向！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3948479170" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="被攻擊了！">
+          <Timing Start="57" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3949294318" Priority="11" Flags="770" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="老兄……起床了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3955525798" Priority="11" Flags="770" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="這邊讓我來">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3961465044" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="四點鐘方向！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3962866406" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="去死吧！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3974083602" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="注意！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3986718609" Priority="11" Flags="770" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="最好去看看，走吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3991114419" Priority="11" Flags="769" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="喂">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3992414563" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="戰鬥直昇機！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3993178274" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="站住！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3994112173" Priority="11" Flags="770" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="要下手就快啊">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3994465140" Priority="11" Flags="770" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="喂，醒醒啊！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3998781142" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="安全了！安全了！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4008810008" Priority="11" Flags="770" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="快點起來吧&#xD;&#xA;你也知道規定啊，長官">
+          <Timing Start="83" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4009563879" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="五點鐘方向！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4015738381" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="右邊！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4016343004" Priority="11" Flags="770" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="喂！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4023556189" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="左邊！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4037791606" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="別讓他逃了！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4054167625" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="快！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4060009476" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="趴下！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4061812377" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="右！邊！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4062986818" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="在這邊！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4065697834" Priority="11" Flags="770" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="我搜尋這邊">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4068459926" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="五點鐘方向！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4081965589" Priority="11" Flags="770" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="進去">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4084782120" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="呃──喂！">
+          <Timing Start="0" End="40" />
+        </Line>
+        <Line Text="你沒事吧？！">
+          <Timing Start="59" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4088835291" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="抓到他！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4089041341" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="什麼東西？！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4090284732" Priority="11" Flags="770" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="我是不是來得不是時候？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4092972984" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="九點鐘方向！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4093269921" Priority="11" Flags="770" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="我要回去了 保持警戒">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4094510982" Priority="11" Flags="770" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="交給你了，老兄">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4102704038" Priority="11" Flags="770" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="出來">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4118962552" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="搞什麼──？！">
+          <Timing Start="0" End="69" />
+        </Line>
+        <Line Text="有人被擊中了！">
+          <Timing Start="83" End="176" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4122471420" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="站住！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4131375078" Priority="11" Flags="770" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="起來">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4135185674" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="看到人了嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4136821199" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="快──快來人啊！">
+          <Timing Start="30" End="126" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4137861573" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="喂，快點閉嘴！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4144958121" Priority="11" Flags="770" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="情勢掌握住了，軍官同志">
+          <Timing Start="0" End="127" />
+        </Line>
+        <Line Text="您受傷了嗎？">
+          <Timing Start="168" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4149637429" Priority="11" Flags="770" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="發生什麼事了嗎……？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4150052661" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="抓到你了！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4171152230" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="你那麼想死啊？！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4173238197" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="來我這裡！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4179444755" Priority="11" Flags="770" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="該起床啦，寶貝">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4194228817" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="沒事，別擔心">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4221300969" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="該死的！敵方火力！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4248778182" Priority="11" Flags="771" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="你的目標是什麼？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4256410667" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="喂！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4266009200" Priority="11" Flags="771" CharacterId="4" AdditionalLength="0">
+      <Lines>
+        <Line Text="我看到了！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4273530691" Priority="11" Flags="771" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text="喂！誰快把我放下去！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4274593324" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="檢查彈藥！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4285938812" Priority="11" Flags="771" CharacterId="3" AdditionalLength="0">
+      <Lines>
+        <Line Text="搞什麼……？！">
+          <Timing Start="0" End="56" />
+        </Line>
+        <Line Text="狙擊手！">
+          <Timing Start="89" End="222" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4292356817" Priority="11" Flags="770" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="沒有">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+  </Entries>
+</SubpFile>

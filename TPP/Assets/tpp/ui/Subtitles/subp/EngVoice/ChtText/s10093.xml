@@ -1,0 +1,466 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SubpFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Entries>
+    <Entry Id="45206690" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="敵方的回收直昇機就快到了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="122079323" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們避免了最糟的狀況">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="160011827" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="順利回收所有目標">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="207281257" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="還有另一件事，Boss">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="250003277" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="敵方回收直昇機即將到達">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="253398452" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="資料被裝在2個貨櫃中，&#xD;&#xA;藏在洋房西南方的叢林裡">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="350351896" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="目標是2個貨櫃">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="384699312" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="上頭蓋著草木掩護">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="428754994" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們會提醒你直昇機到達的預測時間">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="454839093" Priority="6" Flags="512" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="森林可以察覺敵人的動靜">
+          <Timing Start="0" End="384" />
+        </Line>
+        <Line Text="你">
+          <Timing Start="459" End="543" />
+        </Line>
+        <Line Text="也一樣">
+          <Timing Start="591" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="769513725" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="目標還剩1個">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="803576788" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="防衛那一帶的是&lt;I=R=零風險保安|ZRS&gt;">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="837184218" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="使用富爾頓回收裝置&#xD;&#xA;回收貨櫃">
+          <Timing Start="0" End="326" />
+        </Line>
+        <Line Text="但要注意，">
+          <Timing Start="337" End="423" />
+        </Line>
+        <Line Text="回收時發出的噪音可能會吸引敵人注意，&#xD;&#xA;需先確認周遭狀況">
+          <Timing Start="438" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="883933814" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="雖然總會有那麼一天， ">
+          <Timing Start="0" End="127" />
+        </Line>
+        <Line Text="但不是現在">
+          <Timing Start="160" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="938117757" Priority="6" Flags="512" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="感受樹根">
+          <Timing Start="0" End="183" />
+        </Line>
+        <Line Text="和枝葉，">
+          <Timing Start="277" End="398" />
+        </Line>
+        <Line Text="與森林合一">
+          <Timing Start="493" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1034377931" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="那些私人武力的士兵不知道貨櫃裡裝著什麼">
+          <Timing Start="0" End="300" />
+        </Line>
+        <Line Text="他們嚴格遵守&lt;I=R=按需知密|need-to-know&gt;原則">
+          <Timing Start="317" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1069853619" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="叢林的能見度很差">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1106337623" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，">
+          <Timing Start="0" End="47" />
+        </Line>
+        <Line Text="譯碼者的研究資料被偷了">
+          <Timing Start="60" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1150064681" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="別漏掉了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1154642366" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們需要貨物用的富爾頓回收裝置&#xD;&#xA;來回收那2個貨櫃">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1207743955" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="那是目標貨櫃……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1221076425" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="那就是目標貨櫃">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1282545476" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="裡面放著譯碼者的研究資料">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1298739969" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="搶在敵人之前回收貨櫃！&#xD;&#xA;我們會倒數預測敵方直昇機的到達時間">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1378435808" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="而他們的雇主則是XOF">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1505747737" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="是守衛……">
+          <Timing Start="0" End="70" />
+        </Line>
+        <Line Text="他們肯定知道貨櫃的位置">
+          <Timing Start="86" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1965305655" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="看樣子目標在較開闊的地方">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1988260998" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="立刻回收目標！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2160590553" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="這裡應該會有警備計畫書，&#xD;&#xA;上頭肯定記載了貨櫃的位置">
+          <Timing Start="0" End="367" />
+        </Line>
+        <Line Text="你有看到類似指揮中心的建築物嗎？">
+          <Timing Start="403" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2191617055" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="如果要繼續執行任務，&#xD;&#xA;你必須離開貨櫃">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2228102113" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，倒數至0的時候，Cipher就贏了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2255291435" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，時間不多，動作快！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2273948378" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="用你的iDROID&#xD;&#xA;下令「開發」與「補給」">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2347828585" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="如果敵方直昇機回收了貨櫃，&#xD;&#xA;那些研究資料就會落入Cipher手中">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2438830220" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=零風險保安|ZRS&gt;在叢林裡嚴陣以待">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2542519451" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="小心點。你隨時都有可能遇到敵人">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2680802067" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="仔細觀察他們的配置，設法順利通過">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2684985187" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，">
+          <Timing Start="0" End="63" />
+        </Line>
+        <Line Text="目標周遭似乎受到嚴密的警戒">
+          <Timing Start="84" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2695031557" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="他們會找你">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2890951758" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="到時候一切努力都白費了，千萬別讓那種事情發生">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3004142193" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="如果現在攻擊XOF，&#xD;&#xA;就等於是向Cipher宣戰">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3141903477" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="還有另一個目標">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3304308590" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，">
+          <Timing Start="0" End="53" />
+        </Line>
+        <Line Text="目標周遭似乎受到嚴密的警戒">
+          <Timing Start="76" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3380770217" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="找出貨櫃並加以回收">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3462228086" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="你不能向XOF的直昇機開火">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3529333335" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="貨櫃具有跟坦克一樣的強度">
+          <Timing Start="0" End="182" />
+        </Line>
+        <Line Text="幾顆子彈不會造成太大的傷害，&#xD;&#xA;但無法承受爆炸">
+          <Timing Start="199" End="548" />
+        </Line>
+        <Line Text="一定要「小心輕放」">
+          <Timing Start="580" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3565770299" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="那就是其中一個目標貨櫃">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3625425361" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="如果可以從他們口中逼問消息……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3759749746" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，">
+          <Timing Start="0" End="63" />
+        </Line>
+        <Line Text="我們的警戒雷達偵測到敵方直昇機了">
+          <Timing Start="89" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3761131649" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="一定要阻止這種情況發生">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3768130507" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="你必須在他們到達前，&#xD;&#xA;找出並奪回那2個貨櫃">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3810952382" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們的警戒雷達還沒&#xD;&#xA;偵測到敵方的直昇機">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3825792565" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="但他們遲早會到達這裡">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3930527368" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="順利回收所有目標">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3940019463" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="目標是2個貨櫃&#xD;&#xA;需在沒有損傷的狀態下回收">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3941289280" Priority="6" Flags="512" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=蛇|Tl'iish&gt;啊">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4041393969" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="敵人已發現目標消失">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4054514310" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，我們的警戒雷達&#xD;&#xA;偵測到敵方直昇機了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4233567744" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="敵人已發現目標消失">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+  </Entries>
+</SubpFile>

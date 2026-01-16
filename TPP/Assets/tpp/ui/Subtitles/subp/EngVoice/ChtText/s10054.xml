@@ -1,0 +1,522 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SubpFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Entries>
+    <Entry Id="8480559" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="趕快離開那個地方！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="38536847" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="是蘇聯軍的戰鬥直昇機">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="51835943" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，每一台車都是待宰的小豬撲滿盡量排除它們">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="142212201" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="排除敵方的戰鬥車輛，越多越好">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="166827197" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，反政府游擊隊正陷入苦戰">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="451039941" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="排除坦克了，光是想到報酬可能增加多少……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="456378483" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="從地圖確認目標的位置">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="550358678" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="也就是除非他們喊停，否則任務都將繼續下去">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="555141925" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss……你簡直像被附身了一樣！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="648164291" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="反政府游擊隊目前似乎也佔上風">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="649541916" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，盡量排除敵方的戰鬥車輛，越多越好">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="711891967" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="該死，蘇聯軍又有增援了！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="770317802" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，還可以繼續下去嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="802089906" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="在iDROID上確認目標的位置">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="911906057" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="作戰已經結束">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="925687742" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="應該能替我們加薪吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1112675343" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，了不起">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1225047813" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="很好，讓自己青史留名吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1242401351" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，反政府游擊隊的攻勢已經結束">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1307444868" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="就這樣繼續下去吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1334934591" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="坦克和&lt;I=R=戰鬥直昇機|gunship&gt;！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1337652473" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="在iDROID上確認預測路徑吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1337691697" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="看來剛剛做過頭，蘇聯軍不爽了……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1380294651" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，游擊隊作戰已經結束">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1410024559" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="另外，如果在限制時間內沒有排除任何一輛車，任務便算失敗">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1447537958" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="不過任務已經達成，若你想就此離開也無所謂">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1492015525" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="但是，">
+          <Timing Start="0" End="61" />
+        </Line>
+        <Line Text="如果連一台都無法排除，任務就會失敗">
+          <Timing Start="98" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1578499355" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="趕快排除目標">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1659920678" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="本次任務內容，">
+          <Timing Start="0" End="100" />
+        </Line>
+        <Line Text="是成為反政府游擊隊作戰時的&lt;I=R=後援|backup&gt;">
+          <Timing Start="123" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1704019190" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="他們的增援速度根本趕不上你">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1817312147" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="是&lt;I=R=戰鬥直昇機|gunship&gt;！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1958092286" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，你太厲害了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1985614391" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="游擊隊作戰成功，他們獲勝了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2126434505" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="這個步調不錯">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2130224948" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="你也撤退吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2225873288" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="真厲害啊，&lt;I=R=史內克|Snake&gt;">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2252239629" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="雖然游擊隊的攻勢還沒結束，但我們的任務告一段落了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2309509816" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="不論做什麼都不會得到報酬">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2323502021" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="目標是排除蘇聯軍的戰鬥車輛">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2328727788" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="要除掉它嗎？報酬很豐厚喔">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2402883857" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="能多排除一台是一台">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2423198194" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="反政府游擊隊的攻勢即將結束">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2465836542" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="他們的目標是你">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2480801002" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="隨你囉，Boss">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2500699650" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="除掉&lt;I=R=戰鬥直昇機|gunship&gt;了">
+          <Timing Start="0" End="150" />
+        </Line>
+        <Line Text="之後的報酬應該很值得期待">
+          <Timing Start="176" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2532753661" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="多加注意剩餘的時間">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2723846865" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們這次的任務，">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="是成為反政府游擊隊的作戰&lt;I=R=後援|backup&gt;" />
+      </Lines>
+    </Entry>
+    <Entry Id="2725019972" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，現在還有時間">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2749884113" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="在反政府游擊隊的攻勢結束之前，&#xD;&#xA;盡可能地排除敵方戰鬥車輛">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2762190004" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="趕快離開那裡">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2809332546" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="趕快離開&lt;I=R=交戰區|hot zone&gt;">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2852926788" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="任務已經完成">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2990061896" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="在時間內盡量多賺一些吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3022954867" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="有其他目標正在靠近">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3144941639" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="是目標之一，蘇聯軍坦克">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3226441379" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，怎麼搞的？居然連一台都沒有排除">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3268476393" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，放手去大幹一場吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3324255369" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，時限到了！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3572926398" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="至於報酬嘛，">
+          <Timing Start="0" End="101" />
+        </Line>
+        <Line Text="排除車輛數越多，我們的酬勞就越豐厚">
+          <Timing Start="130" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3602646649" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="現在盡快脫離&lt;I=R=交戰區|hot zone&gt;">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3638818691" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="已經排除了不少目標">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3650995189" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="與其毀掉那些，乾脆用富爾頓回收給母基地使用吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3674119852" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="這樣下去的話任務會失敗">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3715645303" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="一旦你發現增援，他們的位置也會標記在iDROID上">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3763886165" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3814567959" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="要是把他們排除，肯定能提高我們的報酬">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3947727811" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="已經知道敵人車輛的藏匿地點了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4097685396" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，那些蘇聯軍對反政府游擊隊也是威脅">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4185863962" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="太好了，Boss！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4220505948" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="每排除一台，報酬就會增加">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4249663930" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="已經排除所有目標">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4254592545" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們的報酬和排除的車輛數成正比">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+  </Entries>
+</SubpFile>

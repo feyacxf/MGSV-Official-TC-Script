@@ -1,0 +1,252 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SubpFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Entries>
+    <Entry Id="223913383" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="3名蘇聯軍指揮官中，有2名已經排除">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="419690998" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="你也可以在他們會合之前將他們各個擊破">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="431177894" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="那是瓦克‧辛德屯駐地小隊的指揮官">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="841488408" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="小心一點，他周遭的警備應該比較森嚴">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="844334571" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="那裡就是會議地點">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="920710777" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="已經回收第1個目標&#xD;&#xA;就是這樣，剩下的2個也拜託了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1020157148" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="用任何手段都行">
+          <Timing Start="0" End="160" />
+        </Line>
+        <Line Text="拜託你了，Boss">
+          <Timing Start="236" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1047076032" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="他驚人的迅雷戰術，讓游擊隊對他畏懼萬分">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1204532560" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="聽好，目標是3名蘇聯軍指揮官">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1335960528" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="目標全是指揮官，&#xD;&#xA;身邊都有護衛">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1453540186" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="他們似乎計畫在這裡會面">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1543345984" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="要在他們會面之前各個擊破，&#xD;&#xA;還是之後再一網打盡">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1582082359" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=威亞洛村|Da Wialo Kallai&gt;駐紮部隊的指揮官似乎是中隊長">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1677640744" Priority="29" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="要靠近的時候，必須比往常更加注意">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1708671036" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="只要攻擊會議地點，&#xD;&#xA;就能把3名目標一網打盡">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1988600905" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="該怎麼做，就交給你判斷">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2154885707" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="要是目標回到據點，接下來就會很麻煩">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2170640311" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="但隨著護衛人數增加，&#xD;&#xA;也會越來越難接近，自己小心">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2463062025" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="我已經把3個人的預測行動路線傳到你的iDROID">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2759519534" Priority="29" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="視野遼闊，是個對警備方有利的地形……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2808595010" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="那是以&lt;I=R=夏戈村|Da Shago Kallai&gt;為據點的小隊隊長">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2932052829" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="視界開闊，是個對警備方有利的地形……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2942966975" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="3名蘇聯軍部隊的指揮官將在&lt;I=R=威亞洛村|Da Wialo Kallai&gt;會合">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2997023780" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="要達成任務可不簡單，&#xD;&#xA;一定要十分小心">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3028660898" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="任務內容是要把3個人全部排除">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3077704693" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="確認一下吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3142640508" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="其中之一已經順利排除，">
+          <Timing Start="0" End="161" />
+        </Line>
+        <Line Text="還剩下2個">
+          <Timing Start="182" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3288228622" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="最好在那之前就把他們排除掉">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3624854448" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="好像是他把另外兩個人叫來的">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3663426379" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="目標確認死亡">
+          <Timing Start="0" End="129" />
+        </Line>
+        <Line Text="剩下的2個也拜託了">
+          <Timing Start="162" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3968932442" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="我已經把各目標的預測行動路線和&#xD;&#xA;會面地點的位置傳到你的iDROID">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4068825428" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="要靠近的時候，必須比往常更加注意">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4208754304" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="只剩下1個人，行動時一定要謹慎">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4249624315" Priority="29" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="根據情報指出，這裡就是目標們開會的地點">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+  </Entries>
+</SubpFile>

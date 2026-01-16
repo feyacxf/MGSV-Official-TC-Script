@@ -1,0 +1,478 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SubpFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Entries>
+    <Entry Id="22724133" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="他們打算把她帶去哪裡……？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="181970891" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="了不起，Boss">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="187885016" Priority="29" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="那裡好像是士兵們的休息處">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="343812169" Priority="29" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="目標就是被移送去那棟建築物">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="349050795" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="目標不在那裡？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="373118039" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="確定她是不是目標">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="379276597" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，已經回收所有目標">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="546527395" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="他在取得醫學學位之後，&#xD;&#xA;便到納米比亞工作">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="611277825" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="他們會把目標移到哪裡呢？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="635045193" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="既拚命又認真，">
+          <Timing Start="0" End="422" />
+        </Line>
+        <Line Text="專攻的範圍也很廣，能力十分值得期待">
+          <Timing Start="448" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="655203920" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="趕快回收2名目標">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="679488024" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="回收剩下的目標">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="721928476" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="要靠近非常困難">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="824457498" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="那傢伙說不定是目標……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="888952825" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="要回收的目標還有1人">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1010353680" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="離開那個地方">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1100418792" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="那是目標被囚禁的帳篷">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1223231973" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="最好從遠處&#xD;&#xA;除掉負責看守的人">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1310749897" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="另外，這次的&lt;I=R=委託人|client&gt;是她隸屬的NGO">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1370536043" Priority="29" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="其中一個目標被移送到那裡了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1417982669" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="救出被關在恩根巴工業區西南方哨站的2名俘虜">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1441381318" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="雖然已經來了一段時間，但我們對她所知有限">
+          <Timing Start="0" End="269" />
+        </Line>
+        <Line Text="還不清楚她有什麼能耐">
+          <Timing Start="299" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1750414373" Priority="29" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="威脅等級應該相對很低……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1790301744" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="厲害現在設法脫身吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1816745472" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="拜託你囉">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1823887977" Priority="29" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="目標就囚禁在這座帳篷裡">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2006794227" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，你看！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2219384948" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="那是目標之一">
+          <Timing Start="0" End="128" />
+        </Line>
+        <Line Text="是美國醫療器材製造商的技術人員">
+          <Timing Start="149" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2420130849" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="那是男性目標嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2526399831" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="視野還真好啊……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2535959649" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="在這種狀況下竟然也能救出2名俘虜">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2603577676" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="雖然不知道他為什麼會被派到這種戰亂地帶，">
+          <Timing Start="0" End="284" />
+        </Line>
+        <Line Text="但只要遊說他加入，&#xD;&#xA;對&lt;I=R=鑽石犬|Diamond Dogs&gt;會是一大助力">
+          <Timing Start="311" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2614148636" Priority="29" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="原本似乎是研究者們的住宿設施">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2649581587" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="你看得到長相嗎？">
+          <Timing Start="0" End="100" />
+        </Line>
+        <Line Text="確定是不是目標">
+          <Timing Start="157" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2679077958" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="那名俘虜……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2698143757" Priority="29" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="在駐紮地的正中央啊……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2782425743" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="但他逃不掉，會被殺的">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2837805008" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="不要大意了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2862533426" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，趕快進行回收">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2905618241" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="可以在iDROID上確認他們的位置">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2973295344" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="這次的目標是救出2名目標">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2986607447" Priority="29" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="那是目標被囚禁的帳篷">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3088836672" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="他似乎自行脫逃……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3114049652" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="要不要逼問敵方士兵？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3159076299" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="那是目標">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3190483111" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="那支分隊來自&lt;I=R=蛇口|Munoko ya Nioka&gt;屯駐地">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3215811529" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="你看看帳篷周遭，&#xD;&#xA;可以躲的地方不多">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3217352736" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="那是目標嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3254272421" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="趕快回收他">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3278063756" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="目標是平民，一男一女">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3314779083" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="仔細看看他的長相">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3391640267" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="別放棄，就快成功了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3398086474" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=贊助者|sponsor&gt;似乎是那個男人任職的企業">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3456391859" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="目的是救出2位目標">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3548341504" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="只要回收他們，我們應該可以問出什麼 &#xD;&#xA;第一手情報，搞清楚裡面到底有什麼名堂">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3577081091" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="你必須確認她的長相">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3604351912" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="也許移送到其他地方了……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3620994140" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="趕快回收！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3772697641" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，">
+          <Timing Start="0" End="67" />
+        </Line>
+        <Line Text="敵方分隊似乎正要前往PF哨站">
+          <Timing Start="74" End="330" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3779975116" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，動作快，事情會變得很麻煩">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3892841267" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="他們似乎是為了調查傳染病，&#xD;&#xA;派遣到這裡的專家">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4003560903" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="最好的是他仍單身，&#xD;&#xA;並且在考慮換工作">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4012340612" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="相當頻繁地進出那個&lt;I=R=惡魔之家|Nzo ya Badiabulu&gt;">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4028311574" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="有俘虜逃走了嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4257856656" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="她是醫療NGO的志工，&#xD;&#xA;也是男性目標的&lt;I=R=支援者|support&gt;">
+          <Timing Start="1" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+  </Entries>
+</SubpFile>

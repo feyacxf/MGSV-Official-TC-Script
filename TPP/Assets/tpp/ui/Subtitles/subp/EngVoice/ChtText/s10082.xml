@@ -1,0 +1,115 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SubpFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Entries>
+    <Entry Id="6927030" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="當然，這樣敵人就會知道你的出現">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="265489656" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="理想狀況是一次摧毀全部">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="289463362" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="看是要破壞還是回收，">
+          <Timing Start="0" End="177" />
+        </Line>
+        <Line Text="都由你來決定">
+          <Timing Start="213" End="317" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="923278340" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="小心處理這次委託">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1063873213" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="炸彈很適合用來摧毀步行機甲">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1809755007" Priority="30" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="蘇聯軍開發的二足步行兵器">
+          <Timing Start="0" End="346" />
+        </Line>
+        <Line Text="它們被設計為能在野外地形快速移動">
+          <Timing Start="374" End="692" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1830370744" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，">
+          <Timing Start="0" End="59" />
+        </Line>
+        <Line Text="這項委託來自MPLA──&#xD;&#xA;安哥拉人民解放運動">
+          <Timing Start="98" End="641" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2523086675" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="這樣只會讓事情複雜化">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3055875269" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="或許我們可以藉由這次機會&#xD;&#xA;更加逼近步行機甲的供應來源──">
+          <Timing Start="0" End="295" />
+        </Line>
+        <Line Text="Cipher">
+          <Timing Start="296" End="365" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3363099272" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="你的任務是排除它們">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3430421738" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="吉塔地村遺址的私人武力最近獲得了步行機甲">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3470939579" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="祝你好運，Boss">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3962932883" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="如果你把事情鬧大，&#xD;&#xA;敵人會使用步行機甲進行反擊">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4234039047" Priority="30" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="那就是目標：步行機甲">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+  </Entries>
+</SubpFile>

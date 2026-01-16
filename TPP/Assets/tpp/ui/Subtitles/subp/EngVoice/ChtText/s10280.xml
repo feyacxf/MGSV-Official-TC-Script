@@ -1,0 +1,2449 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SubpFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Entries>
+    <Entry Id="42360016" Priority="2" Flags="1024" CharacterId="18" AdditionalLength="0">
+      <Lines>
+        <Line Text="他……">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="有幾塊金屬碎片……" />
+        <Line Text="插進他的頭部……" />
+      </Lines>
+    </Entry>
+    <Entry Id="51053753" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="你活出了你自己的故事">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="51053753" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="你活出了你自己的故事">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="51053753" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="你活出了你自己的故事">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="51053753" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="你活出了你自己的故事">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="51053753" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="你活出了你自己的故事">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="51053753" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="你活出了你自己的故事">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="53631510" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=17][L=gr]他的狀況還不適合動整型手術">
+          <Timing Start="200" End="430" />
+        </Line>
+        <Line Text="[C=21][L=gr]他醒來的消息已經走漏出去了">
+          <Timing Start="480" End="724" />
+        </Line>
+        <Line Text="[L=gr]他的處境非常危險……我們得馬上採取行動！">
+          <Timing Start="768" End="1116" />
+        </Line>
+        <Line Text="[C=21][L=gr]準備動手術！">
+          <Timing Start="1226" End="1383" />
+        </Line>
+        <Line Text="[C=21][L=gr]太荒唐了……！">
+          <Timing Start="1453" End="1586" />
+        </Line>
+        <Line Text="[C=21]沒錯，有些人希望&#xD;&#xA;你永遠都別醒來">
+          <Timing Start="1960" End="2306" />
+        </Line>
+        <Line Text="[C=21]早該死去的你，如今卻還活著">
+          <Timing Start="2560" End="2794" />
+        </Line>
+        <Line Text="事情開始動起來了">
+          <Timing Start="2841" End="2963" />
+        </Line>
+        <Line Text="到處都是你的敵人&#xD;&#xA;我們得馬上幫你換一張臉孔">
+          <Timing Start="2993" End="3366" />
+        </Line>
+        <Line Text="[C=21]否則，你恐怕無法活著離開這裡">
+          <Timing Start="3490" End="3830" />
+        </Line>
+        <Line Text="[C=21]在讓你前往&lt;I=R=外界|OPEN WORLD&gt;之前，&#xD;&#xA;有些事情得先處理好">
+          <Timing Start="4076" End="4560" />
+        </Line>
+        <Line Text="[C=21]這是……直到今天為止的你">
+          <Timing Start="5436" End="5753" />
+        </Line>
+        <Line Text="[C=21]我要為你換一張臉&#xD;&#xA;我們別無選擇了">
+          <Timing Start="5823" End="6230" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="275292088" Priority="2" Flags="1024" CharacterId="19" AdditionalLength="0">
+      <Lines>
+        <Line Text="血壓在往下掉！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="345946458" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="剩下的就交給我吧">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="445008091" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="狀況如何！？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="447413810" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="從今天起……">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="你就是Big Boss" />
+      </Lines>
+    </Entry>
+    <Entry Id="447413810" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="從今天起……">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="你就是Big Boss" />
+      </Lines>
+    </Entry>
+    <Entry Id="447413810" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="從今天起……">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="你就是Big Boss" />
+      </Lines>
+    </Entry>
+    <Entry Id="447413810" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="從今天起……">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="你就是Big Boss" />
+      </Lines>
+    </Entry>
+    <Entry Id="447413810" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="從今天起……">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="你就是Big Boss" />
+      </Lines>
+    </Entry>
+    <Entry Id="447413810" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="從今天起……">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="你就是Big Boss" />
+      </Lines>
+    </Entry>
+    <Entry Id="447413810" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="從今天起……">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="你就是Big Boss" />
+      </Lines>
+    </Entry>
+    <Entry Id="447413810" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="從今天起……">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="你就是Big Boss" />
+      </Lines>
+    </Entry>
+    <Entry Id="447413810" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="從今天起……">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="你就是Big Boss" />
+      </Lines>
+    </Entry>
+    <Entry Id="447413810" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="從今天起……">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="你就是Big Boss" />
+      </Lines>
+    </Entry>
+    <Entry Id="447413810" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="從今天起……">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="你就是Big Boss" />
+      </Lines>
+    </Entry>
+    <Entry Id="447413810" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="從今天起……">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="你就是Big Boss" />
+      </Lines>
+    </Entry>
+    <Entry Id="447413810" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="從今天起……">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="你就是Big Boss" />
+      </Lines>
+    </Entry>
+    <Entry Id="447413810" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="從今天起……">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="你就是Big Boss" />
+      </Lines>
+    </Entry>
+    <Entry Id="447413810" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="從今天起……">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="你就是Big Boss" />
+      </Lines>
+    </Entry>
+    <Entry Id="497299926" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="那他呢？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="588353984" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="從今天開始，那就是你的名字">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="708282289" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="我是Big Boss，&#xD;&#xA;而你也是……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="708282289" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="我是Big Boss，&#xD;&#xA;而你也是……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="708282289" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="我是Big Boss，&#xD;&#xA;而你也是……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="708282289" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="我是Big Boss，&#xD;&#xA;而你也是……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="708282289" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="我是Big Boss，&#xD;&#xA;而你也是……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="708282289" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="我是Big Boss，&#xD;&#xA;而你也是……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="708282289" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="我是Big Boss，&#xD;&#xA;而你也是……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="722993969" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="從今天起，他就是「&lt;I=R=史內克|Snake&gt;」">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="他本人也這麼認為" />
+      </Lines>
+    </Entry>
+    <Entry Id="762501698" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="763182030" Priority="2" Flags="1024" CharacterId="19" AdditionalLength="0">
+      <Lines>
+        <Line Text="淨空！">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="764993596" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="而你也……">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="寫下了你自己的歷史" />
+      </Lines>
+    </Entry>
+    <Entry Id="764993596" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="而你也……">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="寫下了你自己的歷史" />
+      </Lines>
+    </Entry>
+    <Entry Id="764993596" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="而你也……">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="寫下了你自己的歷史" />
+      </Lines>
+    </Entry>
+    <Entry Id="764993596" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="而你也……">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="寫下了你自己的歷史" />
+      </Lines>
+    </Entry>
+    <Entry Id="764993596" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="而你也……">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="寫下了你自己的歷史" />
+      </Lines>
+    </Entry>
+    <Entry Id="880637718" Priority="2" Flags="1024" CharacterId="18" AdditionalLength="0">
+      <Lines>
+        <Line Text="插管！現在就插！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="889821451" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="騎那台機車">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="已經調校好了，隨時可以出發" />
+      </Lines>
+    </Entry>
+    <Entry Id="1027610833" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="我要為你換一張臉&#xD;&#xA;我們別無選擇了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1097078559" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1110945895" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="他就是我的&lt;I=R=幻影|phantom&gt;，是嗎……">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1223333255" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="謝謝你……朋友">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1223333255" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="謝謝你……朋友">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1223333255" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="謝謝你……朋友">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1223333255" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="謝謝你……朋友">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1223333255" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="謝謝你……朋友">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1223333255" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="謝謝你……朋友">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1223333255" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="謝謝你……朋友">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1223333255" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="謝謝你……朋友">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1223333255" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="謝謝你……朋友">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1223333255" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="謝謝你……朋友">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1223333255" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="謝謝你……朋友">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1223333255" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="謝謝你……朋友">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1223333255" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="謝謝你……朋友">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1223333255" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="謝謝你……朋友">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1227021838" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="拿去">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1332821352" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="不管身在何處，都請你銘記在心">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1332821352" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="不管身在何處，都請你銘記在心">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1332821352" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="不管身在何處，都請你銘記在心">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1332821352" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="不管身在何處，都請你銘記在心">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1332821352" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="不管身在何處，都請你銘記在心">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1332821352" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="不管身在何處，都請你銘記在心">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1332821352" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="不管身在何處，都請你銘記在心">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1332821352" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="不管身在何處，都請你銘記在心">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1332821352" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="不管身在何處，都請你銘記在心">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1332821352" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="不管身在何處，都請你銘記在心">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1332821352" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="不管身在何處，都請你銘記在心">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1332821352" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="不管身在何處，都請你銘記在心">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1332821352" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="不管身在何處，都請你銘記在心">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1345065939" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="最好把容貌也換過吧">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1375778008" Priority="2" Flags="1024" CharacterId="19" AdditionalLength="0">
+      <Lines>
+        <Line Text="淨空！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2064451949" Priority="2" Flags="1024" CharacterId="18" AdditionalLength="0">
+      <Lines>
+        <Line Text="穩定下來了">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="但時間拖得太久……" />
+        <Line Text="他陷入昏迷了" />
+      </Lines>
+    </Entry>
+    <Entry Id="2118238312" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="沒錯">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2189276640" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="多虧了你，我才能逃過一死">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2189276640" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="多虧了你，我才能逃過一死">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2189276640" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="多虧了你，我才能逃過一死">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2245705190" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，全世界都想要你的命">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2306415009" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="這則故事……這個「傳說」，是屬於我們的">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2306415009" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="這則故事……這個「傳說」，是屬於我們的">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2306415009" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="這則故事……這個「傳說」，是屬於我們的">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2306415009" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="這則故事……這個「傳說」，是屬於我們的">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2306415009" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="這則故事……這個「傳說」，是屬於我們的">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2306415009" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="這則故事……這個「傳說」，是屬於我們的">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2306415009" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="這則故事……這個「傳說」，是屬於我們的">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2306415009" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="這則故事……這個「傳說」，是屬於我們的">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2306415009" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="這則故事……這個「傳說」，是屬於我們的">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2306415009" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="這則故事……這個「傳說」，是屬於我們的">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2334908777" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="這邊，Boss。快點">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2437196302" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="我就是你，而你就是我">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2437196302" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="我就是你，而你就是我">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2437196302" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="我就是你，而你就是我">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2437196302" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="我就是你，而你就是我">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2437196302" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="我就是你，而你就是我">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2437196302" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="我就是你，而你就是我">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2437196302" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="我就是你，而你就是我">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2437196302" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="我就是你，而你就是我">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2437196302" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="我就是你，而你就是我">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2437196302" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="我就是你，而你就是我">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2437196302" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="我就是你，而你就是我">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2437196302" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="我就是你，而你就是我">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2527212004" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2629081295" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="感覺還好嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2859239555" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="如今所擁有的一切，是我們創造出來的">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2859239555" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="如今所擁有的一切，是我們創造出來的">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2859239555" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="如今所擁有的一切，是我們創造出來的">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2859239555" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="如今所擁有的一切，是我們創造出來的">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2859239555" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="如今所擁有的一切，是我們創造出來的">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2859239555" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="如今所擁有的一切，是我們創造出來的">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2859239555" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="如今所擁有的一切，是我們創造出來的">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2859239555" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="如今所擁有的一切，是我們創造出來的">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2859239555" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="如今所擁有的一切，是我們創造出來的">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2986383366" Priority="2" Flags="1024" CharacterId="18" AdditionalLength="0">
+      <Lines>
+        <Line Text="沒有反應！再一次！">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3267610710" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=15]不准給我掛掉！混帳！">
+          <Timing Start="525" End="675" />
+        </Line>
+        <Line Text="[C=19]血壓在往下掉！">
+          <Timing Start="712" End="807" />
+        </Line>
+        <Line Text="[C=18]插管！現在就插！">
+          <Timing Start="826" End="933" />
+        </Line>
+        <Line Text="[C=18]&lt;I=R=心跳停止|Cardiac arrest&gt;！ &lt;I=R=心室纖維性顫動|V-Fib&gt;！">
+          <Timing Start="990" End="1150" />
+        </Line>
+        <Line Text="[C=19]淨空！">
+          <Timing Start="1770" End="1850" />
+        </Line>
+        <Line Text="[C=18]沒有反應！再一次！">
+          <Timing Start="3066" End="3193" />
+        </Line>
+        <Line Text="[C=19]淨空！">
+          <Timing Start="3510" End="3577" />
+        </Line>
+        <Line Text="[C=15]狀況如何！？">
+          <Timing Start="4463" End="4561" />
+        </Line>
+        <Line Text="[C=18]穩定下來了">
+          <Timing Start="4787" End="4901" />
+        </Line>
+        <Line Text="但時間拖得太久……">
+          <Timing Start="4933" End="5020" />
+        </Line>
+        <Line Text="他陷入昏迷了">
+          <Timing Start="5119" End="5199" />
+        </Line>
+        <Line Text="[C=15]那他呢？">
+          <Timing Start="5485" End="5584" />
+        </Line>
+        <Line Text="[C=18]他……">
+          <Timing Start="6206" End="6264" />
+        </Line>
+        <Line Text="有幾塊金屬碎片……">
+          <Timing Start="6286" End="6396" />
+        </Line>
+        <Line Text="插進他的頭部……">
+          <Timing Start="6534" End="6597" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3450854957" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們有能力改變這個世界……並藉此改變未來">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3450854957" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們有能力改變這個世界……並藉此改變未來">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3450854957" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們有能力改變這個世界……並藉此改變未來">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3450854957" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們有能力改變這個世界……並藉此改變未來">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3450854957" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們有能力改變這個世界……並藉此改變未來">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3450854957" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們有能力改變這個世界……並藉此改變未來">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3450854957" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們有能力改變這個世界……並藉此改變未來">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3450854957" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們有能力改變這個世界……並藉此改變未來">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3450854957" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們有能力改變這個世界……並藉此改變未來">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3450854957" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們有能力改變這個世界……並藉此改變未來">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3450854957" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們有能力改變這個世界……並藉此改變未來">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3467705931" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="這一位……">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="將會取代你" />
+      </Lines>
+    </Entry>
+    <Entry Id="3472431742" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=16]這邊，Boss。快點">
+          <Timing Start="2353" End="2516" />
+        </Line>
+        <Line Text="[C=16]騎那台機車">
+          <Timing Start="5643" End="5769" />
+        </Line>
+        <Line Text="已經調校好了，隨時可以出發">
+          <Timing Start="5790" End="5990" />
+        </Line>
+        <Line Text="[C=16]剩下的就交給我吧">
+          <Timing Start="7420" End="7576" />
+        </Line>
+        <Line Text="[C=16]拿去">
+          <Timing Start="7716" End="7776" />
+        </Line>
+        <Line Text="[C=16]從今天開始，那就是你的名字">
+          <Timing Start="8153" End="8360" />
+        </Line>
+        <Line Text="[C=16]最好把容貌也換過吧">
+          <Timing Start="8483" End="8656" />
+        </Line>
+        <Line Text="[C=16]這一位……">
+          <Timing Start="8846" End="8924" />
+        </Line>
+        <Line Text="將會取代你">
+          <Timing Start="8944" End="9092" />
+        </Line>
+        <Line Text="[C=16]從今天起，他就是「&lt;I=R=史內克|Snake&gt;」">
+          <Timing Start="9206" End="9467" />
+        </Line>
+        <Line Text="他本人也這麼認為">
+          <Timing Start="9983" End="10096" />
+        </Line>
+        <Line Text="[C=13]他就是我的&lt;I=R=幻影|phantom&gt;，是嗎……">
+          <Timing Start="10160" End="10386" />
+        </Line>
+        <Line Text="[C=16]Boss，全世界都想要你的命">
+          <Timing Start="10740" End="10970" />
+        </Line>
+        <Line Text="[C=16]別擔心，他可以應付的">
+          <Timing Start="11093" End="11296" />
+        </Line>
+        <Line Text="快走吧">
+          <Timing Start="11344" End="11500" />
+        </Line>
+        <Line Text="[C=13]你是不是忘了什麼？">
+          <Timing Start="11543" End="11676" />
+        </Line>
+        <Line Text="[C=13]我們會再見面的">
+          <Timing Start="13576" End="13679" />
+        </Line>
+        <Line Text="[C=16]沒錯">
+          <Timing Start="13700" End="13767" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3510671587" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=21]很好。現在來拆掉繃帶">
+          <Timing Start="390" End="760" />
+        </Line>
+        <Line Text="[C=21]你臉上的傷的痊癒狀況不錯">
+          <Timing Start="976" End="1181" />
+        </Line>
+        <Line Text="老實說，這些繃帶是用來保護你……">
+          <Timing Start="1248" End="1618" />
+        </Line>
+        <Line Text="用來瞞過那些想要你死的人的耳目">
+          <Timing Start="1661" End="1910" />
+        </Line>
+        <Line Text="[C=21]今天起，你叫做&lt;I=R=亞哈|Ahab&gt;">
+          <Timing Start="2140" End="2458" />
+        </Line>
+        <Line Text="把其他所有事情都忘了吧，包括你的名字，以及過去">
+          <Timing Start="2627" End="3036" />
+        </Line>
+        <Line Text="[C=21]感覺還好嗎？">
+          <Timing Start="7690" End="7866" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3525444526" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="不准給我掛掉！混帳！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3671106682" Priority="2" Flags="1024" CharacterId="18" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=心跳停止|Cardiac arrest&gt;！ &lt;I=R=心室纖維性顫動|V-Fib&gt;！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3716056116" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="想起來了嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="想起自己是誰、 " />
+        <Line Text="該做什麼？" />
+      </Lines>
+    </Entry>
+    <Entry Id="3716056116" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="想起來了嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="想起自己是誰、 " />
+        <Line Text="該做什麼？" />
+      </Lines>
+    </Entry>
+    <Entry Id="3778325119" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們會再見面的">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3956056295" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="別擔心，他可以應付的">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="快走吧" />
+      </Lines>
+    </Entry>
+    <Entry Id="4025590381" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="我不是你的敵人！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4089209189" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="你是不是忘了什麼？">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4128909544" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="上來！">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4152174406" Priority="2" Flags="1024" CharacterId="18" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=21]請放輕鬆">
+          <Timing Start="226" End="414" />
+        </Line>
+        <Line Text="我們有的是時間">
+          <Timing Start="460" End="603" />
+        </Line>
+        <Line Text="[C=21]我必須告訴你一件事情">
+          <Timing Start="816" End="1001" />
+        </Line>
+        <Line Text="請仔細聽我說，並請不要驚慌">
+          <Timing Start="1053" End="1476" />
+        </Line>
+        <Line Text="[C=21]你昏迷了很長一段時間">
+          <Timing Start="1610" End="1910" />
+        </Line>
+        <Line Text="[C=21]是的、是的，我明白。你想知道自己昏迷了多久……">
+          <Timing Start="1946" End="2333" />
+        </Line>
+        <Line Text="[C=21]恐怕已經……">
+          <Timing Start="2533" End="2732" />
+        </Line>
+        <Line Text="9年了">
+          <Timing Start="2846" End="2969" />
+        </Line>
+        <Line Text="[C=21]糟糕！">
+          <Timing Start="3173" End="3223" />
+        </Line>
+        <Line Text="[C=21][L=gr]&lt;I=R=護士|nurse&gt;！ ">
+          <Timing Start="3273" End="3359" />
+        </Line>
+        <Line Text="[L=gr]&lt;I=R=護士|nurse&gt;！ ">
+          <Timing Start="3393" End="3466" />
+        </Line>
+        <Line Text="[L=gr]&lt;I=R=護士|nurse&gt;！ ">
+          <Timing Start="3503" End="3556" />
+        </Line>
+        <Line Text="[C=21]&lt;I=R=護士|nurse&gt;！ ">
+          <Timing Start="3559" End="3610" />
+        </Line>
+        <Line Text="[C=21]冷靜！">
+          <Timing Start="3700" End="3781" />
+        </Line>
+        <Line Text="冷靜下來！">
+          <Timing Start="3895" End="3986" />
+        </Line>
+        <Line Text="[C=21]不要慌！">
+          <Timing Start="4063" End="4173" />
+        </Line>
+        <Line Text="[C=21][L=gr]幫個忙！">
+          <Timing Start="4373" End="4446" />
+        </Line>
+        <Line Text="[C=21]不要驚慌">
+          <Timing Start="4513" End="4620" />
+        </Line>
+        <Line Text="[C=21]接下來……">
+          <Timing Start="4690" End="4766" />
+        </Line>
+        <Line Text="[C=21]你不會有事的">
+          <Timing Start="4920" End="5063" />
+        </Line>
+        <Line Text="[C=21]就是這樣">
+          <Timing Start="5273" End="5353" />
+        </Line>
+        <Line Text="[C=21]只管好好休息">
+          <Timing Start="5573" End="5663" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4222491683" Priority="2" Flags="1024" CharacterId="12" AdditionalLength="0">
+      <Lines>
+        <Line Text="">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4238934446" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="不……">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="我們兩個合起來，才是完整的Big Boss" />
+      </Lines>
+    </Entry>
+    <Entry Id="4238934446" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="不……">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="我們兩個合起來，才是完整的Big Boss" />
+      </Lines>
+    </Entry>
+    <Entry Id="4238934446" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="不……">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="我們兩個合起來，才是完整的Big Boss" />
+      </Lines>
+    </Entry>
+    <Entry Id="4238934446" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="不……">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="我們兩個合起來，才是完整的Big Boss" />
+      </Lines>
+    </Entry>
+    <Entry Id="4238934446" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="不……">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="我們兩個合起來，才是完整的Big Boss" />
+      </Lines>
+    </Entry>
+    <Entry Id="4238934446" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="不……">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="我們兩個合起來，才是完整的Big Boss" />
+      </Lines>
+    </Entry>
+    <Entry Id="4238934446" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="不……">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="我們兩個合起來，才是完整的Big Boss" />
+      </Lines>
+    </Entry>
+    <Entry Id="4238934446" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="不……">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="我們兩個合起來，才是完整的Big Boss" />
+      </Lines>
+    </Entry>
+    <Entry Id="4265968689" Priority="2" Flags="1024" CharacterId="12" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=12] ">
+          <Timing Start="2500" End="2800" />
+        </Line>
+        <Line Text="[C=39] ">
+          <Timing Start="4863" End="5063" />
+        </Line>
+        <Line Text="[C=13] ">
+          <Timing Start="6087" End="6310" />
+        </Line>
+        <Line Text="[C=39] ">
+          <Timing Start="6696" End="6776" />
+        </Line>
+        <Line Text="[C=13]想起來了嗎？">
+          <Timing Start="9981" End="10115" />
+        </Line>
+        <Line Text="想起自己是誰、 ">
+          <Timing Start="10151" End="10257" />
+        </Line>
+        <Line Text="該做什麼？">
+          <Timing Start="10298" End="10448" />
+        </Line>
+        <Line Text="[C=13]多虧了你，我才能逃過一死">
+          <Timing Start="10956" End="11139" />
+        </Line>
+        <Line Text="[C=13]同時，也多虧了你，我才能留下我的痕跡">
+          <Timing Start="11302" End="11510" />
+        </Line>
+        <Line Text="[C=13]而你也……">
+          <Timing Start="11732" End="11863" />
+        </Line>
+        <Line Text="寫下了你自己的歷史">
+          <Timing Start="11904" End="12076" />
+        </Line>
+        <Line Text="[C=13]你活出了你自己的故事">
+          <Timing Start="12173" End="12345" />
+        </Line>
+        <Line Text="[C=13]我是Big Boss，&#xD;&#xA;而你也是……">
+          <Timing Start="12440" End="12778" />
+        </Line>
+        <Line Text="[C=13]不……">
+          <Timing Start="12933" End="13006" />
+        </Line>
+        <Line Text="我們兩個合起來，才是完整的Big Boss">
+          <Timing Start="13060" End="13243" />
+        </Line>
+        <Line Text="[C=13]如今所擁有的一切，是我們創造出來的">
+          <Timing Start="13342" End="13553" />
+        </Line>
+        <Line Text="[C=13]這則故事……這個「傳說」，是屬於我們的">
+          <Timing Start="13624" End="13943" />
+        </Line>
+        <Line Text="[C=13]我們有能力改變這個世界……並藉此改變未來">
+          <Timing Start="14010" End="14272" />
+        </Line>
+        <Line Text="[C=13]我就是你，而你就是我">
+          <Timing Start="14310" End="14493" />
+        </Line>
+        <Line Text="[C=13]不管身在何處，都請你銘記在心">
+          <Timing Start="14560" End="14761" />
+        </Line>
+        <Line Text="[C=13]謝謝你……朋友">
+          <Timing Start="14869" End="15030" />
+        </Line>
+        <Line Text="[C=13]從今天起……">
+          <Timing Start="15130" End="15282" />
+        </Line>
+        <Line Text="你就是Big Boss">
+          <Timing Start="15482" End="15643" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4265968689" Priority="2" Flags="1024" CharacterId="12" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=12] ">
+          <Timing Start="2500" End="2800" />
+        </Line>
+        <Line Text="[C=39] ">
+          <Timing Start="4863" End="5063" />
+        </Line>
+        <Line Text="[C=13] ">
+          <Timing Start="6087" End="6310" />
+        </Line>
+        <Line Text="[C=39] ">
+          <Timing Start="6696" End="6776" />
+        </Line>
+        <Line Text="[C=13]想起來了嗎？">
+          <Timing Start="9981" End="10115" />
+        </Line>
+        <Line Text="想起自己是誰、 ">
+          <Timing Start="10151" End="10257" />
+        </Line>
+        <Line Text="該做什麼？">
+          <Timing Start="10298" End="10448" />
+        </Line>
+        <Line Text="[C=13]多虧了你，我才能逃過一死">
+          <Timing Start="10956" End="11139" />
+        </Line>
+        <Line Text="[C=13]同時，也多虧了你，我才能留下我的痕跡">
+          <Timing Start="11302" End="11510" />
+        </Line>
+        <Line Text="[C=13]而你也……">
+          <Timing Start="11732" End="11863" />
+        </Line>
+        <Line Text="寫下了你自己的歷史">
+          <Timing Start="11904" End="12076" />
+        </Line>
+        <Line Text="[C=13]你活出了你自己的故事">
+          <Timing Start="12173" End="12345" />
+        </Line>
+        <Line Text="[C=13]我是Big Boss，&#xD;&#xA;而你也是……">
+          <Timing Start="12440" End="12778" />
+        </Line>
+        <Line Text="[C=13]不……">
+          <Timing Start="12933" End="13006" />
+        </Line>
+        <Line Text="我們兩個合起來，才是完整的Big Boss">
+          <Timing Start="13060" End="13243" />
+        </Line>
+        <Line Text="[C=13]如今所擁有的一切，是我們創造出來的">
+          <Timing Start="13342" End="13553" />
+        </Line>
+        <Line Text="[C=13]這則故事……這個「傳說」，是屬於我們的">
+          <Timing Start="13624" End="13943" />
+        </Line>
+        <Line Text="[C=13]我們有能力改變這個世界……並藉此改變未來">
+          <Timing Start="14010" End="14272" />
+        </Line>
+        <Line Text="[C=13]我就是你，而你就是我">
+          <Timing Start="14310" End="14493" />
+        </Line>
+        <Line Text="[C=13]不管身在何處，都請你銘記在心">
+          <Timing Start="14560" End="14761" />
+        </Line>
+        <Line Text="[C=13]謝謝你……朋友">
+          <Timing Start="14869" End="15030" />
+        </Line>
+        <Line Text="[C=13]從今天起……">
+          <Timing Start="15130" End="15282" />
+        </Line>
+        <Line Text="你就是Big Boss">
+          <Timing Start="15482" End="15643" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4265968689" Priority="2" Flags="1024" CharacterId="12" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=12] ">
+          <Timing Start="2500" End="2800" />
+        </Line>
+        <Line Text="[C=39] ">
+          <Timing Start="4863" End="5063" />
+        </Line>
+        <Line Text="[C=13] ">
+          <Timing Start="6087" End="6310" />
+        </Line>
+        <Line Text="[C=39] ">
+          <Timing Start="6696" End="6776" />
+        </Line>
+        <Line Text="[C=13]想起來了嗎？">
+          <Timing Start="9981" End="10115" />
+        </Line>
+        <Line Text="想起自己是誰、 ">
+          <Timing Start="10151" End="10257" />
+        </Line>
+        <Line Text="該做什麼？">
+          <Timing Start="10298" End="10448" />
+        </Line>
+        <Line Text="[C=13]多虧了你，我才能逃過一死">
+          <Timing Start="10956" End="11139" />
+        </Line>
+        <Line Text="[C=13]同時，也多虧了你，我才能留下我的痕跡">
+          <Timing Start="11302" End="11510" />
+        </Line>
+        <Line Text="[C=13]而你也……">
+          <Timing Start="11732" End="11863" />
+        </Line>
+        <Line Text="寫下了你自己的歷史">
+          <Timing Start="11904" End="12076" />
+        </Line>
+        <Line Text="[C=13]你活出了你自己的故事">
+          <Timing Start="12173" End="12345" />
+        </Line>
+        <Line Text="[C=13]我是Big Boss，&#xD;&#xA;而你也是……">
+          <Timing Start="12440" End="12778" />
+        </Line>
+        <Line Text="[C=13]不……">
+          <Timing Start="12933" End="13006" />
+        </Line>
+        <Line Text="我們兩個合起來，才是完整的Big Boss">
+          <Timing Start="13060" End="13243" />
+        </Line>
+        <Line Text="[C=13]如今所擁有的一切，是我們創造出來的">
+          <Timing Start="13342" End="13553" />
+        </Line>
+        <Line Text="[C=13]這則故事……這個「傳說」，是屬於我們的">
+          <Timing Start="13624" End="13943" />
+        </Line>
+        <Line Text="[C=13]我們有能力改變這個世界……並藉此改變未來">
+          <Timing Start="14010" End="14272" />
+        </Line>
+        <Line Text="[C=13]我就是你，而你就是我">
+          <Timing Start="14310" End="14493" />
+        </Line>
+        <Line Text="[C=13]不管身在何處，都請你銘記在心">
+          <Timing Start="14560" End="14761" />
+        </Line>
+        <Line Text="[C=13]謝謝你……朋友">
+          <Timing Start="14869" End="15030" />
+        </Line>
+        <Line Text="[C=13]從今天起……">
+          <Timing Start="15130" End="15282" />
+        </Line>
+        <Line Text="你就是Big Boss">
+          <Timing Start="15482" End="15643" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4265968689" Priority="2" Flags="1024" CharacterId="12" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=12] ">
+          <Timing Start="2500" End="2800" />
+        </Line>
+        <Line Text="[C=39] ">
+          <Timing Start="4863" End="5063" />
+        </Line>
+        <Line Text="[C=13] ">
+          <Timing Start="6087" End="6310" />
+        </Line>
+        <Line Text="[C=39] ">
+          <Timing Start="6696" End="6776" />
+        </Line>
+        <Line Text="[C=13]想起來了嗎？">
+          <Timing Start="9981" End="10115" />
+        </Line>
+        <Line Text="想起自己是誰、 ">
+          <Timing Start="10151" End="10257" />
+        </Line>
+        <Line Text="該做什麼？">
+          <Timing Start="10298" End="10448" />
+        </Line>
+        <Line Text="[C=13]多虧了你，我才能逃過一死">
+          <Timing Start="10956" End="11139" />
+        </Line>
+        <Line Text="[C=13]同時，也多虧了你，我才能留下我的痕跡">
+          <Timing Start="11302" End="11510" />
+        </Line>
+        <Line Text="[C=13]而你也……">
+          <Timing Start="11732" End="11863" />
+        </Line>
+        <Line Text="寫下了你自己的歷史">
+          <Timing Start="11904" End="12076" />
+        </Line>
+        <Line Text="[C=13]你活出了你自己的故事">
+          <Timing Start="12173" End="12345" />
+        </Line>
+        <Line Text="[C=13]我是Big Boss，&#xD;&#xA;而你也是……">
+          <Timing Start="12440" End="12778" />
+        </Line>
+        <Line Text="[C=13]不……">
+          <Timing Start="12933" End="13006" />
+        </Line>
+        <Line Text="我們兩個合起來，才是完整的Big Boss">
+          <Timing Start="13060" End="13243" />
+        </Line>
+        <Line Text="[C=13]如今所擁有的一切，是我們創造出來的">
+          <Timing Start="13342" End="13553" />
+        </Line>
+        <Line Text="[C=13]這則故事……這個「傳說」，是屬於我們的">
+          <Timing Start="13624" End="13943" />
+        </Line>
+        <Line Text="[C=13]我們有能力改變這個世界……並藉此改變未來">
+          <Timing Start="14010" End="14272" />
+        </Line>
+        <Line Text="[C=13]我就是你，而你就是我">
+          <Timing Start="14310" End="14493" />
+        </Line>
+        <Line Text="[C=13]不管身在何處，都請你銘記在心">
+          <Timing Start="14560" End="14761" />
+        </Line>
+        <Line Text="[C=13]謝謝你……朋友">
+          <Timing Start="14869" End="15030" />
+        </Line>
+        <Line Text="[C=13]從今天起……">
+          <Timing Start="15130" End="15282" />
+        </Line>
+        <Line Text="你就是Big Boss">
+          <Timing Start="15482" End="15643" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4265968689" Priority="2" Flags="1024" CharacterId="12" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=12] ">
+          <Timing Start="2500" End="2800" />
+        </Line>
+        <Line Text="[C=39] ">
+          <Timing Start="4863" End="5063" />
+        </Line>
+        <Line Text="[C=13] ">
+          <Timing Start="6087" End="6310" />
+        </Line>
+        <Line Text="[C=39] ">
+          <Timing Start="6696" End="6776" />
+        </Line>
+        <Line Text="[C=13]想起來了嗎？">
+          <Timing Start="9981" End="10115" />
+        </Line>
+        <Line Text="想起自己是誰、 ">
+          <Timing Start="10151" End="10257" />
+        </Line>
+        <Line Text="該做什麼？">
+          <Timing Start="10298" End="10448" />
+        </Line>
+        <Line Text="[C=13]多虧了你，我才能逃過一死">
+          <Timing Start="10956" End="11139" />
+        </Line>
+        <Line Text="[C=13]同時，也多虧了你，我才能留下我的痕跡">
+          <Timing Start="11302" End="11510" />
+        </Line>
+        <Line Text="[C=13]而你也……">
+          <Timing Start="11732" End="11863" />
+        </Line>
+        <Line Text="寫下了你自己的歷史">
+          <Timing Start="11904" End="12076" />
+        </Line>
+        <Line Text="[C=13]你活出了你自己的故事">
+          <Timing Start="12173" End="12345" />
+        </Line>
+        <Line Text="[C=13]我是Big Boss，&#xD;&#xA;而你也是……">
+          <Timing Start="12440" End="12778" />
+        </Line>
+        <Line Text="[C=13]不……">
+          <Timing Start="12933" End="13006" />
+        </Line>
+        <Line Text="我們兩個合起來，才是完整的Big Boss">
+          <Timing Start="13060" End="13243" />
+        </Line>
+        <Line Text="[C=13]如今所擁有的一切，是我們創造出來的">
+          <Timing Start="13342" End="13553" />
+        </Line>
+        <Line Text="[C=13]這則故事……這個「傳說」，是屬於我們的">
+          <Timing Start="13624" End="13943" />
+        </Line>
+        <Line Text="[C=13]我們有能力改變這個世界……並藉此改變未來">
+          <Timing Start="14010" End="14272" />
+        </Line>
+        <Line Text="[C=13]我就是你，而你就是我">
+          <Timing Start="14310" End="14493" />
+        </Line>
+        <Line Text="[C=13]不管身在何處，都請你銘記在心">
+          <Timing Start="14560" End="14761" />
+        </Line>
+        <Line Text="[C=13]謝謝你……朋友">
+          <Timing Start="14869" End="15030" />
+        </Line>
+        <Line Text="[C=13]從今天起……">
+          <Timing Start="15130" End="15282" />
+        </Line>
+        <Line Text="你就是Big Boss">
+          <Timing Start="15482" End="15643" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4265968689" Priority="2" Flags="1024" CharacterId="12" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=12] ">
+          <Timing Start="2500" End="2800" />
+        </Line>
+        <Line Text="[C=39] ">
+          <Timing Start="4863" End="5063" />
+        </Line>
+        <Line Text="[C=13] ">
+          <Timing Start="6087" End="6310" />
+        </Line>
+        <Line Text="[C=39] ">
+          <Timing Start="6696" End="6776" />
+        </Line>
+        <Line Text="[C=13]想起來了嗎？">
+          <Timing Start="9981" End="10115" />
+        </Line>
+        <Line Text="想起自己是誰、 ">
+          <Timing Start="10151" End="10257" />
+        </Line>
+        <Line Text="該做什麼？">
+          <Timing Start="10298" End="10448" />
+        </Line>
+        <Line Text="[C=13]多虧了你，我才能逃過一死">
+          <Timing Start="10956" End="11139" />
+        </Line>
+        <Line Text="[C=13]同時，也多虧了你，我才能留下我的痕跡">
+          <Timing Start="11302" End="11510" />
+        </Line>
+        <Line Text="[C=13]而你也……">
+          <Timing Start="11732" End="11863" />
+        </Line>
+        <Line Text="寫下了你自己的歷史">
+          <Timing Start="11904" End="12076" />
+        </Line>
+        <Line Text="[C=13]你活出了你自己的故事">
+          <Timing Start="12173" End="12345" />
+        </Line>
+        <Line Text="[C=13]我是Big Boss，&#xD;&#xA;而你也是……">
+          <Timing Start="12440" End="12778" />
+        </Line>
+        <Line Text="[C=13]不……">
+          <Timing Start="12933" End="13006" />
+        </Line>
+        <Line Text="我們兩個合起來，才是完整的Big Boss">
+          <Timing Start="13060" End="13243" />
+        </Line>
+        <Line Text="[C=13]如今所擁有的一切，是我們創造出來的">
+          <Timing Start="13342" End="13553" />
+        </Line>
+        <Line Text="[C=13]這則故事……這個「傳說」，是屬於我們的">
+          <Timing Start="13624" End="13943" />
+        </Line>
+        <Line Text="[C=13]我們有能力改變這個世界……並藉此改變未來">
+          <Timing Start="14010" End="14272" />
+        </Line>
+        <Line Text="[C=13]我就是你，而你就是我">
+          <Timing Start="14310" End="14493" />
+        </Line>
+        <Line Text="[C=13]不管身在何處，都請你銘記在心">
+          <Timing Start="14560" End="14761" />
+        </Line>
+        <Line Text="[C=13]謝謝你……朋友">
+          <Timing Start="14869" End="15030" />
+        </Line>
+        <Line Text="[C=13]從今天起……">
+          <Timing Start="15130" End="15282" />
+        </Line>
+        <Line Text="你就是Big Boss">
+          <Timing Start="15482" End="15643" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4265968689" Priority="2" Flags="1024" CharacterId="12" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=12] ">
+          <Timing Start="2500" End="2800" />
+        </Line>
+        <Line Text="[C=39] ">
+          <Timing Start="4863" End="5063" />
+        </Line>
+        <Line Text="[C=13] ">
+          <Timing Start="6087" End="6310" />
+        </Line>
+        <Line Text="[C=39] ">
+          <Timing Start="6696" End="6776" />
+        </Line>
+        <Line Text="[C=13]想起來了嗎？">
+          <Timing Start="9981" End="10115" />
+        </Line>
+        <Line Text="想起自己是誰、 ">
+          <Timing Start="10151" End="10257" />
+        </Line>
+        <Line Text="該做什麼？">
+          <Timing Start="10298" End="10448" />
+        </Line>
+        <Line Text="[C=13]多虧了你，我才能逃過一死">
+          <Timing Start="10956" End="11139" />
+        </Line>
+        <Line Text="[C=13]同時，也多虧了你，我才能留下我的痕跡">
+          <Timing Start="11302" End="11510" />
+        </Line>
+        <Line Text="[C=13]而你也……">
+          <Timing Start="11732" End="11863" />
+        </Line>
+        <Line Text="寫下了你自己的歷史">
+          <Timing Start="11904" End="12076" />
+        </Line>
+        <Line Text="[C=13]你活出了你自己的故事">
+          <Timing Start="12173" End="12345" />
+        </Line>
+        <Line Text="[C=13]我是Big Boss，&#xD;&#xA;而你也是……">
+          <Timing Start="12440" End="12778" />
+        </Line>
+        <Line Text="[C=13]不……">
+          <Timing Start="12933" End="13006" />
+        </Line>
+        <Line Text="我們兩個合起來，才是完整的Big Boss">
+          <Timing Start="13060" End="13243" />
+        </Line>
+        <Line Text="[C=13]如今所擁有的一切，是我們創造出來的">
+          <Timing Start="13342" End="13553" />
+        </Line>
+        <Line Text="[C=13]這則故事……這個「傳說」，是屬於我們的">
+          <Timing Start="13624" End="13943" />
+        </Line>
+        <Line Text="[C=13]我們有能力改變這個世界……並藉此改變未來">
+          <Timing Start="14010" End="14272" />
+        </Line>
+        <Line Text="[C=13]我就是你，而你就是我">
+          <Timing Start="14310" End="14493" />
+        </Line>
+        <Line Text="[C=13]不管身在何處，都請你銘記在心">
+          <Timing Start="14560" End="14761" />
+        </Line>
+        <Line Text="[C=13]謝謝你……朋友">
+          <Timing Start="14869" End="15030" />
+        </Line>
+        <Line Text="[C=13]從今天起……">
+          <Timing Start="15130" End="15282" />
+        </Line>
+        <Line Text="你就是Big Boss">
+          <Timing Start="15482" End="15643" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4265968689" Priority="2" Flags="1024" CharacterId="12" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=12] ">
+          <Timing Start="2500" End="2800" />
+        </Line>
+        <Line Text="[C=39] ">
+          <Timing Start="4863" End="5063" />
+        </Line>
+        <Line Text="[C=13] ">
+          <Timing Start="6087" End="6310" />
+        </Line>
+        <Line Text="[C=39] ">
+          <Timing Start="6696" End="6776" />
+        </Line>
+        <Line Text="[C=13]想起來了嗎？">
+          <Timing Start="9981" End="10115" />
+        </Line>
+        <Line Text="想起自己是誰、 ">
+          <Timing Start="10151" End="10257" />
+        </Line>
+        <Line Text="該做什麼？">
+          <Timing Start="10298" End="10448" />
+        </Line>
+        <Line Text="[C=13]多虧了你，我才能逃過一死">
+          <Timing Start="10956" End="11139" />
+        </Line>
+        <Line Text="[C=13]同時，也多虧了你，我才能留下我的痕跡">
+          <Timing Start="11302" End="11510" />
+        </Line>
+        <Line Text="[C=13]而你也……">
+          <Timing Start="11732" End="11863" />
+        </Line>
+        <Line Text="寫下了你自己的歷史">
+          <Timing Start="11904" End="12076" />
+        </Line>
+        <Line Text="[C=13]你活出了你自己的故事">
+          <Timing Start="12173" End="12345" />
+        </Line>
+        <Line Text="[C=13]我是Big Boss，&#xD;&#xA;而你也是……">
+          <Timing Start="12440" End="12778" />
+        </Line>
+        <Line Text="[C=13]不……">
+          <Timing Start="12933" End="13006" />
+        </Line>
+        <Line Text="我們兩個合起來，才是完整的Big Boss">
+          <Timing Start="13060" End="13243" />
+        </Line>
+        <Line Text="[C=13]如今所擁有的一切，是我們創造出來的">
+          <Timing Start="13342" End="13553" />
+        </Line>
+        <Line Text="[C=13]這則故事……這個「傳說」，是屬於我們的">
+          <Timing Start="13624" End="13943" />
+        </Line>
+        <Line Text="[C=13]我們有能力改變這個世界……並藉此改變未來">
+          <Timing Start="14010" End="14272" />
+        </Line>
+        <Line Text="[C=13]我就是你，而你就是我">
+          <Timing Start="14310" End="14493" />
+        </Line>
+        <Line Text="[C=13]不管身在何處，都請你銘記在心">
+          <Timing Start="14560" End="14761" />
+        </Line>
+        <Line Text="[C=13]謝謝你……朋友">
+          <Timing Start="14869" End="15030" />
+        </Line>
+        <Line Text="[C=13]從今天起……">
+          <Timing Start="15130" End="15282" />
+        </Line>
+        <Line Text="你就是Big Boss">
+          <Timing Start="15482" End="15643" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4265968689" Priority="2" Flags="1024" CharacterId="12" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=12] ">
+          <Timing Start="2500" End="2800" />
+        </Line>
+        <Line Text="[C=39] ">
+          <Timing Start="4863" End="5063" />
+        </Line>
+        <Line Text="[C=13] ">
+          <Timing Start="6087" End="6310" />
+        </Line>
+        <Line Text="[C=39] ">
+          <Timing Start="6696" End="6776" />
+        </Line>
+        <Line Text="[C=13]想起來了嗎？">
+          <Timing Start="9981" End="10115" />
+        </Line>
+        <Line Text="想起自己是誰、 ">
+          <Timing Start="10151" End="10257" />
+        </Line>
+        <Line Text="該做什麼？">
+          <Timing Start="10298" End="10448" />
+        </Line>
+        <Line Text="[C=13]多虧了你，我才能逃過一死">
+          <Timing Start="10956" End="11139" />
+        </Line>
+        <Line Text="[C=13]同時，也多虧了你，我才能留下我的痕跡">
+          <Timing Start="11302" End="11510" />
+        </Line>
+        <Line Text="[C=13]而你也……">
+          <Timing Start="11732" End="11863" />
+        </Line>
+        <Line Text="寫下了你自己的歷史">
+          <Timing Start="11904" End="12076" />
+        </Line>
+        <Line Text="[C=13]你活出了你自己的故事">
+          <Timing Start="12173" End="12345" />
+        </Line>
+        <Line Text="[C=13]我是Big Boss，&#xD;&#xA;而你也是……">
+          <Timing Start="12440" End="12778" />
+        </Line>
+        <Line Text="[C=13]不……">
+          <Timing Start="12933" End="13006" />
+        </Line>
+        <Line Text="我們兩個合起來，才是完整的Big Boss">
+          <Timing Start="13060" End="13243" />
+        </Line>
+        <Line Text="[C=13]如今所擁有的一切，是我們創造出來的">
+          <Timing Start="13342" End="13553" />
+        </Line>
+        <Line Text="[C=13]這則故事……這個「傳說」，是屬於我們的">
+          <Timing Start="13624" End="13943" />
+        </Line>
+        <Line Text="[C=13]我們有能力改變這個世界……並藉此改變未來">
+          <Timing Start="14010" End="14272" />
+        </Line>
+        <Line Text="[C=13]我就是你，而你就是我">
+          <Timing Start="14310" End="14493" />
+        </Line>
+        <Line Text="[C=13]不管身在何處，都請你銘記在心">
+          <Timing Start="14560" End="14761" />
+        </Line>
+        <Line Text="[C=13]謝謝你……朋友">
+          <Timing Start="14869" End="15030" />
+        </Line>
+        <Line Text="[C=13]從今天起……">
+          <Timing Start="15130" End="15282" />
+        </Line>
+        <Line Text="你就是Big Boss">
+          <Timing Start="15482" End="15643" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4265968689" Priority="2" Flags="1024" CharacterId="12" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=12] ">
+          <Timing Start="2500" End="2800" />
+        </Line>
+        <Line Text="[C=39] ">
+          <Timing Start="4863" End="5063" />
+        </Line>
+        <Line Text="[C=13] ">
+          <Timing Start="6087" End="6310" />
+        </Line>
+        <Line Text="[C=39] ">
+          <Timing Start="6696" End="6776" />
+        </Line>
+        <Line Text="[C=13]想起來了嗎？">
+          <Timing Start="9981" End="10115" />
+        </Line>
+        <Line Text="想起自己是誰、 ">
+          <Timing Start="10151" End="10257" />
+        </Line>
+        <Line Text="該做什麼？">
+          <Timing Start="10298" End="10448" />
+        </Line>
+        <Line Text="[C=13]多虧了你，我才能逃過一死">
+          <Timing Start="10956" End="11139" />
+        </Line>
+        <Line Text="[C=13]同時，也多虧了你，我才能留下我的痕跡">
+          <Timing Start="11302" End="11510" />
+        </Line>
+        <Line Text="[C=13]而你也……">
+          <Timing Start="11732" End="11863" />
+        </Line>
+        <Line Text="寫下了你自己的歷史">
+          <Timing Start="11904" End="12076" />
+        </Line>
+        <Line Text="[C=13]你活出了你自己的故事">
+          <Timing Start="12173" End="12345" />
+        </Line>
+        <Line Text="[C=13]我是Big Boss，&#xD;&#xA;而你也是……">
+          <Timing Start="12440" End="12778" />
+        </Line>
+        <Line Text="[C=13]不……">
+          <Timing Start="12933" End="13006" />
+        </Line>
+        <Line Text="我們兩個合起來，才是完整的Big Boss">
+          <Timing Start="13060" End="13243" />
+        </Line>
+        <Line Text="[C=13]如今所擁有的一切，是我們創造出來的">
+          <Timing Start="13342" End="13553" />
+        </Line>
+        <Line Text="[C=13]這則故事……這個「傳說」，是屬於我們的">
+          <Timing Start="13624" End="13943" />
+        </Line>
+        <Line Text="[C=13]我們有能力改變這個世界……並藉此改變未來">
+          <Timing Start="14010" End="14272" />
+        </Line>
+        <Line Text="[C=13]我就是你，而你就是我">
+          <Timing Start="14310" End="14493" />
+        </Line>
+        <Line Text="[C=13]不管身在何處，都請你銘記在心">
+          <Timing Start="14560" End="14761" />
+        </Line>
+        <Line Text="[C=13]謝謝你……朋友">
+          <Timing Start="14869" End="15030" />
+        </Line>
+        <Line Text="[C=13]從今天起……">
+          <Timing Start="15130" End="15282" />
+        </Line>
+        <Line Text="你就是Big Boss">
+          <Timing Start="15482" End="15643" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4265968689" Priority="2" Flags="1024" CharacterId="12" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=12] ">
+          <Timing Start="2500" End="2800" />
+        </Line>
+        <Line Text="[C=39] ">
+          <Timing Start="4863" End="5063" />
+        </Line>
+        <Line Text="[C=13] ">
+          <Timing Start="6087" End="6310" />
+        </Line>
+        <Line Text="[C=39] ">
+          <Timing Start="6696" End="6776" />
+        </Line>
+        <Line Text="[C=13]想起來了嗎？">
+          <Timing Start="9981" End="10115" />
+        </Line>
+        <Line Text="想起自己是誰、 ">
+          <Timing Start="10151" End="10257" />
+        </Line>
+        <Line Text="該做什麼？">
+          <Timing Start="10298" End="10448" />
+        </Line>
+        <Line Text="[C=13]多虧了你，我才能逃過一死">
+          <Timing Start="10956" End="11139" />
+        </Line>
+        <Line Text="[C=13]同時，也多虧了你，我才能留下我的痕跡">
+          <Timing Start="11302" End="11510" />
+        </Line>
+        <Line Text="[C=13]而你也……">
+          <Timing Start="11732" End="11863" />
+        </Line>
+        <Line Text="寫下了你自己的歷史">
+          <Timing Start="11904" End="12076" />
+        </Line>
+        <Line Text="[C=13]你活出了你自己的故事">
+          <Timing Start="12173" End="12345" />
+        </Line>
+        <Line Text="[C=13]我是Big Boss，&#xD;&#xA;而你也是……">
+          <Timing Start="12440" End="12778" />
+        </Line>
+        <Line Text="[C=13]不……">
+          <Timing Start="12933" End="13006" />
+        </Line>
+        <Line Text="我們兩個合起來，才是完整的Big Boss">
+          <Timing Start="13060" End="13243" />
+        </Line>
+        <Line Text="[C=13]如今所擁有的一切，是我們創造出來的">
+          <Timing Start="13342" End="13553" />
+        </Line>
+        <Line Text="[C=13]這則故事……這個「傳說」，是屬於我們的">
+          <Timing Start="13624" End="13943" />
+        </Line>
+        <Line Text="[C=13]我們有能力改變這個世界……並藉此改變未來">
+          <Timing Start="14010" End="14272" />
+        </Line>
+        <Line Text="[C=13]我就是你，而你就是我">
+          <Timing Start="14310" End="14493" />
+        </Line>
+        <Line Text="[C=13]不管身在何處，都請你銘記在心">
+          <Timing Start="14560" End="14761" />
+        </Line>
+        <Line Text="[C=13]謝謝你……朋友">
+          <Timing Start="14869" End="15030" />
+        </Line>
+        <Line Text="[C=13]從今天起……">
+          <Timing Start="15130" End="15282" />
+        </Line>
+        <Line Text="你就是Big Boss">
+          <Timing Start="15482" End="15643" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4265968689" Priority="2" Flags="1024" CharacterId="12" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=12] ">
+          <Timing Start="2500" End="2800" />
+        </Line>
+        <Line Text="[C=39] ">
+          <Timing Start="4863" End="5063" />
+        </Line>
+        <Line Text="[C=13] ">
+          <Timing Start="6087" End="6310" />
+        </Line>
+        <Line Text="[C=39] ">
+          <Timing Start="6696" End="6776" />
+        </Line>
+        <Line Text="[C=13]想起來了嗎？">
+          <Timing Start="9981" End="10115" />
+        </Line>
+        <Line Text="想起自己是誰、 ">
+          <Timing Start="10151" End="10257" />
+        </Line>
+        <Line Text="該做什麼？">
+          <Timing Start="10298" End="10448" />
+        </Line>
+        <Line Text="[C=13]多虧了你，我才能逃過一死">
+          <Timing Start="10956" End="11139" />
+        </Line>
+        <Line Text="[C=13]同時，也多虧了你，我才能留下我的痕跡">
+          <Timing Start="11302" End="11510" />
+        </Line>
+        <Line Text="[C=13]而你也……">
+          <Timing Start="11732" End="11863" />
+        </Line>
+        <Line Text="寫下了你自己的歷史">
+          <Timing Start="11904" End="12076" />
+        </Line>
+        <Line Text="[C=13]你活出了你自己的故事">
+          <Timing Start="12173" End="12345" />
+        </Line>
+        <Line Text="[C=13]我是Big Boss，&#xD;&#xA;而你也是……">
+          <Timing Start="12440" End="12778" />
+        </Line>
+        <Line Text="[C=13]不……">
+          <Timing Start="12933" End="13006" />
+        </Line>
+        <Line Text="我們兩個合起來，才是完整的Big Boss">
+          <Timing Start="13060" End="13243" />
+        </Line>
+        <Line Text="[C=13]如今所擁有的一切，是我們創造出來的">
+          <Timing Start="13342" End="13553" />
+        </Line>
+        <Line Text="[C=13]這則故事……這個「傳說」，是屬於我們的">
+          <Timing Start="13624" End="13943" />
+        </Line>
+        <Line Text="[C=13]我們有能力改變這個世界……並藉此改變未來">
+          <Timing Start="14010" End="14272" />
+        </Line>
+        <Line Text="[C=13]我就是你，而你就是我">
+          <Timing Start="14310" End="14493" />
+        </Line>
+        <Line Text="[C=13]不管身在何處，都請你銘記在心">
+          <Timing Start="14560" End="14761" />
+        </Line>
+        <Line Text="[C=13]謝謝你……朋友">
+          <Timing Start="14869" End="15030" />
+        </Line>
+        <Line Text="[C=13]從今天起……">
+          <Timing Start="15130" End="15282" />
+        </Line>
+        <Line Text="你就是Big Boss">
+          <Timing Start="15482" End="15643" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4265968689" Priority="2" Flags="1024" CharacterId="12" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=12] ">
+          <Timing Start="2500" End="2800" />
+        </Line>
+        <Line Text="[C=39] ">
+          <Timing Start="4863" End="5063" />
+        </Line>
+        <Line Text="[C=13] ">
+          <Timing Start="6087" End="6310" />
+        </Line>
+        <Line Text="[C=39] ">
+          <Timing Start="6696" End="6776" />
+        </Line>
+        <Line Text="[C=13]想起來了嗎？">
+          <Timing Start="9981" End="10115" />
+        </Line>
+        <Line Text="想起自己是誰、 ">
+          <Timing Start="10151" End="10257" />
+        </Line>
+        <Line Text="該做什麼？">
+          <Timing Start="10298" End="10448" />
+        </Line>
+        <Line Text="[C=13]多虧了你，我才能逃過一死">
+          <Timing Start="10956" End="11139" />
+        </Line>
+        <Line Text="[C=13]同時，也多虧了你，我才能留下我的痕跡">
+          <Timing Start="11302" End="11510" />
+        </Line>
+        <Line Text="[C=13]而你也……">
+          <Timing Start="11732" End="11863" />
+        </Line>
+        <Line Text="寫下了你自己的歷史">
+          <Timing Start="11904" End="12076" />
+        </Line>
+        <Line Text="[C=13]你活出了你自己的故事">
+          <Timing Start="12173" End="12345" />
+        </Line>
+        <Line Text="[C=13]我是Big Boss，&#xD;&#xA;而你也是……">
+          <Timing Start="12440" End="12778" />
+        </Line>
+        <Line Text="[C=13]不……">
+          <Timing Start="12933" End="13006" />
+        </Line>
+        <Line Text="我們兩個合起來，才是完整的Big Boss">
+          <Timing Start="13060" End="13243" />
+        </Line>
+        <Line Text="[C=13]如今所擁有的一切，是我們創造出來的">
+          <Timing Start="13342" End="13553" />
+        </Line>
+        <Line Text="[C=13]這則故事……這個「傳說」，是屬於我們的">
+          <Timing Start="13624" End="13943" />
+        </Line>
+        <Line Text="[C=13]我們有能力改變這個世界……並藉此改變未來">
+          <Timing Start="14010" End="14272" />
+        </Line>
+        <Line Text="[C=13]我就是你，而你就是我">
+          <Timing Start="14310" End="14493" />
+        </Line>
+        <Line Text="[C=13]不管身在何處，都請你銘記在心">
+          <Timing Start="14560" End="14761" />
+        </Line>
+        <Line Text="[C=13]謝謝你……朋友">
+          <Timing Start="14869" End="15030" />
+        </Line>
+        <Line Text="[C=13]從今天起……">
+          <Timing Start="15130" End="15282" />
+        </Line>
+        <Line Text="你就是Big Boss">
+          <Timing Start="15482" End="15643" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4265968689" Priority="2" Flags="1024" CharacterId="12" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=12] ">
+          <Timing Start="2500" End="2800" />
+        </Line>
+        <Line Text="[C=39] ">
+          <Timing Start="4863" End="5063" />
+        </Line>
+        <Line Text="[C=13] ">
+          <Timing Start="6087" End="6310" />
+        </Line>
+        <Line Text="[C=39] ">
+          <Timing Start="6696" End="6776" />
+        </Line>
+        <Line Text="[C=13]想起來了嗎？">
+          <Timing Start="9981" End="10115" />
+        </Line>
+        <Line Text="想起自己是誰、 ">
+          <Timing Start="10151" End="10257" />
+        </Line>
+        <Line Text="該做什麼？">
+          <Timing Start="10298" End="10448" />
+        </Line>
+        <Line Text="[C=13]多虧了你，我才能逃過一死">
+          <Timing Start="10956" End="11139" />
+        </Line>
+        <Line Text="[C=13]同時，也多虧了你，我才能留下我的痕跡">
+          <Timing Start="11302" End="11510" />
+        </Line>
+        <Line Text="[C=13]而你也……">
+          <Timing Start="11732" End="11863" />
+        </Line>
+        <Line Text="寫下了你自己的歷史">
+          <Timing Start="11904" End="12076" />
+        </Line>
+        <Line Text="[C=13]你活出了你自己的故事">
+          <Timing Start="12173" End="12345" />
+        </Line>
+        <Line Text="[C=13]我是Big Boss，&#xD;&#xA;而你也是……">
+          <Timing Start="12440" End="12778" />
+        </Line>
+        <Line Text="[C=13]不……">
+          <Timing Start="12933" End="13006" />
+        </Line>
+        <Line Text="我們兩個合起來，才是完整的Big Boss">
+          <Timing Start="13060" End="13243" />
+        </Line>
+        <Line Text="[C=13]如今所擁有的一切，是我們創造出來的">
+          <Timing Start="13342" End="13553" />
+        </Line>
+        <Line Text="[C=13]這則故事……這個「傳說」，是屬於我們的">
+          <Timing Start="13624" End="13943" />
+        </Line>
+        <Line Text="[C=13]我們有能力改變這個世界……並藉此改變未來">
+          <Timing Start="14010" End="14272" />
+        </Line>
+        <Line Text="[C=13]我就是你，而你就是我">
+          <Timing Start="14310" End="14493" />
+        </Line>
+        <Line Text="[C=13]不管身在何處，都請你銘記在心">
+          <Timing Start="14560" End="14761" />
+        </Line>
+        <Line Text="[C=13]謝謝你……朋友">
+          <Timing Start="14869" End="15030" />
+        </Line>
+        <Line Text="[C=13]從今天起……">
+          <Timing Start="15130" End="15282" />
+        </Line>
+        <Line Text="你就是Big Boss">
+          <Timing Start="15482" End="15643" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4265968689" Priority="2" Flags="1024" CharacterId="12" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=12] ">
+          <Timing Start="2500" End="2800" />
+        </Line>
+        <Line Text="[C=39] ">
+          <Timing Start="4863" End="5063" />
+        </Line>
+        <Line Text="[C=13] ">
+          <Timing Start="6087" End="6310" />
+        </Line>
+        <Line Text="[C=39] ">
+          <Timing Start="6696" End="6776" />
+        </Line>
+        <Line Text="[C=13]想起來了嗎？">
+          <Timing Start="9981" End="10115" />
+        </Line>
+        <Line Text="想起自己是誰、 ">
+          <Timing Start="10151" End="10257" />
+        </Line>
+        <Line Text="該做什麼？">
+          <Timing Start="10298" End="10448" />
+        </Line>
+        <Line Text="[C=13]多虧了你，我才能逃過一死">
+          <Timing Start="10956" End="11139" />
+        </Line>
+        <Line Text="[C=13]同時，也多虧了你，我才能留下我的痕跡">
+          <Timing Start="11302" End="11510" />
+        </Line>
+        <Line Text="[C=13]而你也……">
+          <Timing Start="11732" End="11863" />
+        </Line>
+        <Line Text="寫下了你自己的歷史">
+          <Timing Start="11904" End="12076" />
+        </Line>
+        <Line Text="[C=13]你活出了你自己的故事">
+          <Timing Start="12173" End="12345" />
+        </Line>
+        <Line Text="[C=13]我是Big Boss，&#xD;&#xA;而你也是……">
+          <Timing Start="12440" End="12778" />
+        </Line>
+        <Line Text="[C=13]不……">
+          <Timing Start="12933" End="13006" />
+        </Line>
+        <Line Text="我們兩個合起來，才是完整的Big Boss">
+          <Timing Start="13060" End="13243" />
+        </Line>
+        <Line Text="[C=13]如今所擁有的一切，是我們創造出來的">
+          <Timing Start="13342" End="13553" />
+        </Line>
+        <Line Text="[C=13]這則故事……這個「傳說」，是屬於我們的">
+          <Timing Start="13624" End="13943" />
+        </Line>
+        <Line Text="[C=13]我們有能力改變這個世界……並藉此改變未來">
+          <Timing Start="14010" End="14272" />
+        </Line>
+        <Line Text="[C=13]我就是你，而你就是我">
+          <Timing Start="14310" End="14493" />
+        </Line>
+        <Line Text="[C=13]不管身在何處，都請你銘記在心">
+          <Timing Start="14560" End="14761" />
+        </Line>
+        <Line Text="[C=13]謝謝你……朋友">
+          <Timing Start="14869" End="15030" />
+        </Line>
+        <Line Text="[C=13]從今天起……">
+          <Timing Start="15130" End="15282" />
+        </Line>
+        <Line Text="你就是Big Boss">
+          <Timing Start="15482" End="15643" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4282652380" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="同時，也多虧了你，我才能留下我的痕跡">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4282652380" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="同時，也多虧了你，我才能留下我的痕跡">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4282652380" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="同時，也多虧了你，我才能留下我的痕跡">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4282652380" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="同時，也多虧了你，我才能留下我的痕跡">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+  </Entries>
+</SubpFile>

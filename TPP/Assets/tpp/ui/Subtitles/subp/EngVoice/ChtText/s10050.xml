@@ -1,0 +1,739 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SubpFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Entries>
+    <Entry Id="620486" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="嗯？她在做什麼？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="81294308" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="難道是那名狙擊手……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="135469674" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="簡直就像把自己的位置&#xD;&#xA;清楚告訴你一樣">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="165229511" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，殺了她">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="243291542" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="別讓她得意忘形了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="255041710" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="她跟&lt;I=R=骷髏部隊|Skulls&gt;一定是一夥的&#xD;&#xA;或是其他更厲害的角色……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="367953195" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="等一下，殺掉她太可惜了&#xD;&#xA;把她帶回來">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="408949467" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="結束了……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="444362437" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=靜寂|Quiet&gt;，無聲的狙擊手……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="540840576" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="女狙擊手……">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="「&lt;I=R=靜寂|Quiet&gt;」……" />
+      </Lines>
+    </Entry>
+    <Entry Id="597457031" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="制伏&lt;I=R=靜寂|Quiet&gt;不屬於任務範疇">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="633368217" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="如果她是Cipher的手下，那她到底有什麼目的？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="682146703" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="她是替Cipher工作的人">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="688937714" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="不能讓她踏上母基地">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="738844265" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="781055248" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="難道她是想說「下次就會殺了你」嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="820319564" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="敵人向你下戰帖啦">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="891675049" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="是&lt;I=R=靜寂|Quiet&gt;下的手嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="896659264" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="她是Cipher的手下！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="938747670" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，&lt;I=R=靜寂|Quiet&gt;是重要的情報來源">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="978293300" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="你要看到什麼時候？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="991542027" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="喂，Boss">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1021909437" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="敵人就在&lt;I=R=雷射瞄準器|laser sight&gt;的另一邊">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1090682420" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，專注在你的任務上，跟艾默里奇接觸">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1102397603" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="是&lt;I=R=靜寂|Quiet&gt;手下的犧牲者嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1157628194" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，她跟Cipher是一道的">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1265820049" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="太危險了，殺掉她">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1266013614" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="由你來決定">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1287803557" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=16]肥魚脫鉤了啊……">
+          <Timing Start="5190" End="5361" />
+        </Line>
+        <Line Text="真可惜，她可不是普通獵物">
+          <Timing Start="5378" End="5603" />
+        </Line>
+        <Line Text="[C=15]我沒差，反正我們不打算收她">
+          <Timing Start="5717" End="6000" />
+        </Line>
+        <Line Text="[C=15]Boss，我有話要和你說，趕快回到母基地來&#xD;&#xA;其他事情先延後">
+          <Timing Start="6045" End="6541" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1308595790" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="敵人不是普通的狙擊手">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1415705593" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="肥魚脫鉤了啊……">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="真可惜，她可不是普通獵物" />
+      </Lines>
+    </Entry>
+    <Entry Id="1518920262" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=靜寂|Quiet&gt;？！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1527839901" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="算帳不必急於一時，&#xD;&#xA;留得青山在，不怕沒柴燒">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1538064056" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="竟然連一般蘇聯兵都被當作目標，&#xD;&#xA;她是在保護前面的什麼嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1553184552" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="這是你的決定，我只希望你不會後悔">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1558520109" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="做得好，Boss，&#xD;&#xA;你竟然有辦法活捉她">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1565176680" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="你打算就這樣放著那個狙擊手不管嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1657909326" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="蘇聯兵……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1670145759" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，小心一點">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1806350930" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，靠近之後再給她最後一擊">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1810427985" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="自以為她已經摸透你的斤兩了是吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1840292070" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="不然就好好辦正事">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1893050603" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="你腦袋裡打什麼主意，快說出來">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1922968628" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=15]女狙擊手……">
+          <Timing Start="243" End="369" />
+        </Line>
+        <Line Text="「&lt;I=R=靜寂|Quiet&gt;」……">
+          <Timing Start="397" End="446" />
+        </Line>
+        <Line Text="[C=15]是Cipher派來的殺手">
+          <Timing Start="550" End="673" />
+        </Line>
+        <Line Text="[C=15]Boss，殺了她">
+          <Timing Start="1320" End="1383" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2049512766" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="你要和她一決勝負嗎……？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2055166536" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="那傢伙是&lt;I=R=骷髏部隊|Skulls&gt;的同夥，&#xD;&#xA;趕快殺掉她">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2099211438" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="當心。&lt;I=R=靜寂|Quiet&gt;這傢伙可是玩真的">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2134264116" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="有&lt;I=R=雷射瞄準器|laser sight&gt;正瞄準你的腦袋！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2138632674" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="居然不確認敵人嚥下最後一口氣，&#xD;&#xA;真是太不像你了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2192779385" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="很好">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2310619329" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="除掉她了嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2405506392" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="要是隨便跑出去，會被當作靶子的">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2440448477" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="難道在沖澡……？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2468236083" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="他是在那裡被狙擊，還是……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2489942648" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，我有話要和你說，趕快回到母基地來&#xD;&#xA;其他事情先延後">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2524932601" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，你該不會打算把她帶回來吧？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2560569162" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="說不定她會醒過來，再次追殺你">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2665643849" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，這場決鬥會在一瞬間分出勝負">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2676798371" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="你的動作最好比她快">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2696236074" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="他是希望我們協助他&#xD;&#xA;逃離東方陣營的研究人員……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2710074296" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="我可不會回收她">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2710965561" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="趕快讓她永遠&lt;I=R=靜寂|Quiet&gt;吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2749558893" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="你也上去">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2786077149" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們需要人監視她">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2793124509" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="對我們來說也是相當重要的人物">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2805995574" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=靜寂|Quiet&gt;絕對是&lt;I=R=骷髏部隊|Skulls&gt;的一員">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2841909162" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="艾默里奇想要在前面的&#xD;&#xA;發電廠和我們碰頭">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2842723055" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，你知道我一向支持你……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2895847650" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="那說不定是引誘我們出來的&lt;I=R=陷阱|booby trap&gt;？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2899735052" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="你打算放著她不管？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2925632136" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="我沒差，反正我們不打算收她">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2932493439" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，小心！快找掩護！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3016855242" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="讓&lt;I=R=靜寂|Quiet&gt;先上去">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3080203095" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="話說回來，她的「能力」……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3138311207" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="雖然你已經快要離開&lt;I=R=殺戮區|kill zone&gt;的範圍了……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3210220513" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="那前面就是瑟拉克發電廠">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3218449600" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="這個&lt;I=R=靜寂|Quiet&gt;肯定有過人的自信，才敢待在相同的狙擊點">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3247223600" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="除非你有十足把握，否則最好避免不必要的戰鬥">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3247677755" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="但是如果你把她帶回來，我也只能殺了她">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3258037557" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="你仔細考慮看看">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3315745999" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="你沒事吧，Boss？！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3325314987" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="離開狙擊手的&lt;I=R=殺戮區|kill zone&gt;，&#xD;&#xA;往瑟拉克發電廠前進">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3333983002" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，不行……！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3347643648" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，別勉強自己">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3355499037" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="不需要殺掉她">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3438060255" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3531772058" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="她的位置在哪裡……？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3579656211" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="她在哼歌？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3588811354" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="但是你也被她當作目標了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3618682065" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="把她帶回來&#xD;&#xA;我想知道她的能力到底是什麼">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3622943338" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="她在哼歌……？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3686192899" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="一旦曝光了，待在相同的地點並不聰明">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3689031671" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，試著從射線推測對手的位置">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3752956483" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="我會派出回收用直昇機">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3858157434" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="這麼高竿的狙擊手竟然使用&lt;I=R=雷射瞄準器|laser sight&gt;？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4080882393" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="可以迂迴前進或在移動前先分散敵人的注意力">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4141558425" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="好一個自視甚高的狙擊手">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4176522675" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="不要引狼入室">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4216488400" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="是Cipher派來的殺手">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4235681497" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="敵人的視線沒有遮蔽">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4248302385" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="而且我們根本摸不透她的「能力」……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4275651735" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss已經做出決定了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+  </Entries>
+</SubpFile>

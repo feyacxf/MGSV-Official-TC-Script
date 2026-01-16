@@ -1,0 +1,437 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SubpFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Entries>
+    <Entry Id="197672698" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="要把白色曼巴帶回來，&#xD;&#xA;必須先讓他「喪失抵抗能力」">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="213000500" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="但他在當地黑名單排行第一">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="232692358" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="Pidina, nge yandi yina ya bo &#xD;&#xA;ke bingaka 'Nyoka ya mpembe'.">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="246477525" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="手段不限，要用麻醉槍還是CQC都行">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="316727755" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="他是少年兵的指揮官">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="324570878" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="460997510" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="Kima mosi ke songa mono nde &#xD;&#xA;yai zina ya bibuti pesaka nge ve.">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="574443379" Priority="2" Flags="1024" CharacterId="136" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="716038138" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="趁他還沒醒來之前，把他揹到&lt;I=R=降落區|LZ&gt;">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="718031250" Priority="2" Flags="1024" CharacterId="136" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="844976554" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="聽起來是個「恐怖」的混小子">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1072131657" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，不過是個小孩，你要花多少時間對付他？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1086674963" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="他們都還是孩子">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1095914398" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="快前往&lt;I=R=瑪薩村|Bwala ya Masa&gt;">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1097570872" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="鎖定河邊的大型船隻">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1111633826" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="要是他清楚這一點，那我還低估他了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1214147937" Priority="2" Flags="1024" CharacterId="136" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1214147937" Priority="2" Flags="1024" CharacterId="136" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1245630512" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="但不得不說……他還挺有一套的">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1293206022" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="正如他的名字，&#xD;&#xA;白色曼巴的一切人身資料都是「空白」">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1327962344" Priority="29" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="廢棄漁船……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1409184644" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=13]你就是白色曼巴嗎？">
+          <Timing Start="906" End="1326" />
+        </Line>
+        <Line Text="[C=13]我猜那不是你父母替你取的名字吧">
+          <Timing Start="2360" End="2840" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1604456754" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="除了戰鬥，他們不知道其他活下去的方法">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1779615487" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="讓他看看你們之間實力的差距">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1821444555" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1821444555" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1841986706" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="只要回收指揮官，&#xD;&#xA;孩子們也就不得不投降">
+          <Timing Start="0" End="448" />
+        </Line>
+        <Line Text="這麼一來目前的情況也會收斂不少吧">
+          <Timing Start="500" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1860127072" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="白色曼巴的巢穴就在河邊的廢棄船隻裡">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1914074456" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="某一天，他突然出現在&lt;I=R=瑪薩村|Bwala ya Masa&gt;，&#xD;&#xA;將孩子們組織成戰鬥部隊……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1987564010" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="趁他一發動攻勢露出破綻時，&#xD;&#xA;就用CQC打倒他">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2102806892" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="前往&lt;I=R=瑪薩村|Bwala ya Masa&gt;河邊的廢棄船隻">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2157775660" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="是白色曼巴部隊的少年……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2171249246" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="想辦法給他一點教訓就對了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2193884768" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="那個「指揮官」對打倒你很有自信是吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2241505792" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="那個小鬼，在發動攻擊之後全身都是破綻，&#xD;&#xA;……看來他已經被衝動給支配了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2244950059" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="你成功讓目標失去抵抗能力了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2259906414" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="雖然卑鄙，但他懂得如何生存">
+          <Timing Start="0" End="222" />
+        </Line>
+        <Line Text="「活下來就贏了」">
+          <Timing Start="268" End="445" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2287859722" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="你輸了，「指揮官」">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2322391943" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="回收白色曼巴">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2378302219" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2432179293" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="他或許年紀還小，但絕對不好對付">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2457917805" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="所有人都不能殺害，指揮官也一樣">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2673488762" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="看來「下課」了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2808647151" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="當地人稱他「&lt;I=R=白色曼巴|Nyoka ya Mpembe&gt;」，&#xD;&#xA;也就是白色毒蛇">
+          <Timing Start="0" End="296" />
+        </Line>
+        <Line Text="所有人都畏懼他">
+          <Timing Start="320" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2860854368" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3019782513" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="我猜那不是你父母替你取的名字吧">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3338789722" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="替這片土地帶來了&lt;I=R=新秩序|new order&gt;">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3622667611" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=13]你輸了，「指揮官」">
+          <Timing Start="3190" End="3350" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3690591994" Priority="2" Flags="1024" CharacterId="136" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3696863813" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="要用麻醉槍還是CQC，什麼方法都可以">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3833831680" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="目標白色曼巴突然出現在這個村子，&#xD;&#xA;主宰了所有孩子">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3889095797" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="從此以後，附近的村子就飽受掠奪與暴行之苦">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3955108827" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="那小鬼打算四處躲藏，&#xD;&#xA;從黑暗處偷襲你吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3992559134" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="若是有什麼萬一，就讓他們昏厥或昏睡，&#xD;&#xA;使他們無法抵抗">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4102568223" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="接下來只要把他帶到&lt;I=R=降落區|LZ&gt;就行了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4178481795" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="你就是白色曼巴嗎？">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4223814884" Priority="29" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="這裡就是指揮官「白色曼巴」的住處">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4224875623" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="捉住少年兵的指揮官白色曼巴，&#xD;&#xA;將他回收至母基地">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4287736670" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="他們有槍，而且知道如何使用">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4291465006" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="了不起，Boss">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+  </Entries>
+</SubpFile>

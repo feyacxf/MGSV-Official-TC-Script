@@ -1,0 +1,4361 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SubpFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Entries>
+    <Entry Id="3820881" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="有鑑於東方陣營近來於美蘇核武競賽中動作頻頻，">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="美方主張提出新的「防禦計畫」與之對抗" />
+      </Lines>
+    </Entry>
+    <Entry Id="3820881" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="有鑑於東方陣營近來於美蘇核武競賽中動作頻頻，">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="美方主張提出新的「防禦計畫」與之對抗" />
+      </Lines>
+    </Entry>
+    <Entry Id="55437752" Priority="2" Flags="1024" CharacterId="62" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="63138380" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="來吧">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="68629958" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="是的、是的，我明白。你想知道自己昏迷了多久……">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="69704591" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=護士|nurse&gt;！ ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="95592847" Priority="2" Flags="1024" CharacterId="32" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="96005554" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="在那之前，讓我們好好學習如何共存吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="106069233" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="做得好">
+          <Timing Start="0" End="105" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="118706435" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=33]該走了！快啊！">
+          <Timing Start="3336" End="3436" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="131016422" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="然而據有關當局表示，飛機失事原因為在空中發生爆炸，成因不明">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="131016422" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="然而據有關當局表示，飛機失事原因為在空中發生爆炸，成因不明">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="143252275" Priority="2" Flags="1024" CharacterId="60" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="147000721" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="如果聽得見我說什麼，">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="就點點頭" />
+      </Lines>
+    </Entry>
+    <Entry Id="147646499" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="[L=gr]幫個忙！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="159690362" Priority="2" Flags="1024" CharacterId="53" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=53]還沒結束。隔壁床的傷患看見我的臉了……">
+          <Timing Start="1820" End="2186" />
+        </Line>
+        <Line Text="當然">
+          <Timing Start="2276" End="2403" />
+        </Line>
+        <Line Text="……我會照辦">
+          <Timing Start="2420" End="2553" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="165353642" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="身體壓低，保持安靜">
+          <Timing Start="0" End="117" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="168639486" Priority="2" Flags="1024" CharacterId="276" AdditionalLength="0">
+      <Lines>
+        <Line Text="今天深夜沿岸地區將有可能下大雨">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="168639486" Priority="2" Flags="1024" CharacterId="276" AdditionalLength="0">
+      <Lines>
+        <Line Text="今天深夜沿岸地區將有可能下大雨">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="173416270" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="177850251" Priority="2" Flags="1024" CharacterId="276" AdditionalLength="0">
+      <Lines>
+        <Line Text="各位聽眾早安！今天就讓我們從這首歌開始吧請好好欣賞">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="177850251" Priority="2" Flags="1024" CharacterId="276" AdditionalLength="0">
+      <Lines>
+        <Line Text="各位聽眾早安！今天就讓我們從這首歌開始吧請好好欣賞">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="193086147" Priority="2" Flags="1024" CharacterId="32" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="213174730" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="好啊">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="213395778" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="「奧運為象徵世界和平的大會，&#xD;&#xA; 不應淪為各國間以牙還牙的報復工具。」">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="213395778" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="「奧運為象徵世界和平的大會，&#xD;&#xA; 不應淪為各國間以牙還牙的報復工具。」">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="222852665" Priority="2" Flags="1024" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="你看那！">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="226929555" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="請放輕鬆">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="我們有的是時間" />
+      </Lines>
+    </Entry>
+    <Entry Id="239080866" Priority="2" Flags="1024" CharacterId="276" AdditionalLength="0">
+      <Lines>
+        <Line Text="請各位慢慢欣賞">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="239080866" Priority="2" Flags="1024" CharacterId="276" AdditionalLength="0">
+      <Lines>
+        <Line Text="請各位慢慢欣賞">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="264328174" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="不要被探照燈照到">
+          <Timing Start="0" End="160" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="269520083" Priority="2" Flags="1024" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=33]那是什麼玩意？">
+          <Timing Start="1100" End="1203" />
+        </Line>
+        <Line Text="[C=33]有東西過來了！">
+          <Timing Start="2343" End="2446" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="274706325" Priority="2" Flags="1024" CharacterId="276" AdditionalLength="0">
+      <Lines>
+        <Line Text="以下為您帶來天氣預報">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="274706325" Priority="2" Flags="1024" CharacterId="276" AdditionalLength="0">
+      <Lines>
+        <Line Text="以下為您帶來天氣預報">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="284041593" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="看上面">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="285632311" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="沿著樓梯下去吧">
+          <Timing Start="0" End="151" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="288095421" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=21][L=gr]你聽得見嗎？">
+          <Timing Start="400" End="476" />
+        </Line>
+        <Line Text="[C=21][L=gr]你聽得見嗎？">
+          <Timing Start="1476" End="1555" />
+        </Line>
+        <Line Text="[C=21]你聽得見嗎？">
+          <Timing Start="2306" End="2427" />
+        </Line>
+        <Line Text="[C=21]是不是沒辦法說話？ ">
+          <Timing Start="2700" End="2937" />
+        </Line>
+        <Line Text="頭動得了嗎？">
+          <Timing Start="3022" End="3237" />
+        </Line>
+        <Line Text="[C=21]如果聽得見我說什麼，">
+          <Timing Start="3560" End="3739" />
+        </Line>
+        <Line Text="就點點頭">
+          <Timing Start="3752" End="3880" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="292917104" Priority="2" Flags="1024" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="有東西過來了！">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="322549386" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="328232698" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="米勒在訓練反政府游擊隊時被蘇聯軍抓住了">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="374532961" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="啊？昏迷了太久，需要有人幫你更新一下世界情勢嗎？">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="四年前，蘇聯入侵了阿富汗&#xD;&#xA;在西方陣營協助下，伊斯蘭教徒紛紛起而抵抗" />
+      </Lines>
+    </Entry>
+    <Entry Id="381549020" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="走這邊，快一點！">
+          <Timing Start="0" End="83" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="382477975" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="截至搜救行動結束為止，本起空難事件一共造成94名旅客死亡，32名失蹤">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="382477975" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="截至搜救行動結束為止，本起空難事件一共造成94名旅客死亡，32名失蹤">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="384180174" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="等一下">
+          <Timing Start="0" End="72" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="384710993" Priority="2" Flags="1024" CharacterId="76" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="391147282" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="就是這樣">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="394923675" Priority="2" Flags="1024" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="需要提振一下精神嗎？">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="來……" />
+      </Lines>
+    </Entry>
+    <Entry Id="402269883" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="失去了Boss，還有過去曾和他一起建構的未來">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="403305642" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="沒錯，有些人希望&#xD;&#xA;你永遠都別醒來">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="404033403" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="嗯，我們搭那個去">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="那是一艘捕鯨船" />
+        <Line Text="&lt;I=R=國際捕鯨委員會|IWC&gt;最近越來越囉嗦，&#xD;&#xA;很便宜就把這艘船弄到手了" />
+      </Lines>
+    </Entry>
+    <Entry Id="405788575" Priority="2" Flags="1024" CharacterId="276" AdditionalLength="0">
+      <Lines>
+        <Line Text="下一首歌">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="405788575" Priority="2" Flags="1024" CharacterId="276" AdditionalLength="0">
+      <Lines>
+        <Line Text="下一首歌">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="409458644" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="糟糕！">
+          <Timing Start="0" End="90" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="414617675" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="美國總統雷根強調該防禦計畫將會&#xD;&#xA;「充分運用美國在太空科技競賽中所發展的技術，">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="和民間緊密合作。」" />
+      </Lines>
+    </Entry>
+    <Entry Id="414617675" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="美國總統雷根強調該防禦計畫將會&#xD;&#xA;「充分運用美國在太空科技競賽中所發展的技術，">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="和民間緊密合作。」" />
+      </Lines>
+    </Entry>
+    <Entry Id="417876236" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="快點！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="428229016" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="430382230" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="走這邊">
+          <Timing Start="0" End="63" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="433506453" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="不准動">
+          <Timing Start="0" End="109" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="440596091" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="這是你唯一的活命機會">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="447467160" Priority="2" Flags="1024" CharacterId="32" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="457988125" Priority="2" Flags="1024" CharacterId="79" AdditionalLength="0">
+      <Lines>
+        <Line Text="沒有">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="468117810" Priority="2" Flags="1024" CharacterId="59" AdditionalLength="0">
+      <Lines>
+        <Line Text="在這邊">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="475371319" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="大部分的碎片都已移除，不過……">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="如今還有一些留在你的體內" />
+        <Line Text="大多位於你的心臟附近，或在顱骨內部" />
+      </Lines>
+    </Entry>
+    <Entry Id="492801304" Priority="2" Flags="1024" CharacterId="77" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=33]趴下！">
+          <Timing Start="1892" End="1968" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="498867911" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="498867911" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="528160443" Priority="2" Flags="1024" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="553176958" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="如果哪一天你選擇重回Cipher，&#xD;&#xA;那我就會幫助另一位兒子">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="564852189" Priority="10" Flags="1024" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="退後！">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="588142714" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="記憶障礙和腦功能障礙&#xD;&#xA;在這種狀況下固然無法避免，">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="但也不至於會有生命危險" />
+      </Lines>
+    </Entry>
+    <Entry Id="590915762" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=16]上來！">
+          <Timing Start="10207" End="10314" />
+        </Line>
+        <Line Text="[C=16]我不是敵人！">
+          <Timing Start="10333" End="10517" />
+        </Line>
+        <Line Text="[C=16]快點！">
+          <Timing Start="10770" End="10865" />
+        </Line>
+        <Line Text="[C=16]快點！">
+          <Timing Start="11094" End="11220" />
+        </Line>
+        <Line Text="[C=16]抓好！">
+          <Timing Start="11612" End="11682" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="595211530" Priority="2" Flags="1024" CharacterId="31" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="595596264" Priority="2" Flags="1024" CharacterId="276" AdditionalLength="0">
+      <Lines>
+        <Line Text="改編後仍保留原本的曲名&#xD;&#xA;「The Man Who Sold the World」">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="595596264" Priority="2" Flags="1024" CharacterId="276" AdditionalLength="0">
+      <Lines>
+        <Line Text="改編後仍保留原本的曲名&#xD;&#xA;「The Man Who Sold the World」">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="599465480" Priority="2" Flags="1024" CharacterId="276" AdditionalLength="0">
+      <Lines>
+        <Line Text="為您點播今天的第一首歌，">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="599465480" Priority="2" Flags="1024" CharacterId="276" AdditionalLength="0">
+      <Lines>
+        <Line Text="為您點播今天的第一首歌，">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="609387232" Priority="2" Flags="1024" CharacterId="17" AdditionalLength="0">
+      <Lines>
+        <Line Text="[L=gr]他的狀況還不適合動整型手術">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="653220511" Priority="2" Flags="1024" CharacterId="32" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="660295153" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=21]很好。接下來……">
+          <Timing Start="260" End="453" />
+        </Line>
+        <Line Text="[C=21]請放輕鬆">
+          <Timing Start="666" End="854" />
+        </Line>
+        <Line Text="我們有的是時間">
+          <Timing Start="890" End="1043" />
+        </Line>
+        <Line Text="[C=21]我必須告訴你一件事情">
+          <Timing Start="1252" End="1434" />
+        </Line>
+        <Line Text="請仔細聽我說，並請不要驚慌">
+          <Timing Start="1490" End="1916" />
+        </Line>
+        <Line Text="[C=21]你昏迷了很長一段時間">
+          <Timing Start="2050" End="2350" />
+        </Line>
+        <Line Text="[C=21]是的、是的，我明白。你想知道自己昏迷了多久……">
+          <Timing Start="2386" End="2773" />
+        </Line>
+        <Line Text="[C=21]恐怕已經……">
+          <Timing Start="2973" End="3165" />
+        </Line>
+        <Line Text="9年了">
+          <Timing Start="3276" End="3403" />
+        </Line>
+        <Line Text="[C=21]糟糕！">
+          <Timing Start="3613" End="3663" />
+        </Line>
+        <Line Text="[C=21][L=gr]&lt;I=R=護士|nurse&gt;！ ">
+          <Timing Start="3713" End="3790" />
+        </Line>
+        <Line Text="[L=gr]&lt;I=R=護士|nurse&gt;！ ">
+          <Timing Start="3826" End="3909" />
+        </Line>
+        <Line Text="[L=gr]&lt;I=R=護士|nurse&gt;！ ">
+          <Timing Start="3932" End="3992" />
+        </Line>
+        <Line Text="[C=21]&lt;I=R=護士|nurse&gt;！ ">
+          <Timing Start="3996" End="4050" />
+        </Line>
+        <Line Text="[C=21]冷靜！">
+          <Timing Start="4140" End="4220" />
+        </Line>
+        <Line Text="冷靜下來！">
+          <Timing Start="4325" End="4426" />
+        </Line>
+        <Line Text="[C=21]不要慌！">
+          <Timing Start="4503" End="4613" />
+        </Line>
+        <Line Text="[C=21][L=gr]幫個忙！">
+          <Timing Start="4813" End="4886" />
+        </Line>
+        <Line Text="[C=21]不要驚慌">
+          <Timing Start="4953" End="5060" />
+        </Line>
+        <Line Text="[C=21]接下來……">
+          <Timing Start="5130" End="5206" />
+        </Line>
+        <Line Text="[C=21]你不會有事的">
+          <Timing Start="5360" End="5503" />
+        </Line>
+        <Line Text="[C=21]就是這樣">
+          <Timing Start="5713" End="5793" />
+        </Line>
+        <Line Text="[C=21]只管好好休息">
+          <Timing Start="6013" End="6103" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="664302293" Priority="2" Flags="1024" CharacterId="32" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="674839840" Priority="2" Flags="1024" CharacterId="59" AdditionalLength="0">
+      <Lines>
+        <Line Text="[L=gr]你們兩個">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="來吧" />
+      </Lines>
+    </Entry>
+    <Entry Id="685636613" Priority="2" Flags="1024" CharacterId="75" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="685871441" Priority="2" Flags="1024" CharacterId="32" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="703177021" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=15]這到底是……？">
+          <Timing Start="36" End="130" />
+        </Line>
+        <Line Text="[C=15]Boss到底有什麼計畫？">
+          <Timing Start="300" End="593" />
+        </Line>
+        <Line Text="[C=16]真正的Big Boss正和我們分頭行動&#xD;&#xA;他要建立一個新的國家">
+          <Timing Start="756" End="1216" />
+        </Line>
+        <Line Text="[C=15]新的國家……？">
+          <Timing Start="1283" End="1363" />
+        </Line>
+        <Line Text="[C=16]一個真正獨立於一切之外的軍事國家……&#xD;&#xA;真正的「&lt;I=R=世外桃源|Outer Heaven&gt;」">
+          <Timing Start="1440" End="1990" />
+        </Line>
+        <Line Text="[C=16]那是一個為了維持世界均衡而成立的組織&#xD;&#xA;獨立於強權間的角力之外、不受個人利害左右、">
+          <Timing Start="2030" End="2770" />
+        </Line>
+        <Line Text="同時也能跳脫國家間的報復循環&#xD;&#xA;形式上，它當然會是一支軍隊。然而，它具有更重大的意義&#xD;&#xA;Big Boss正在努力打造的，是一個國家">
+          <Timing Start="2781" End="3880" />
+        </Line>
+        <Line Text="[C=16]但是……在一切大功告成之前，&#xD;&#xA;我們得先協助另一位Big Boss">
+          <Timing Start="3956" End="4343" />
+        </Line>
+        <Line Text="[C=16]繼承了他的「&lt;I=R=傳說|meme&gt;」的……&#xD;&#xA;另一道「&lt;I=R=幻影|phantom&gt;」">
+          <Timing Start="4426" End="4806" />
+        </Line>
+        <Line Text="[C=16]這就是Big Boss的計畫">
+          <Timing Start="4906" End="5143" />
+        </Line>
+        <Line Text="[C=15]那就這麼辦吧">
+          <Timing Start="5266" End="5376" />
+        </Line>
+        <Line Text="[C=15]……9年前，我以為自己失去了一切">
+          <Timing Start="5536" End="5913" />
+        </Line>
+        <Line Text="[C=15]但如今，我才算是真正地一無所有">
+          <Timing Start="5993" End="6146" />
+        </Line>
+        <Line Text="[C=15]失去了Boss，還有過去曾和他一起建構的未來">
+          <Timing Start="6210" End="6553" />
+        </Line>
+        <Line Text="[C=16]總有一天，Big Boss的兒子們的時代將會到來">
+          <Timing Start="6723" End="7090" />
+        </Line>
+        <Line Text="[C=16]到時他們想必也將找他做個了斷">
+          <Timing Start="7160" End="7376" />
+        </Line>
+        <Line Text="[C=16]我們得要塑造出那樣的時代。我們彼此都背負著必須扮演的&lt;I=R=角色|role&gt;">
+          <Timing Start="7466" End="7890" />
+        </Line>
+        <Line Text="[C=16]我們必須為革命打下基礎&#xD;&#xA;這是為了兩位Big Boss……一位是本尊，另一位則是幻影">
+          <Timing Start="7926" End="8553" />
+        </Line>
+        <Line Text="[C=15]不……">
+          <Timing Start="8623" End="8670" />
+        </Line>
+        <Line Text="[C=15]我才不管什麼Big Boss">
+          <Timing Start="8833" End="8966" />
+        </Line>
+        <Line Text="[C=15]我會讓&lt;I=R=幻影|phantom&gt;和他的兒子們&#xD;&#xA;成為較強的那一方">
+          <Timing Start="9056" End="9353" />
+        </Line>
+        <Line Text="[C=15]為了達成這個目的……我會扮演好我的&lt;I=R=角色|role&gt;">
+          <Timing Start="9420" End="9710" />
+        </Line>
+        <Line Text="[C=16]這樣啊……">
+          <Timing Start="9930" End="10210" />
+        </Line>
+        <Line Text="[C=16]他們遲早只會剩下其中之一&#xD;&#xA;這世上只能有一個Boss">
+          <Timing Start="10363" End="10966" />
+        </Line>
+        <Line Text="[C=16]他的兒子們註定也得互相對決">
+          <Timing Start="11043" End="11376" />
+        </Line>
+        <Line Text="[C=16]如果哪一天你選擇重回Cipher，&#xD;&#xA;那我就會幫助另一位兒子">
+          <Timing Start="11533" End="11993" />
+        </Line>
+        <Line Text="[C=16]到時，你和我也將成為敵人">
+          <Timing Start="12080" End="12326" />
+        </Line>
+        <Line Text="[C=16]不是你死，就是我亡">
+          <Timing Start="12423" End="12660" />
+        </Line>
+        <Line Text="[C=15]好啊">
+          <Timing Start="12923" End="13040" />
+        </Line>
+        <Line Text="[C=15]我會做好迎接新時代的準備">
+          <Timing Start="13163" End="13300" />
+        </Line>
+        <Line Text="[C=15]在那之前，讓我們好好學習如何共存吧">
+          <Timing Start="13513" End="13920" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="711930345" Priority="2" Flags="1024" CharacterId="276" AdditionalLength="0">
+      <Lines>
+        <Line Text="讓我們進入下一首歌。請好好享受">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="711930345" Priority="2" Flags="1024" CharacterId="276" AdditionalLength="0">
+      <Lines>
+        <Line Text="讓我們進入下一首歌。請好好享受">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="713647931" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="某個人要我幫他辦件事。不，其實是兩件">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="720491203" Priority="2" Flags="1024" CharacterId="65" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="727964703" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="731382561" Priority="2" Flags="1024" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="這裡">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="733196497" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="[L=gr]太荒唐了……！" />
+      </Lines>
+    </Entry>
+    <Entry Id="735875550" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="746629197" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們必須為革命打下基礎&#xD;&#xA;這是為了兩位Big Boss……一位是本尊，另一位則是幻影">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="749485021" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="接著……是去救他">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="764861030" Priority="10" Flags="1024" CharacterId="87" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="764881283" Priority="2" Flags="1024" CharacterId="77" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="767554746" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="早該死去的你，如今卻還活著">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="事情開始動起來了" />
+        <Line Text="到處都是你的敵人&#xD;&#xA;我們得馬上幫你換一張臉孔" />
+      </Lines>
+    </Entry>
+    <Entry Id="780270384" Priority="2" Flags="1024" CharacterId="17" AdditionalLength="0">
+      <Lines>
+        <Line Text="[L=gr]看著我！">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="790997081" Priority="2" Flags="1024" CharacterId="66" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="812331497" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="依我看，他頂多只能再撐兩週">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="828281895" Priority="2" Flags="1024" CharacterId="80" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=80]找到什麼嗎？">
+          <Timing Start="3043" End="3093" />
+        </Line>
+        <Line Text="[C=79]沒有">
+          <Timing Start="3240" End="3306" />
+        </Line>
+        <Line Text="[C=80]他逃到這裡來了。繼續找！">
+          <Timing Start="3456" End="3610" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="845059926" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="你九年前的搭檔。&lt;I=R=和平‧米勒|Kazuhira Miller&gt;">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="859458279" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="859458279" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="863120186" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="很好，保持下去！">
+          <Timing Start="0" End="147" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="863792416" Priority="2" Flags="1024" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="864069433" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="這邊">
+          <Timing Start="0" End="66" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="868990616" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="870864192" Priority="2" Flags="1024" CharacterId="69" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="877201973" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="別動！">
+          <Timing Start="0" End="89" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="898255238" Priority="2" Flags="1024" CharacterId="32" AdditionalLength="0">
+      <Lines>
+        <Line Text="那個女人怎麼了？">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="899415248" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="紅軍的第40軍團。兵力大概10萬左右">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="927895100" Priority="10" Flags="1026" CharacterId="59" AdditionalLength="0">
+      <Lines>
+        <Line Text="喂！">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="走這！" />
+      </Lines>
+    </Entry>
+    <Entry Id="927895100" Priority="10" Flags="1026" CharacterId="59" AdditionalLength="0">
+      <Lines>
+        <Line Text="喂！">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="走這！" />
+      </Lines>
+    </Entry>
+    <Entry Id="939272068" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="那就這麼辦吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="943431161" Priority="2" Flags="1024" CharacterId="68" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="953415134" Priority="2" Flags="1024" CharacterId="67" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="964974691" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="你醒來至今已經一個禮拜了&#xD;&#xA;現在讓我們試著讓你從床上起身吧">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="護士" />
+      </Lines>
+    </Entry>
+    <Entry Id="971645274" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="不對，是這邊">
+          <Timing Start="0" End="170" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="977600885" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="不只是Cipher。全世界都想要你的命">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1000977567" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="接下來……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1020064200" Priority="2" Flags="1024" CharacterId="276" AdditionalLength="0">
+      <Lines>
+        <Line Text="剛才為您點播的是「The Man Who Sold the World」">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1020064200" Priority="2" Flags="1024" CharacterId="276" AdditionalLength="0">
+      <Lines>
+        <Line Text="剛才為您點播的是「The Man Who Sold the World」">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1021443070" Priority="2" Flags="1024" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="這邊……">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1031588497" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="趴倒！按住變更姿勢按鈕">
+          <Timing Start="0" End="226" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1034789889" Priority="2" Flags="1024" CharacterId="53" AdditionalLength="0">
+      <Lines>
+        <Line Text="還沒結束。隔壁床的傷患看見我的臉了……">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="當然" />
+        <Line Text="……我會照辦" />
+      </Lines>
+    </Entry>
+    <Entry Id="1054605340" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="快點，追兵要來了！">
+          <Timing Start="0" End="133" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1056983316" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="知道怎麼開槍嗎？先按住舉起武器按鈕，再按下攻擊按鈕開火">
+          <Timing Start="0" End="556" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1063437843" Priority="2" Flags="1024" CharacterId="32" AdditionalLength="0">
+      <Lines>
+        <Line Text=" " />
+      </Lines>
+    </Entry>
+    <Entry Id="1089463507" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="除了金屬碎片之外，">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="我們還找到了" />
+        <Line Text="人骨和人齒的碎片" />
+      </Lines>
+    </Entry>
+    <Entry Id="1098800712" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="別擔心，總有一天會習慣的，跟我來">
+          <Timing Start="0" End="298" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1102130875" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="我會做好迎接新時代的準備">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1108325752" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="很好。現在來拆掉繃帶">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1110523917" Priority="2" Flags="1024" CharacterId="53" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1179583627" Priority="2" Flags="1024" CharacterId="31" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1205879499" Priority="2" Flags="1024" CharacterId="55" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=55]救我……">
+          <Timing Start="560" End="636" />
+        </Line>
+        <Line Text="[C=55]我不想死……！">
+          <Timing Start="750" End="856" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1210908494" Priority="2" Flags="1024" CharacterId="276" AdditionalLength="0">
+      <Lines>
+        <Line Text="今天是陰天，白天時偶爾可能放晴">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1210908494" Priority="2" Flags="1024" CharacterId="276" AdditionalLength="0">
+      <Lines>
+        <Line Text="今天是陰天，白天時偶爾可能放晴">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1245820117" Priority="2" Flags="1024" CharacterId="32" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1254577605" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1256866620" Priority="2" Flags="1024" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="走樓梯吧">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1258723547" Priority="2" Flags="1024" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=33]我來吸引注意力">
+          <Timing Start="4330" End="4460" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1261735620" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="那是一個為了維持世界均衡而成立的組織&#xD;&#xA;獨立於強權間的角力之外、不受個人利害左右、">
+          <Timing Start="0" End="736" />
+        </Line>
+        <Line Text="同時也能跳脫國家間的報復循環&#xD;&#xA;形式上，它當然會是一支軍隊。然而，它具有更重大的意義&#xD;&#xA;Big Boss正在努力打造的，是一個國家">
+          <Timing Start="747" End="1847" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1264843316" Priority="2" Flags="1024" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="要來了！快走！">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1283927396" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="喂，快點過來！">
+          <Timing Start="0" End="164" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1296087217" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="[L=gr]他醒來的消息已經走漏出去了">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="[L=gr]他的處境非常危險……我們得馬上採取行動！" />
+      </Lines>
+    </Entry>
+    <Entry Id="1296434467" Priority="2" Flags="1024" CharacterId="54" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=54]拜託救救我！">
+          <Timing Start="2120" End="2356" />
+        </Line>
+        <Line Text="[C=33]趁現在">
+          <Timing Start="10390" End="10456" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1311365142" Priority="2" Flags="1024" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="等等。我來處理">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1313924481" Priority="2" Flags="1024" CharacterId="73" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1314689135" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="以蘇聯為首的東方陣營各國正醞釀拒絕參加本屆洛杉磯奧運">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1314689135" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="以蘇聯為首的東方陣營各國正醞釀拒絕參加本屆洛杉磯奧運">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1319709953" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="這樣不是辦法……搭電梯下去吧">
+          <Timing Start="0" End="288" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1323049979" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="別動！">
+          <Timing Start="0" End="70" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1345770026" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="同時亦有消息指出，&#xD;&#xA;此舉可能是克里姆林宮為了掩蓋真相所採取的動作">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1345770026" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="同時亦有消息指出，&#xD;&#xA;此舉可能是克里姆林宮為了掩蓋真相所採取的動作">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1345940186" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="今天起，你叫做&lt;I=R=亞哈|Ahab&gt;">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="把其他所有事情都忘了吧，包括你的名字，以及過去" />
+      </Lines>
+    </Entry>
+    <Entry Id="1346520458" Priority="2" Flags="1024" CharacterId="276" AdditionalLength="0">
+      <Lines>
+        <Line Text="剛才為您播放的歌曲改編自大衛‧鮑伊在1970年推出的專輯The Man Who Sold the World的主打歌">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1346520458" Priority="2" Flags="1024" CharacterId="276" AdditionalLength="0">
+      <Lines>
+        <Line Text="剛才為您播放的歌曲改編自大衛‧鮑伊在1970年推出的專輯The Man Who Sold the World的主打歌">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1348032096" Priority="2" Flags="1024" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1363766438" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="開始看見希望了">
+          <Timing Start="0" End="202" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1364206300" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="可惡……！還好嗎！？">
+          <Timing Start="0" End="187" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1377210797" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=21]再一次">
+          <Timing Start="370" End="513" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1381724853" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="但是……在一切大功告成之前，&#xD;&#xA;我們得先協助另一位Big Boss">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1387150336" Priority="2" Flags="1024" CharacterId="53" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=31]好了，&lt;I=R=亞哈|Ahab&gt;，該走了">
+          <Timing Start="4923" End="5116" />
+        </Line>
+        <Line Text="[C=32]那個女人怎麼了？">
+          <Timing Start="5323" End="5530" />
+        </Line>
+        <Line Text="[C=31]女人？ ">
+          <Timing Start="5663" End="5753" />
+        </Line>
+        <Line Text="我……">
+          <Timing Start="5773" End="5844" />
+        </Line>
+        <Line Text="我們……借了個火給她。然後她就掉下去了">
+          <Timing Start="5882" End="6126" />
+        </Line>
+        <Line Text="[C=32]你是誰……？">
+          <Timing Start="6163" End="6303" />
+        </Line>
+        <Line Text="[C=31]我是誰？ ">
+          <Timing Start="6386" End="6491" />
+        </Line>
+        <Line Text="我就是你啊">
+          <Timing Start="6644" End="6781" />
+        </Line>
+        <Line Text="我看守了你9年">
+          <Timing Start="6964" End="7164" />
+        </Line>
+        <Line Text="叫我&lt;I=R=伊修梅爾|Ishmael&gt; ">
+          <Timing Start="7200" End="7330" />
+        </Line>
+        <Line Text="[C=32]到底什麼情況！？">
+          <Timing Start="7436" End="7655" />
+        </Line>
+        <Line Text="[C=33]喔？你總算活過來了&#xD;&#xA;不巧的是，全世界都想要你的命">
+          <Timing Start="7673" End="8183" />
+        </Line>
+        <Line Text="[C=33]該走了，士兵……大難要臨頭了">
+          <Timing Start="8390" End="8653" />
+        </Line>
+        <Line Text="[C=33]需要提振一下精神嗎？">
+          <Timing Start="9156" End="9310" />
+        </Line>
+        <Line Text="來……">
+          <Timing Start="9599" End="9670" />
+        </Line>
+        <Line Text="[C=33]一點強心劑，&#xD;&#xA;馬上就讓你進入狀況">
+          <Timing Start="9956" End="10236" />
+        </Line>
+        <Line Text="[C=33]來吧">
+          <Timing Start="10826" End="10953" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1402652246" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="為了達成這個目的……我會扮演好我的&lt;I=R=角色|role&gt;">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1403829977" Priority="2" Flags="1024" CharacterId="276" AdditionalLength="0">
+      <Lines>
+        <Line Text="同時也身兼Visage和Ultravox樂團的成員">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1403829977" Priority="2" Flags="1024" CharacterId="276" AdditionalLength="0">
+      <Lines>
+        <Line Text="同時也身兼Visage和Ultravox樂團的成員">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1414200914" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="我了解這很難受，但請向下看">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="親眼看個仔細" />
+      </Lines>
+    </Entry>
+    <Entry Id="1421763338" Priority="2" Flags="1024" CharacterId="32" AdditionalLength="0">
+      <Lines>
+        <Line Text="到底什麼情況！？">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1423096298" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="再一次">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1434960056" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1441966877" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="記住，長按變更姿勢按鈕可以匍匐前進，短暫按下就能蹲下">
+          <Timing Start="0" End="345" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1445478506" Priority="2" Flags="1024" CharacterId="58" AdditionalLength="0">
+      <Lines>
+        <Line Text="這裡！在這裡！">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1466165511" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="感覺如何？">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="能說話嗎？" />
+      </Lines>
+    </Entry>
+    <Entry Id="1477219171" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="怎麼了，&lt;I=R=亞哈|Ahab&gt;？快走啊！">
+          <Timing Start="0" End="168" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1489356953" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="在讓你前往&lt;I=R=外界|OPEN WORLD&gt;之前，&#xD;&#xA;有些事情得先處理好">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1502942867" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1511263044" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="下面也不行，回來">
+          <Timing Start="0" End="203" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1517314954" Priority="2" Flags="1024" CharacterId="57" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=57]感謝上帝！">
+          <Timing Start="0" End="86" />
+        </Line>
+        <Line Text="[C=58]這裡！在這裡！">
+          <Timing Start="90" End="261" />
+        </Line>
+        <Line Text=" ">
+          <Timing Start="5003" End="6950" />
+        </Line>
+        <Line Text="[C=57]感謝上帝！">
+          <Timing Start="8296" End="9646" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1520252830" Priority="1" Flags="768" CharacterId="89" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1559097008" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="冷靜一點，沒問題的">
+          <Timing Start="0" End="169" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1570836903" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="由於4年前的莫斯科奧運遭到西歐各國杯葛，">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1570836903" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="由於4年前的莫斯科奧運遭到西歐各國杯葛，">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1579527891" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="現在，我要對你解釋一件事，&#xD;&#xA;請你聽了不要緊張">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1592974823" Priority="2" Flags="1024" CharacterId="276" AdditionalLength="0">
+      <Lines>
+        <Line Text="這是米吉‧烏爾去年為了一部電影特地重新錄製的歌曲&#xD;&#xA;他是新浪漫風潮的旗手，">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1592974823" Priority="2" Flags="1024" CharacterId="276" AdditionalLength="0">
+      <Lines>
+        <Line Text="這是米吉‧烏爾去年為了一部電影特地重新錄製的歌曲&#xD;&#xA;他是新浪漫風潮的旗手，">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1603738211" Priority="2" Flags="1024" CharacterId="276" AdditionalLength="0">
+      <Lines>
+        <Line Text="這首「The Man Who Sold the World」是由米吉‧烏爾改編過的版本">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1603738211" Priority="2" Flags="1024" CharacterId="276" AdditionalLength="0">
+      <Lines>
+        <Line Text="這首「The Man Who Sold the World」是由米吉‧烏爾改編過的版本">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1616200804" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="太小看你了">
+          <Timing Start="0" End="155" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1623178375" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="頭壓低！">
+          <Timing Start="0" End="137" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1624071084" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="快點！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1624349138" Priority="2" Flags="1024" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1640007349" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="否則，你恐怕無法活著離開這裡">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1656277384" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=21]你聽得見我說什麼，">
+          <Timing Start="476" End="613" />
+        </Line>
+        <Line Text="對吧？">
+          <Timing Start="693" End="758" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1685597680" Priority="2" Flags="1024" CharacterId="17" AdditionalLength="0">
+      <Lines>
+        <Line Text="感覺如何？">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1694153998" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="身體壓低！">
+          <Timing Start="0" End="72" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1702020990" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="根據官方最新聲明指出，之前所派出的首支搜救隊並未尋獲任何生還者">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1702020990" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="根據官方最新聲明指出，之前所派出的首支搜救隊並未尋獲任何生還者">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1713944068" Priority="2" Flags="1024" CharacterId="56" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1713944068" Priority="2" Flags="1024" CharacterId="56" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1735923097" Priority="2" Flags="1024" CharacterId="17" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=17][L=gr]他的狀況還不適合動整型手術">
+          <Timing Start="200" End="430" />
+        </Line>
+        <Line Text="[C=21][L=gr]他醒來的消息已經走漏出去了">
+          <Timing Start="480" End="727" />
+        </Line>
+        <Line Text="[L=gr]他的處境非常危險……我們得馬上採取行動！">
+          <Timing Start="761" End="1119" />
+        </Line>
+        <Line Text="[C=21][L=gr]準備動手術！">
+          <Timing Start="1219" End="1389" />
+        </Line>
+        <Line Text="[C=21][L=gr]太荒唐了……！">
+          <Timing Start="1464" End="1591" />
+        </Line>
+        <Line Text="[C=21]沒錯，有些人希望&#xD;&#xA;你永遠都別醒來">
+          <Timing Start="2003" End="2306" />
+        </Line>
+        <Line Text="[C=21]早該死去的你，如今卻還活著">
+          <Timing Start="2563" End="2806" />
+        </Line>
+        <Line Text="事情開始動起來了">
+          <Timing Start="2844" End="2976" />
+        </Line>
+        <Line Text="到處都是你的敵人&#xD;&#xA;我們得馬上幫你換一張臉孔">
+          <Timing Start="3003" End="3366" />
+        </Line>
+        <Line Text="[C=21]否則，你恐怕無法活著離開這裡">
+          <Timing Start="3487" End="3847" />
+        </Line>
+        <Line Text="[C=21]在讓你前往&lt;I=R=外界|OPEN WORLD&gt;之前，&#xD;&#xA;有些事情得先處理好">
+          <Timing Start="4084" End="4571" />
+        </Line>
+        <Line Text="[C=21]現在，我要改變你的容貌──&#xD;&#xA;我們別無選擇">
+          <Timing Start="5669" End="6014" />
+        </Line>
+        <Line Text="至於你的長相……">
+          <Timing Start="6086" End="6287" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1757469034" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="勇敢點">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1777898298" Priority="2" Flags="1024" CharacterId="85" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=82]手榴彈！">
+          <Timing Start="10495" End="10583" />
+        </Line>
+        <Line Text="[C=84]嚐嚐這個吧！">
+          <Timing Start="11483" End="11563" />
+        </Line>
+        <Line Text=" ">
+          <Timing Start="15530" End="15595" />
+        </Line>
+        <Line Text="[C=33]要來了！快走！">
+          <Timing Start="15633" End="15822" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1784262148" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="到時，你和我也將成為敵人">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1786876744" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="你聽得見我說什麼，">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="對吧？" />
+      </Lines>
+    </Entry>
+    <Entry Id="1799000784" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss到底有什麼計畫？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1809700971" Priority="2" Flags="1024" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="一點強心劑，&#xD;&#xA;馬上就讓你進入狀況">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1810208673" Priority="2" Flags="1024" CharacterId="32" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1814939858" Priority="2" Flags="1024" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="喔？你總算活過來了&#xD;&#xA;不巧的是，全世界都想要你的命">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1818130846" Priority="2" Flags="1024" CharacterId="276" AdditionalLength="0">
+      <Lines>
+        <Line Text="下一首是大家期待已久的&#xD;&#xA;「The Man Who Sold the World」">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1818130846" Priority="2" Flags="1024" CharacterId="276" AdditionalLength="0">
+      <Lines>
+        <Line Text="下一首是大家期待已久的&#xD;&#xA;「The Man Who Sold the World」">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1870352809" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="請看……">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1874906987" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="以下為您帶來今天的晚間新聞">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1874906987" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="以下為您帶來今天的晚間新聞">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1878495273" Priority="2" Flags="1024" CharacterId="276" AdditionalLength="0">
+      <Lines>
+        <Line Text="這是米吉‧烏爾去年為了一部電影特地重新錄製的歌曲&#xD;&#xA;他不僅是新浪漫風潮的旗手，">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1878495273" Priority="2" Flags="1024" CharacterId="276" AdditionalLength="0">
+      <Lines>
+        <Line Text="這是米吉‧烏爾去年為了一部電影特地重新錄製的歌曲&#xD;&#xA;他不僅是新浪漫風潮的旗手，">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1887354745" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="乖乖待著">
+          <Timing Start="0" End="104" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1890850492" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="來我這裡">
+          <Timing Start="0" End="77" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1893004113" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="抓緊了！">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1920835208" Priority="2" Flags="1024" CharacterId="32" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1920835208" Priority="2" Flags="1024" CharacterId="32" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1929576082" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="然而據有關當局表示，飛機失事原因為在空中起火，成因不明">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1929576082" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="然而據有關當局表示，飛機失事原因為在空中起火，成因不明">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1952901091" Priority="2" Flags="1024" CharacterId="85" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1971384696" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="抓住米勒的部隊&#xD;&#xA;昨天離開了鄰近巴基斯坦的國境地帶">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="三天之內，他們就會抵達蘇聯軍的屯駐地" />
+      </Lines>
+    </Entry>
+    <Entry Id="1981415229" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="很好！">
+          <Timing Start="0" End="85" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1982350941" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=16]來吧">
+          <Timing Start="4382" End="4459" />
+        </Line>
+        <Line Text="[C=16]我是&lt;I=R=奧塞羅特|Ocelot&gt;">
+          <Timing Start="7776" End="7933" />
+        </Line>
+        <Line Text="[C=16]Big Boss。你知道我是誰">
+          <Timing Start="7960" End="8200" />
+        </Line>
+        <Line Text="[C=16]某個人要我幫他辦件事。不，其實是兩件">
+          <Timing Start="8246" End="8590" />
+        </Line>
+        <Line Text="[C=16]首先，是想辦法把你弄出那家醫院">
+          <Timing Start="8616" End="8870" />
+        </Line>
+        <Line Text="[C=16]接著……是去救他">
+          <Timing Start="8903" End="9163" />
+        </Line>
+        <Line Text="[C=16]還記得嗎？">
+          <Timing Start="9633" End="9730" />
+        </Line>
+        <Line Text="[C=16]你九年前的搭檔。&lt;I=R=和平‧米勒|Kazuhira Miller&gt;">
+          <Timing Start="9913" End="10223" />
+        </Line>
+        <Line Text="[C=16]九年前，你的私人軍隊遭到Cipher攻擊">
+          <Timing Start="10396" End="10719" />
+        </Line>
+        <Line Text="你也被認為已經死亡">
+          <Timing Start="10779" End="10960" />
+        </Line>
+        <Line Text="[C=16]直到今天……他們找到你為止">
+          <Timing Start="10980" End="11256" />
+        </Line>
+        <Line Text="[C=16]不只是Cipher。全世界都想要你的命">
+          <Timing Start="11276" End="11656" />
+        </Line>
+        <Line Text="[C=16]你得想辦法和米勒會合，">
+          <Timing Start="12250" End="12411" />
+        </Line>
+        <Line Text="再次建立屬於你的軍隊">
+          <Timing Start="12444" End="12730" />
+        </Line>
+        <Line Text="[C=16]這是你唯一的活命機會">
+          <Timing Start="12770" End="12916" />
+        </Line>
+        <Line Text="[C=16]首先，我們得救出米勒。他人在阿富汗">
+          <Timing Start="14279" End="14636" />
+        </Line>
+        <Line Text="[C=13]阿富汗？">
+          <Timing Start="14660" End="14780" />
+        </Line>
+        <Line Text="[C=16]啊？昏迷了太久，需要有人幫你更新一下世界情勢嗎？">
+          <Timing Start="15407" End="15713" />
+        </Line>
+        <Line Text="四年前，蘇聯入侵了阿富汗&#xD;&#xA;在西方陣營協助下，伊斯蘭教徒紛紛起而抵抗">
+          <Timing Start="15939" End="16596" />
+        </Line>
+        <Line Text="[C=16]米勒在訓練反政府游擊隊時被蘇聯軍抓住了">
+          <Timing Start="16690" End="17093" />
+        </Line>
+        <Line Text="[C=16]紅軍的第40軍團。兵力大概10萬左右">
+          <Timing Start="17240" End="17680" />
+        </Line>
+        <Line Text="[C=16]抓住米勒的部隊&#xD;&#xA;昨天離開了鄰近巴基斯坦的國境地帶">
+          <Timing Start="17936" End="18371" />
+        </Line>
+        <Line Text="三天之內，他們就會抵達蘇聯軍的屯駐地">
+          <Timing Start="18427" End="18743" />
+        </Line>
+        <Line Text="[C=16]他將會在那被拷問個幾天，">
+          <Timing Start="18783" End="19039" />
+        </Line>
+        <Line Text="然後要嘛是被送往&lt;I=R=勞改營|lager&gt;，">
+          <Timing Start="19065" End="19210" />
+        </Line>
+        <Line Text="要嘛就是在阿富汗就地挖個坑埋了">
+          <Timing Start="19284" End="19586" />
+        </Line>
+        <Line Text="[C=16]依我看，他頂多只能再撐兩週">
+          <Timing Start="19876" End="20010" />
+        </Line>
+        <Line Text="[C=16]……米勒本來根本沒必要接下這份工作">
+          <Timing Start="20450" End="20670" />
+        </Line>
+        <Line Text="[C=16]他是為了你的安全才會攬下來的">
+          <Timing Start="20736" End="20950" />
+        </Line>
+        <Line Text="[C=16]嗯，我們搭那個去">
+          <Timing Start="21520" End="21682" />
+        </Line>
+        <Line Text="那是一艘捕鯨船">
+          <Timing Start="21788" End="21909" />
+        </Line>
+        <Line Text="&lt;I=R=國際捕鯨委員會|IWC&gt;最近越來越囉嗦，&#xD;&#xA;很便宜就把這艘船弄到手了">
+          <Timing Start="21988" End="22410" />
+        </Line>
+        <Line Text="[C=16]花7天趕到&lt;I=R=卡西姆港|Port Qasim&gt;之後，還得走上3天陸路 &#xD;&#xA;抵達當地之後，就沒剩多少時間了">
+          <Timing Start="22453" End="23143" />
+        </Line>
+        <Line Text="[C=16]趕緊習慣一下新的自己吧">
+          <Timing Start="23336" End="23640" />
+        </Line>
+        <Line Text="[C=16]抓緊了！">
+          <Timing Start="23673" End="23739" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1996126006" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="但如今，我才算是真正地一無所有">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2001209493" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="各國同時指出機上亦有不少該國旅客，藉此釐清疑慮">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2001209493" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="各國同時指出機上亦有不少該國旅客，藉此釐清疑慮">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2012519955" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="你不會有事的">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2053122025" Priority="2" Flags="1024" CharacterId="31" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2069536183" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="不要慌張，先等等">
+          <Timing Start="0" End="142" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2074644934" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2084111412" Priority="2" Flags="1024" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="趁現在">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2084160106" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="你聽得見嗎？">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2085887996" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="九年前，你的私人軍隊遭到Cipher攻擊">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="你也被認為已經死亡" />
+      </Lines>
+    </Entry>
+    <Entry Id="2088136671" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="以上是今天的新聞報導">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2088136671" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="以上是今天的新聞報導">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2088391396" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="不是你死，就是我亡">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2093968074" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2095281992" Priority="2" Flags="1024" CharacterId="70" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2098507331" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="建議你現在就看個仔細">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="好好了解一下自己目前的狀況" />
+        <Line Text="你遲早必須接受的" />
+      </Lines>
+    </Entry>
+    <Entry Id="2099192618" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="糟糕！">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2112753641" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="不錯嘛，&lt;I=R=亞哈|Ahab&gt;">
+          <Timing Start="0" End="123" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2127061496" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="就是現在！">
+          <Timing Start="0" End="75" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2141887906" Priority="2" Flags="1024" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2142450332" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="9年前，" />
+        <Line Text="你在一場爆炸中身受重傷" />
+        <Line Text="根據當時的檢查報告，刺進體內的異物總共有108件" />
+      </Lines>
+    </Entry>
+    <Entry Id="2148333424" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2152269095" Priority="2" Flags="1024" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="走">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2157183274" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="蘇聯製A207班機日前墜毀於烏克蘭北部。由於許多機上旅客目前仍未尋獲，">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="蘇聯總書記宣佈將組織第二波大規模搜救隊展開救援" />
+      </Lines>
+    </Entry>
+    <Entry Id="2157183274" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="蘇聯製A207班機日前墜毀於烏克蘭北部。由於許多機上旅客目前仍未尋獲，">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="蘇聯總書記宣佈將組織第二波大規模搜救隊展開救援" />
+      </Lines>
+    </Entry>
+    <Entry Id="2166874988" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="一個真正獨立於一切之外的軍事國家……&#xD;&#xA;真正的「&lt;I=R=世外桃源|Outer Heaven&gt;」">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2179684472" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="過來，走這裡">
+          <Timing Start="0" End="135" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2182755988" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="動作快">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2183011319" Priority="2" Flags="1024" CharacterId="276" AdditionalLength="0">
+      <Lines>
+        <Line Text="「The Man Who Sold the World」">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2183011319" Priority="2" Flags="1024" CharacterId="276" AdditionalLength="0">
+      <Lines>
+        <Line Text="「The Man Who Sold the World」">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2188545622" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="這段發言明確表達了蘇聯軍方的立場">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2188545622" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="這段發言明確表達了蘇聯軍方的立場">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2193638487" Priority="2" Flags="1024" CharacterId="276" AdditionalLength="0">
+      <Lines>
+        <Line Text="今晚的節目就到這邊。大家晚安，祝各位有個好夢">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2193638487" Priority="2" Flags="1024" CharacterId="276" AdditionalLength="0">
+      <Lines>
+        <Line Text="今晚的節目就到這邊。大家晚安，祝各位有個好夢">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2195602333" Priority="2" Flags="1024" CharacterId="32" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2197770842" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="要是動的話會被發現，必須裝死才行">
+          <Timing Start="0" End="214" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2204059085" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="等一下！快躲到隔簾後面">
+          <Timing Start="0" End="199" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2207571242" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="以新任蘇聯共產黨總書記的身分公開露面，">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="正式接替於上個月過世的安德羅波夫前總書記之職位" />
+      </Lines>
+    </Entry>
+    <Entry Id="2207571242" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="以新任蘇聯共產黨總書記的身分公開露面，">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="正式接替於上個月過世的安德羅波夫前總書記之職位" />
+      </Lines>
+    </Entry>
+    <Entry Id="2210587720" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="亦對雙方陣營發表下列聲明">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2210587720" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="亦對雙方陣營發表下列聲明">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2213078874" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="關於上個月A207班機墜毀於烏克蘭北部的空難事件，">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="蘇聯政府宣佈所有搜救作業即將告一段落" />
+      </Lines>
+    </Entry>
+    <Entry Id="2213078874" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="關於上個月A207班機墜毀於烏克蘭北部的空難事件，">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="蘇聯政府宣佈所有搜救作業即將告一段落" />
+      </Lines>
+    </Entry>
+    <Entry Id="2216712765" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="恐怕已經……">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="9年了" />
+      </Lines>
+    </Entry>
+    <Entry Id="2220243207" Priority="2" Flags="1024" CharacterId="80" AdditionalLength="0">
+      <Lines>
+        <Line Text="找到什麼嗎？">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2221148450" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="Big Boss。你知道我是誰">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2221750010" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="這是……直到今天為止的你">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2224878647" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="以下為您帶來今天的晨間新聞">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2224878647" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="以下為您帶來今天的晨間新聞">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2236230419" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2237592571" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="有鑑於東西冷戰情勢對奧運所造成的影響及現狀，">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="國際奧委官方除深表遺憾外，" />
+      </Lines>
+    </Entry>
+    <Entry Id="2237592571" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="有鑑於東西冷戰情勢對奧運所造成的影響及現狀，">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="國際奧委官方除深表遺憾外，" />
+      </Lines>
+    </Entry>
+    <Entry Id="2240763801" Priority="2" Flags="1024" CharacterId="32" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2248898939" Priority="2" Flags="1024" CharacterId="31" AdditionalLength="0">
+      <Lines>
+        <Line Text="女人？ ">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="我……" />
+        <Line Text="我們……借了個火給她。然後她就掉下去了" />
+      </Lines>
+    </Entry>
+    <Entry Id="2292652428" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="還可以更好">
+          <Timing Start="0" End="109" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2294752720" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="明天起，他將成為你的幻影">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2299077992" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="趕緊習慣一下新的自己吧">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2312101059" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="忘記怎麼開槍了嗎？先按住舉起武器按鈕，再按下攻擊按鈕">
+          <Timing Start="0" End="374" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2329020620" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="有辦法跑嗎？按下衝刺按鈕！">
+          <Timing Start="0" End="200" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2333838955" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="喂，槍別亂指！">
+          <Timing Start="0" End="217" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2335326169" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="得匍匐前進了，慢慢來，穩穩地往前">
+          <Timing Start="0" End="215" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2348170119" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="另一方面，該航空公司則在記者會上表示將會盡一切努力查明空難事故真相">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2348170119" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="另一方面，該航空公司則在記者會上表示將會盡一切努力查明空難事故真相">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2348689742" Priority="2" Flags="1024" CharacterId="84" AdditionalLength="0">
+      <Lines>
+        <Line Text="嚐嚐這個吧！">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2353706928" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="此外，據說機身碎片散落在當地，範圍可達方圓數公里">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2353706928" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="此外，據說機身碎片散落在當地，範圍可達方圓數公里">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2353872001" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="很好，加油">
+          <Timing Start="0" End="138" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2363934369" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="等等，最好停下來治療一下">
+          <Timing Start="0" End="319" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2370879165" Priority="2" Flags="1024" CharacterId="55" AdditionalLength="0">
+      <Lines>
+        <Line Text="救我……">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2377174794" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="抓好！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2392570445" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="阿富汗？">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2395533983" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="我必須告訴你一件事情">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="請仔細聽我說，並請不要驚慌" />
+      </Lines>
+    </Entry>
+    <Entry Id="2399259719" Priority="2" Flags="1024" CharacterId="56" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2399259719" Priority="2" Flags="1024" CharacterId="56" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2426813624" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="此外，關於結束搜救行動的主要理由，&#xD;&#xA;據推測應為蘇聯軍方支援人力撤離所導致">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2426813624" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="此外，關於結束搜救行動的主要理由，&#xD;&#xA;據推測應為蘇聯軍方支援人力撤離所導致">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2429189405" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="過來！">
+          <Timing Start="0" End="64" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2432575551" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="加油">
+          <Timing Start="0" End="88" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2442294027" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=21]請照我說的做">
+          <Timing Start="293" End="663" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2444479723" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="臥倒，免得被發現！">
+          <Timing Start="0" End="151" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2463744375" Priority="2" Flags="1024" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="下次自己想辦法吧">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="設法避開敵人耳目，&#xD;&#xA;之後再想辦法治療自己的傷勢" />
+      </Lines>
+    </Entry>
+    <Entry Id="2478752606" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=21]很好。現在來拆掉繃帶">
+          <Timing Start="773" End="1140" />
+        </Line>
+        <Line Text="[C=21]你臉上的傷的痊癒狀況不錯">
+          <Timing Start="1343" End="1574" />
+        </Line>
+        <Line Text="老實說，這些繃帶是用來保護你……">
+          <Timing Start="1631" End="2024" />
+        </Line>
+        <Line Text="用來瞞過那些想要你死的人的耳目">
+          <Timing Start="2044" End="2290" />
+        </Line>
+        <Line Text="[C=21]今天起，你叫做&lt;I=R=亞哈|Ahab&gt;">
+          <Timing Start="2520" End="2865" />
+        </Line>
+        <Line Text="把其他所有事情都忘了吧，包括你的名字，以及過去">
+          <Timing Start="3008" End="3420" />
+        </Line>
+        <Line Text="[C=21]這是……直到今天為止的你">
+          <Timing Start="6090" End="6406" />
+        </Line>
+        <Line Text="[C=21]明天起，他將成為你的幻影">
+          <Timing Start="6710" End="7123" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2483974905" Priority="2" Flags="1024" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="該走了，士兵……大難要臨頭了">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2490524399" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="喂！別亂來！">
+          <Timing Start="0" End="110" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2492465564" Priority="2" Flags="1024" CharacterId="31" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2495141909" Priority="2" Flags="1024" CharacterId="72" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2512068442" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="蘇聯官方並未公佈於機身殘骸尋獲的黑盒子之具體紀錄內容">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2512068442" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="蘇聯官方並未公佈於機身殘骸尋獲的黑盒子之具體紀錄內容">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2532580044" Priority="2" Flags="1024" CharacterId="276" AdditionalLength="0">
+      <Lines>
+        <Line Text="由米吉‧烏爾改編的「The Man Who Sold the World」">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2532580044" Priority="2" Flags="1024" CharacterId="276" AdditionalLength="0">
+      <Lines>
+        <Line Text="由米吉‧烏爾改編的「The Man Who Sold the World」">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2533411767" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="我過去看看">
+          <Timing Start="0" End="82" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2533894848" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="了不起，我們走！">
+          <Timing Start="0" End="205" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2535610513" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="去緊急逃生樓梯吧，走這邊">
+          <Timing Start="0" End="145" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2536093594" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="中美洲尼加拉瓜共和國的內戰持續延燒，&#xD;&#xA;各方對於革命政府能否站穩腳步仍持保留態度">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="在此情勢下，該政府7日仍為當地一棟新落成的公家機關大樓&#xD;&#xA;舉辦開幕典禮" />
+      </Lines>
+    </Entry>
+    <Entry Id="2536093594" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="中美洲尼加拉瓜共和國的內戰持續延燒，&#xD;&#xA;各方對於革命政府能否站穩腳步仍持保留態度">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="在此情勢下，該政府7日仍為當地一棟新落成的公家機關大樓&#xD;&#xA;舉辦開幕典禮" />
+      </Lines>
+    </Entry>
+    <Entry Id="2540085452" Priority="2" Flags="1024" CharacterId="82" AdditionalLength="0">
+      <Lines>
+        <Line Text="手榴彈！">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2553880550" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="你臉上的傷的痊癒狀況不錯">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="老實說，這些繃帶是用來保護你……" />
+        <Line Text="用來瞞過那些想要你死的人的耳目" />
+      </Lines>
+    </Entry>
+    <Entry Id="2572487605" Priority="2" Flags="1024" CharacterId="74" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2584905792" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="總有一天，Big Boss的兒子們的時代將會到來">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2594904542" Priority="2" Flags="1024" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="趴下！">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2603868093" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="他們來了，打起精神">
+          <Timing Start="0" End="151" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2606046663" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="繼承了他的「&lt;I=R=傳說|meme&gt;」的……&#xD;&#xA;另一道「&lt;I=R=幻影|phantom&gt;」">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2640028911" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2649894015" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="那些傢伙要來了，動作快！">
+          <Timing Start="0" End="111" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2650402253" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="這就是Big Boss的計畫">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2657795905" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="跟得上嗎？">
+          <Timing Start="0" End="47" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2661420607" Priority="2" Flags="1024" CharacterId="59" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2668338081" Priority="2" Flags="1024" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="上來！">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2671389974" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="以下為您帶來今日新聞">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2671389974" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="以下為您帶來今日新聞">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2671515269" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=21]請看上面">
+          <Timing Start="460" End="646" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2677739845" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="發言人並在記者會結論中指出，將會盡快搜尋生還者&#xD;&#xA;以及俗稱「黑盒子」的飛行紀錄器">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2677739845" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="發言人並在記者會結論中指出，將會盡快搜尋生還者&#xD;&#xA;以及俗稱「黑盒子」的飛行紀錄器">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2681357917" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2681920752" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="我會讓&lt;I=R=幻影|phantom&gt;和他的兒子們&#xD;&#xA;成為較強的那一方">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2701398266" Priority="2" Flags="1024" CharacterId="32" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2720055961" Priority="2" Flags="1024" CharacterId="32" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2722355427" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="[L=gr]你聽得見嗎？">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2726588904" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="以下為您帶來今天的午間新聞">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2726588904" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="以下為您帶來今天的午間新聞">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2745907776" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="首先，是想辦法把你弄出那家醫院">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2747698621" Priority="10" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2747698621" Priority="10" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2753882319" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="[L=gr]&lt;I=R=護士|nurse&gt;！動作快！">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="冷靜點" />
+        <Line Text="冷靜" />
+        <Line Text="請冷靜下來" />
+        <Line Text="不會有事的" />
+        <Line Text="好多了，對吧？對吧？" />
+        <Line Text="冷靜" />
+        <Line Text="沒錯" />
+        <Line Text="好多了……沒錯……" />
+      </Lines>
+    </Entry>
+    <Entry Id="2767212983" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="不要驚慌">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2769071856" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="藥效發揮了啊，趕快走吧">
+          <Timing Start="0" End="249" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2786447721" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="走吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2790367966" Priority="1" Flags="768" CharacterId="90" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2807809376" Priority="2" Flags="1024" CharacterId="57" AdditionalLength="0">
+      <Lines>
+        <Line Text="感謝上帝！">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2811806849" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="站起來！">
+          <Timing Start="0" End="81" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2812521455" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="[L=gr]你聽得見嗎？">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2832001503" Priority="2" Flags="1024" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text=" " />
+      </Lines>
+    </Entry>
+    <Entry Id="2832001503" Priority="2" Flags="1024" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text=" " />
+      </Lines>
+    </Entry>
+    <Entry Id="2840778640" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="不是那邊">
+          <Timing Start="0" End="167" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2860123753" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="趴下來匍匐前進">
+          <Timing Start="0" End="167" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2863661777" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們沒辦法幫你照&lt;I=R=核磁共振|MRI&gt;──&#xD;&#xA;如你所見，這些碎片是金屬">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="但若我們強行拔除碎片，" />
+        <Line Text="很有可能造成" />
+        <Line Text="腦部出血" />
+      </Lines>
+    </Entry>
+    <Entry Id="2902486679" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="從這邊用走的，按下變更姿勢按鈕就能站起來">
+          <Timing Start="0" End="283" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2918593957" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="快走！">
+          <Timing Start="0" End="75" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2921755323" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="我是&lt;I=R=奧塞羅特|Ocelot&gt;">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2930437496" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="你昏迷了很長一段時間">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2931037945" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="不要慌！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2936971944" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們得馬上離開，快呀！">
+          <Timing Start="0" End="146" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2944825944" Priority="2" Flags="1024" CharacterId="71" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2945825844" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="待在這裡會被找到，混進屍體堆裡吧">
+          <Timing Start="0" End="231" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2955457268" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="……米勒本來根本沒必要接下這份工作">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2979040005" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="你要去哪裡？">
+          <Timing Start="0" End="136" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2987563373" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="上來！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3022433477" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="趴下吧">
+          <Timing Start="0" End="81" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3023631597" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="很好。接下來……">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3037038979" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="動作快！">
+          <Timing Start="0" End="59" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3041321692" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="請照我說的做">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3060163543" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="這樣啊……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3068103388" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3079537571" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="快點啊，不要鬧了">
+          <Timing Start="0" End="181" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3081488453" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="你瘋了嗎？快趴下！">
+          <Timing Start="0" End="192" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3110429712" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="你叫什麼名字？">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="什麼時候出生的？" />
+        <Line Text="還記得嗎？" />
+      </Lines>
+    </Entry>
+    <Entry Id="3137146435" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="他們遲早只會剩下其中之一&#xD;&#xA;這世上只能有一個Boss">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3169189256" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="我不是敵人！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3170927207" Priority="2" Flags="1024" CharacterId="31" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3171073758" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="冷靜！">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="冷靜下來！" />
+      </Lines>
+    </Entry>
+    <Entry Id="3175426838" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="不……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3176336311" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="他是為了你的安全才會攬下來的">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3185814064" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=21]很好">
+          <Timing Start="286" End="426" />
+        </Line>
+        <Line Text="[C=21]感覺如何？">
+          <Timing Start="653" End="802" />
+        </Line>
+        <Line Text="能說話嗎？">
+          <Timing Start="862" End="957" />
+        </Line>
+        <Line Text="[C=21]你叫什麼名字？">
+          <Timing Start="1289" End="1495" />
+        </Line>
+        <Line Text="什麼時候出生的？">
+          <Timing Start="1580" End="1733" />
+        </Line>
+        <Line Text="還記得嗎？">
+          <Timing Start="1799" End="1909" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3192282101" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="真正的Big Boss正和我們分頭行動&#xD;&#xA;他要建立一個新的國家">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3199796930" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="針對日前於烏克蘭北部發生的蘇聯製客機空難事件，">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="NATO會員國紛紛發表聲明強調&#xD;&#xA;絕無以武力或任何形式介入或參與該起事故" />
+      </Lines>
+    </Entry>
+    <Entry Id="3199796930" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="針對日前於烏克蘭北部發生的蘇聯製客機空難事件，">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="NATO會員國紛紛發表聲明強調&#xD;&#xA;絕無以武力或任何形式介入或參與該起事故" />
+      </Lines>
+    </Entry>
+    <Entry Id="3227886550" Priority="2" Flags="1024" CharacterId="17" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=17]感覺如何？">
+          <Timing Start="343" End="423" />
+        </Line>
+        <Line Text="[C=21]你醒來至今已經一個禮拜了&#xD;&#xA;現在讓我們試著讓你從床上起身吧">
+          <Timing Start="1556" End="2126" />
+        </Line>
+        <Line Text="護士">
+          <Timing Start="2190" End="2263" />
+        </Line>
+        <Line Text="[C=21]別擔心">
+          <Timing Start="2743" End="2838" />
+        </Line>
+        <Line Text="雖然你的力氣不如以往，&#xD;&#xA;但我們在你昏睡時一直透過按摩、">
+          <Timing Start="2871" End="3327" />
+        </Line>
+        <Line Text="&lt;I=R=持續性被動活動|CPM&gt;療法和&lt;I=R=電療|EMS&gt;來保持你的肌群功能">
+          <Timing Start="3345" End="3567" />
+        </Line>
+        <Line Text="[C=21]現在，我要對你解釋一件事，&#xD;&#xA;請你聽了不要緊張">
+          <Timing Start="3770" End="4260" />
+        </Line>
+        <Line Text="[C=21]9年前，">
+          <Timing Start="4643" End="4907" />
+        </Line>
+        <Line Text="你在一場爆炸中身受重傷">
+          <Timing Start="5012" End="5158" />
+        </Line>
+        <Line Text="根據當時的檢查報告，刺進體內的異物總共有108件">
+          <Timing Start="5365" End="6030" />
+        </Line>
+        <Line Text="[C=21]除了金屬碎片之外，">
+          <Timing Start="6306" End="6463" />
+        </Line>
+        <Line Text="我們還找到了">
+          <Timing Start="6496" End="6735" />
+        </Line>
+        <Line Text="人骨和人齒的碎片">
+          <Timing Start="6766" End="7036" />
+        </Line>
+        <Line Text="[C=21]大部分的碎片都已移除，不過……">
+          <Timing Start="7226" End="7524" />
+        </Line>
+        <Line Text="如今還有一些留在你的體內">
+          <Timing Start="7569" End="7895" />
+        </Line>
+        <Line Text="大多位於你的心臟附近，或在顱骨內部">
+          <Timing Start="7982" End="8561" />
+        </Line>
+        <Line Text="[C=21]請看……">
+          <Timing Start="9216" End="9300" />
+        </Line>
+        <Line Text="[C=21]這些碎片已經插入你的腦部皮質">
+          <Timing Start="9450" End="9899" />
+        </Line>
+        <Line Text="[C=21]我們沒辦法幫你照&lt;I=R=核磁共振|MRI&gt;──&#xD;&#xA;如你所見，這些碎片是金屬">
+          <Timing Start="10157" End="10497" />
+        </Line>
+        <Line Text="但若我們強行拔除碎片，">
+          <Timing Start="10537" End="10819" />
+        </Line>
+        <Line Text="很有可能造成">
+          <Timing Start="10839" End="11060" />
+        </Line>
+        <Line Text="腦部出血">
+          <Timing Start="11150" End="11380" />
+        </Line>
+        <Line Text="[C=21]記憶障礙和腦功能障礙&#xD;&#xA;在這種狀況下固然無法避免，">
+          <Timing Start="11777" End="12115" />
+        </Line>
+        <Line Text="但也不至於會有生命危險">
+          <Timing Start="12228" End="12585" />
+        </Line>
+        <Line Text="[C=21]還有一件事">
+          <Timing Start="12920" End="13041" />
+        </Line>
+        <Line Text="這是你上半身的X光片">
+          <Timing Start="13124" End="13416" />
+        </Line>
+        <Line Text="[C=21]建議你現在就看個仔細">
+          <Timing Start="13553" End="13699" />
+        </Line>
+        <Line Text="好好了解一下自己目前的狀況">
+          <Timing Start="13745" End="13950" />
+        </Line>
+        <Line Text="你遲早必須接受的">
+          <Timing Start="13986" End="14113" />
+        </Line>
+        <Line Text="[C=21]我了解這很難受，但請向下看">
+          <Timing Start="14258" End="14634" />
+        </Line>
+        <Line Text="親眼看個仔細">
+          <Timing Start="14704" End="14961" />
+        </Line>
+        <Line Text="[C=21]勇敢點">
+          <Timing Start="15053" End="15168" />
+        </Line>
+        <Line Text="[C=21][L=gr]&lt;I=R=護士|nurse&gt;！動作快！">
+          <Timing Start="15969" End="16123" />
+        </Line>
+        <Line Text="冷靜點">
+          <Timing Start="16170" End="16327" />
+        </Line>
+        <Line Text="冷靜">
+          <Timing Start="16349" End="16462" />
+        </Line>
+        <Line Text="請冷靜下來">
+          <Timing Start="16485" End="16675" />
+        </Line>
+        <Line Text="不會有事的">
+          <Timing Start="16688" End="16797" />
+        </Line>
+        <Line Text="好多了，對吧？對吧？">
+          <Timing Start="17055" End="17236" />
+        </Line>
+        <Line Text="冷靜">
+          <Timing Start="17249" End="17367" />
+        </Line>
+        <Line Text="沒錯">
+          <Timing Start="17402" End="17508" />
+        </Line>
+        <Line Text="好多了……沒錯……">
+          <Timing Start="17721" End="17938" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3231637870" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="要趴下來的話，就按住變更姿勢按鈕">
+          <Timing Start="0" End="289" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3232407007" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="你得想辦法和米勒會合，">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="再次建立屬於你的軍隊" />
+      </Lines>
+    </Entry>
+    <Entry Id="3236586046" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="很厲害喔">
+          <Timing Start="0" End="157" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3264692133" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="藥效還沒發揮嗎？">
+          <Timing Start="0" End="175" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3288237227" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3290273252" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="我去看看情況，在這裡等著">
+          <Timing Start="0" End="214" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3303926495" Priority="2" Flags="1024" CharacterId="276" AdditionalLength="0">
+      <Lines>
+        <Line Text="由於低氣壓持續滯留，陰天還會持續一段時日">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3303926495" Priority="2" Flags="1024" CharacterId="276" AdditionalLength="0">
+      <Lines>
+        <Line Text="由於低氣壓持續滯留，陰天還會持續一段時日">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3315474087" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="第一總局除否認雇用這類私人武力的可能性之外，&#xD;&#xA;亦表示「這類組織的規模大多有限，">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="或許恰好符合開發中國家內戰需求，&#xD;&#xA;但從蘇聯軍方角度來看，與其合作無法帶來實質優勢」" />
+      </Lines>
+    </Entry>
+    <Entry Id="3315474087" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="第一總局除否認雇用這類私人武力的可能性之外，&#xD;&#xA;亦表示「這類組織的規模大多有限，">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="或許恰好符合開發中國家內戰需求，&#xD;&#xA;但從蘇聯軍方角度來看，與其合作無法帶來實質優勢」" />
+      </Lines>
+    </Entry>
+    <Entry Id="3329717745" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="下一則報導">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3329717745" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="下一則報導">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3331660631" Priority="2" Flags="1024" CharacterId="276" AdditionalLength="0">
+      <Lines>
+        <Line Text="改編後仍保留原本的曲名，&#xD;&#xA;讓我們一起來欣賞這首「The Man Who Sold the World」">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3331660631" Priority="2" Flags="1024" CharacterId="276" AdditionalLength="0">
+      <Lines>
+        <Line Text="改編後仍保留原本的曲名，&#xD;&#xA;讓我們一起來欣賞這首「The Man Who Sold the World」">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3340242393" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="直到今天……他們找到你為止">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3341016014" Priority="2" Flags="1024" CharacterId="17" AdditionalLength="0">
+      <Lines>
+        <Line Text="「[L=gr]嗯？">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3350559787" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="新任警政署長於就任典禮上致詞時表示，">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="希望新政權能為尼加拉瓜帶來和平" />
+      </Lines>
+    </Entry>
+    <Entry Id="3350559787" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="新任警政署長於就任典禮上致詞時表示，">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="希望新政權能為尼加拉瓜帶來和平" />
+      </Lines>
+    </Entry>
+    <Entry Id="3355779646" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="站得起來嗎？按下變更姿勢按鈕看看">
+          <Timing Start="0" End="306" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3375941865" Priority="2" Flags="1024" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=33]走樓梯吧">
+          <Timing Start="1716" End="1850" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3376092523" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="還記得嗎？">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3390822316" Priority="2" Flags="1024" CharacterId="276" AdditionalLength="0">
+      <Lines>
+        <Line Text="接下來就用這首歌為我們今天的節目做個收尾">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3390822316" Priority="2" Flags="1024" CharacterId="276" AdditionalLength="0">
+      <Lines>
+        <Line Text="接下來就用這首歌為我們今天的節目做個收尾">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3399153493" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3437944247" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="儘管阿富汗衝突越演越烈，&#xD;&#xA;蘇聯當局仍表示">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="「局面正逐漸獲得控制」" />
+      </Lines>
+    </Entry>
+    <Entry Id="3437944247" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="儘管阿富汗衝突越演越烈，&#xD;&#xA;蘇聯當局仍表示">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="「局面正逐漸獲得控制」" />
+      </Lines>
+    </Entry>
+    <Entry Id="3451838455" Priority="2" Flags="1024" CharacterId="17" AdditionalLength="0">
+      <Lines>
+        <Line Text="「V」醒過來了">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3461559433" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="射擊那個">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3464868044" Priority="2" Flags="1024" CharacterId="276" AdditionalLength="0">
+      <Lines>
+        <Line Text="籠罩整個區域的降雨將一路持續至明天">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3464868044" Priority="2" Flags="1024" CharacterId="276" AdditionalLength="0">
+      <Lines>
+        <Line Text="籠罩整個區域的降雨將一路持續至明天">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3472481523" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="待在那裡別動">
+          <Timing Start="0" End="115" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3489564321" Priority="2" Flags="1024" CharacterId="32" AdditionalLength="0">
+      <Lines>
+        <Line Text="你是誰……？">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3495526040" Priority="2" Flags="1024" CharacterId="63" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3509029946" Priority="2" Flags="1024" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3509029946" Priority="2" Flags="1024" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3512737856" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="瞄準滅火器">
+          <Timing Start="0" End="127" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3514587279" Priority="2" Flags="1024" CharacterId="55" AdditionalLength="0">
+      <Lines>
+        <Line Text="我不想死……！">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3543093893" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3559503467" Priority="2" Flags="1024" CharacterId="277" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=277]請求救援！請求救援！">
+          <Timing Start="676" End="794" />
+        </Line>
+        <Line Text="本機失去控制。塔台，收到請回答！">
+          <Timing Start="808" End="1059" />
+        </Line>
+        <Line Text="[C=277]可惡！無線電也掛了">
+          <Timing Start="1253" End="1431" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3566257446" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="只管好好休息">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3578778853" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="你再慢吞吞的，我就不管你了！">
+          <Timing Start="0" End="190" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3579671217" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="新的國家……？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3583203748" Priority="2" Flags="1024" CharacterId="277" AdditionalLength="0">
+      <Lines>
+        <Line Text="請求救援！請求救援！">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="本機失去控制。塔台，收到請回答！" />
+      </Lines>
+    </Entry>
+    <Entry Id="3585993433" Priority="2" Flags="1024" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="來吧">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3587254790" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=33]等等。我來處理">
+          <Timing Start="1876" End="2030" />
+        </Line>
+        <Line Text="[C=33]下次自己想辦法吧">
+          <Timing Start="3493" End="3637" />
+        </Line>
+        <Line Text="設法避開敵人耳目，&#xD;&#xA;之後再想辦法治療自己的傷勢">
+          <Timing Start="3686" End="3958" />
+        </Line>
+        <Line Text="[C=33]你看那！">
+          <Timing Start="4416" End="4496" />
+        </Line>
+        <Line Text="[C=33]走">
+          <Timing Start="6946" End="7010" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3588603848" Priority="2" Flags="1024" CharacterId="64" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3623840862" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="右邊的交給我，你負責左邊那個！">
+          <Timing Start="0" End="192" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3633043853" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="花7天趕到&lt;I=R=卡西姆港|Port Qasim&gt;之後，還得走上3天陸路 &#xD;&#xA;抵達當地之後，就沒剩多少時間了">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3652768621" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="快跑！">
+          <Timing Start="0" End="77" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3659582293" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="此聲明顯然針對東方集團各國的行為，&#xD;&#xA;國際奧委的立場已十分明確">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3659582293" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="此聲明顯然針對東方集團各國的行為，&#xD;&#xA;國際奧委的立場已十分明確">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3661174428" Priority="2" Flags="1024" CharacterId="17" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=17][L=gr]看著我！">
+          <Timing Start="16749" End="16835" />
+        </Line>
+        <Line Text="[C=17][L=gr]醫生！">
+          <Timing Start="17870" End="17958" />
+        </Line>
+        <Line Text="[L=gr]醫生！！">
+          <Timing Start="17986" End="18071" />
+        </Line>
+        <Line Text="[C=17]「V」醒過來了">
+          <Timing Start="19843" End="19946" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3703384014" Priority="2" Flags="1024" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="我來吸引注意力">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3731275008" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="[L=gr]準備動手術！">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3746956986" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3746956986" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3754582633" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="白癡，是我！">
+          <Timing Start="0" End="143" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3757481124" Priority="10" Flags="1024" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="退後！">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="走！快走！" />
+      </Lines>
+    </Entry>
+    <Entry Id="3765518672" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3769522658" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="跟我來">
+          <Timing Start="0" End="43" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3773855090" Priority="2" Flags="1024" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3773855090" Priority="2" Flags="1024" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3788644418" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="還有一件事">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="這是你上半身的X光片" />
+      </Lines>
+    </Entry>
+    <Entry Id="3802807054" Priority="2" Flags="1024" CharacterId="276" AdditionalLength="0">
+      <Lines>
+        <Line Text="同時也身兼Visage和Ultravox樂團的成員">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3802807054" Priority="2" Flags="1024" CharacterId="276" AdditionalLength="0">
+      <Lines>
+        <Line Text="同時也身兼Visage和Ultravox樂團的成員">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3809162422" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="是不是沒辦法說話？ ">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="頭動得了嗎？" />
+      </Lines>
+    </Entry>
+    <Entry Id="3823033405" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="他的兒子們註定也得互相對決">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3825889768" Priority="2" Flags="1024" CharacterId="32" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3827396812" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3827396812" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3848746017" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="他將會在那被拷問個幾天，">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="然後要嘛是被送往&lt;I=R=勞改營|lager&gt;，" />
+        <Line Text="要嘛就是在阿富汗就地挖個坑埋了" />
+      </Lines>
+    </Entry>
+    <Entry Id="3878540500" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們得要塑造出那樣的時代。我們彼此都背負著必須扮演的&lt;I=R=角色|role&gt;">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3886870777" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="為您帶來下一則報導">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3886870777" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="為您帶來下一則報導">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3891334057" Priority="2" Flags="1024" CharacterId="59" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=59][L=gr]你們兩個">
+          <Timing Start="328" End="416" />
+        </Line>
+        <Line Text="來吧">
+          <Timing Start="438" End="480" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3892537194" Priority="2" Flags="1024" CharacterId="31" AdditionalLength="0">
+      <Lines>
+        <Line Text="好了，&lt;I=R=亞哈|Ahab&gt;，該走了">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3917281067" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="[L=gr]&lt;I=R=護士|nurse&gt;！ ">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="[L=gr]&lt;I=R=護士|nurse&gt;！ " />
+        <Line Text="[L=gr]&lt;I=R=護士|nurse&gt;！ " />
+      </Lines>
+    </Entry>
+    <Entry Id="3919235101" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="很好">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3925350334" Priority="2" Flags="1024" CharacterId="17" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3928462444" Priority="2" Flags="1024" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3947252573" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="我才不管什麼Big Boss">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3951738397" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="現在，我要改變你的容貌──&#xD;&#xA;我們別無選擇">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="至於你的長相……" />
+      </Lines>
+    </Entry>
+    <Entry Id="3952862572" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=21]看上面">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3956348030" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="走！">
+          <Timing Start="0" End="86" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3959678709" Priority="2" Flags="1024" CharacterId="80" AdditionalLength="0">
+      <Lines>
+        <Line Text="他逃到這裡來了。繼續找！">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3983705426" Priority="2" Flags="1024" CharacterId="277" AdditionalLength="0">
+      <Lines>
+        <Line Text="可惡！無線電也掛了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4005053345" Priority="2" Flags="1024" CharacterId="31" AdditionalLength="0">
+      <Lines>
+        <Line Text="我是誰？ ">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="我就是你啊" />
+        <Line Text="我看守了你9年" />
+        <Line Text="叫我&lt;I=R=伊修梅爾|Ishmael&gt; " />
+      </Lines>
+    </Entry>
+    <Entry Id="4010162807" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="別擔心">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="雖然你的力氣不如以往，&#xD;&#xA;但我們在你昏睡時一直透過按摩、" />
+        <Line Text="&lt;I=R=持續性被動活動|CPM&gt;療法和&lt;I=R=電療|EMS&gt;來保持你的肌群功能" />
+      </Lines>
+    </Entry>
+    <Entry Id="4010907710" Priority="2" Flags="1024" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="該走了！快啊！">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4017068559" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="首先，我們得救出米勒。他人在阿富汗">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4030314701" Priority="2" Flags="1024" CharacterId="32" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4035532519" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="到時他們想必也將找他做個了斷">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4041731485" Priority="2" Flags="1024" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=33]上來！">
+          <Timing Start="4780" End="4881" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4054574867" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="厲害！">
+          <Timing Start="0" End="86" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4055288053" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="受惠於世界景氣成長，">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="紐約股市連續兩年創下史上新高" />
+      </Lines>
+    </Entry>
+    <Entry Id="4055288053" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="受惠於世界景氣成長，">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="紐約股市連續兩年創下史上新高" />
+      </Lines>
+    </Entry>
+    <Entry Id="4057929958" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="這邊！">
+          <Timing Start="0" End="74" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4095451594" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="……9年前，我以為自己失去了一切">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4100798626" Priority="2" Flags="1024" CharacterId="54" AdditionalLength="0">
+      <Lines>
+        <Line Text="拜託救救我！">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4101151117" Priority="2" Flags="1024" CharacterId="276" AdditionalLength="0">
+      <Lines>
+        <Line Text="今天的節目就到這邊。祝各位有個美好的一天">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4101151117" Priority="2" Flags="1024" CharacterId="276" AdditionalLength="0">
+      <Lines>
+        <Line Text="今天的節目就到這邊。祝各位有個美好的一天">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4135359683" Priority="10" Flags="1024" CharacterId="87" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4144914347" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="蘇聯當局獲悉空難消息後，&#xD;&#xA;承諾會派遣軍方資源協助搜救，">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="條件是民間搜救隊必須等待&#xD;&#xA;軍方人力到達才能行動" />
+      </Lines>
+    </Entry>
+    <Entry Id="4144914347" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="蘇聯當局獲悉空難消息後，&#xD;&#xA;承諾會派遣軍方資源協助搜救，">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="條件是民間搜救隊必須等待&#xD;&#xA;軍方人力到達才能行動" />
+      </Lines>
+    </Entry>
+    <Entry Id="4162511219" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="此外，當局亦針對">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="近年蓬勃發展的私人軍事組織表達看法" />
+      </Lines>
+    </Entry>
+    <Entry Id="4162511219" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="此外，當局亦針對">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="近年蓬勃發展的私人軍事組織表達看法" />
+      </Lines>
+    </Entry>
+    <Entry Id="4200322520" Priority="10" Flags="1024" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="走！快走！">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4205016041" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="……在本屆黨中央大會中，康斯坦丁‧契爾年科首度">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4205016041" Priority="2" Flags="1024" CharacterId="184" AdditionalLength="0">
+      <Lines>
+        <Line Text="……在本屆黨中央大會中，康斯坦丁‧契爾年科首度">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4212096641" Priority="2" Flags="1024" CharacterId="17" AdditionalLength="0">
+      <Lines>
+        <Line Text="[L=gr]醫生！">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="[L=gr]醫生！！" />
+      </Lines>
+    </Entry>
+    <Entry Id="4216236508" Priority="2" Flags="1024" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="那是什麼玩意？">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4222300343" Priority="2" Flags="1024" CharacterId="276" AdditionalLength="0">
+      <Lines>
+        <Line Text="下一首歌改編自大衛‧鮑伊於1970年發售的專輯The Man Who Sold the World的主打歌">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4222300343" Priority="2" Flags="1024" CharacterId="276" AdditionalLength="0">
+      <Lines>
+        <Line Text="下一首歌改編自大衛‧鮑伊於1970年發售的專輯The Man Who Sold the World的主打歌">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4225551209" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4225731141" Priority="2" Flags="1024" CharacterId="53" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4232051277" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="這到底是……？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4235688696" Priority="2" Flags="1024" CharacterId="32" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4235688696" Priority="2" Flags="1024" CharacterId="32" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4250523513" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="這些碎片已經插入你的腦部皮質">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4264742744" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="不准動！">
+          <Timing Start="0" End="89" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4265802593" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4276057636" Priority="2" Flags="1024" CharacterId="21" AdditionalLength="0">
+      <Lines>
+        <Line Text="請看上面">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4276071080" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="過來">
+          <Timing Start="0" End="60" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4277670924" Priority="2" Flags="1024" CharacterId="276" AdditionalLength="0">
+      <Lines>
+        <Line Text="取自大衛‧鮑伊第三張專輯，&#xD;&#xA;由米吉‧烏爾改編的這首經典主打歌……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4277670924" Priority="2" Flags="1024" CharacterId="276" AdditionalLength="0">
+      <Lines>
+        <Line Text="取自大衛‧鮑伊第三張專輯，&#xD;&#xA;由米吉‧烏爾改編的這首經典主打歌……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4290588112" Priority="28" Flags="768" CharacterId="33" AdditionalLength="0">
+      <Lines>
+        <Line Text="住手，想死啊！？">
+          <Timing Start="0" End="178" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4294729411" Priority="2" Flags="1024" CharacterId="276" AdditionalLength="0">
+      <Lines>
+        <Line Text="接下來，為大家帶來我個人最喜歡的一首歌">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4294729411" Priority="2" Flags="1024" CharacterId="276" AdditionalLength="0">
+      <Lines>
+        <Line Text="接下來，為大家帶來我個人最喜歡的一首歌">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+  </Entries>
+</SubpFile>

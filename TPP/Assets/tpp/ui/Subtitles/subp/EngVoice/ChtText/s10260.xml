@@ -1,0 +1,1659 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SubpFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Entries>
+    <Entry Id="2339937" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="快前往指定的降落區">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="19417464" Priority="2" Flags="1024" CharacterId="53" AdditionalLength="0">
+      <Lines>
+        <Line Text="直線前進">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="29328412" Priority="2" Flags="1024" CharacterId="53" AdditionalLength="0">
+      <Lines>
+        <Line Text="[L=nv]動作快！">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="[L=nv]Boss快要死了！" />
+      </Lines>
+    </Entry>
+    <Entry Id="40195121" Priority="6" Flags="512" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="但她不接受沃爾巴克氏菌治療">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="知道為什麼嗎？" />
+        <Line Text="因為她心中的某個部分&#xD;&#xA;還是希望向你報仇" />
+      </Lines>
+    </Entry>
+    <Entry Id="71951397" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=靜寂|Quiet&gt;去當誘餌了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="76772813" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="不論她的計畫如何，我們都不能放她走">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="123059268" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="雖然我們不知道&lt;I=R=靜寂|Quiet&gt;的意圖">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="139974955" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="你和&lt;I=R=靜寂|Quiet&gt;必須聯手打倒他們！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="158399791" Priority="2" Flags="1024" CharacterId="53" AdditionalLength="0">
+      <Lines>
+        <Line Text="稍微向左轉">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="207562200" Priority="2" Flags="1024" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="214877250" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="看來你們默契相當好">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="216010211" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="快點掩護她！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="219043377" Priority="2" Flags="1024" CharacterId="53" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=皮廓德|Pequod&gt;，快點！這邊！">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="219080975" Priority="2" Flags="1024" CharacterId="53" AdditionalLength="0">
+      <Lines>
+        <Line Text="我剩下的唯一一種語言就是「報仇」">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="但我們共通的語言……" />
+        <Line Text="不，那其實不是語言" />
+      </Lines>
+    </Entry>
+    <Entry Id="298268867" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=靜寂|Quiet&gt;被蘇聯軍綁架，&#xD;&#xA;並且被移送到拉瑪‧哈特宮殿">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="331872377" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="她已經準備好要戰鬥了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="349748075" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，增援正在接近">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="352396035" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="左方出現敵人">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="365810308" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="你必須先確保這區的安全">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="428778911" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="但我們必須盡快找到她">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="441543783" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="很快就會有其他人來了">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="462649279" Priority="2" Flags="1024" CharacterId="28" AdditionalLength="0">
+      <Lines>
+        <Line Text="能見度太差了">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="我們必須先撤退&#xD;&#xA;中斷通訊……" />
+      </Lines>
+    </Entry>
+    <Entry Id="470202485" Priority="2" Flags="1024" CharacterId="53" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss跟我在一起">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="475855251" Priority="2" Flags="1024" CharacterId="53" AdditionalLength="0">
+      <Lines>
+        <Line Text="稍微往右……">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="再往右一點……" />
+      </Lines>
+    </Entry>
+    <Entry Id="514579845" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="小心別讓他們發現你">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="520602305" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，如果手邊有地雷，&#xD;&#xA;可以趁現在設置">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="522969600" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="529576386" Priority="2" Flags="1024" CharacterId="53" AdditionalLength="0">
+      <Lines>
+        <Line Text="我接近你們的目的是為了要報仇……">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="531979429" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="抓準時機反擊！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="532156582" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=靜寂|Quiet&gt;！">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="559555097" Priority="2" Flags="1024" CharacterId="2" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="592271023" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，你一定辦得到">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="621570086" Priority="2" Flags="1024" CharacterId="53" AdditionalLength="0">
+      <Lines>
+        <Line Text="吹來強風，&#xD;&#xA;快點稍微往右移動！">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="787709922" Priority="6" Flags="512" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=骷髏臉|Skull Face&gt;利用她來運送">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="818897117" Priority="2" Flags="1024" CharacterId="53" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="821280755" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="……我相信你們辦得到">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="835022721" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="附近沒有敵人的蹤跡">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="849654160" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="並且把&lt;I=R=靜寂|Quiet&gt;帶出來">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="876813512" Priority="2" Flags="1024" CharacterId="28" AdditionalLength="0">
+      <Lines>
+        <Line Text="妳聽得懂英文嗎？">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="嘿，妳聽得懂我說的話嗎？" />
+      </Lines>
+    </Entry>
+    <Entry Id="904196849" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="她被關在拉瑪‧哈特宮殿，&#xD;&#xA;快點過去吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="919579532" Priority="6" Flags="512" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="而且是「英語株」">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="954159892" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss……">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="快前往降落區……" />
+      </Lines>
+    </Entry>
+    <Entry Id="964118667" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="趁現在做好準備！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="975318976" Priority="2" Flags="1024" CharacterId="53" AdditionalLength="0">
+      <Lines>
+        <Line Text="再稍微往左……">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="沒錯" />
+      </Lines>
+    </Entry>
+    <Entry Id="975917575" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="預估敵人的路線">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="995438509" Priority="2" Flags="1024" CharacterId="28" AdditionalLength="0">
+      <Lines>
+        <Line Text="了解，1點鐘方向">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1018238931" Priority="2" Flags="1024" CharacterId="214" AdditionalLength="0">
+      <Lines>
+        <Line Text="快點走吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1019746905" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1028693553" Priority="6" Flags="512" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="如果大家知道這件事，她就不能繼續待在這裡了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1047657682" Priority="2" Flags="1024" CharacterId="28" AdditionalLength="0">
+      <Lines>
+        <Line Text="妳在哪裡？&#xD;&#xA;請告知妳的位置！">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1091639475" Priority="2" Flags="1024" CharacterId="53" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1096272272" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="可惡！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1097969696" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，如果想要保護&lt;I=R=靜寂|Quiet&gt;，&#xD;&#xA;必須把敵人的注意力引到你身上">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1106015498" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="那是蘇聯的機械化部隊">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1117821844" Priority="2" Flags="1024" CharacterId="53" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1180743962" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="你聽得到嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1184554819" Priority="2" Flags="1024" CharacterId="53" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss在這裡">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="&lt;I=R=皮廓德|Pequod&gt;，快點，拜託！" />
+      </Lines>
+    </Entry>
+    <Entry Id="1231186369" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=靜寂|Quiet&gt;被蘇聯軍抓住，&#xD;&#xA;並且移送到拉瑪‧哈特宮殿">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1237746377" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="但她為什麼讓自己被逮？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1269480545" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="他們來了！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1283425860" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="快點解決吧">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1315334895" Priority="2" Flags="1024" CharacterId="53" AdditionalLength="0">
+      <Lines>
+        <Line Text="我是&lt;I=R=靜寂|Quiet&gt;……">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="我……" />
+        <Line Text="不存在於任何一種語言之中" />
+      </Lines>
+    </Entry>
+    <Entry Id="1315807337" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="但我沒看到任何人……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1335811578" Priority="2" Flags="1024" CharacterId="53" AdditionalLength="0">
+      <Lines>
+        <Line Text="沒時間了，動作快！">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1338891177" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1358231942" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="你聽得到嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1376517547" Priority="2" Flags="1024" CharacterId="214" AdditionalLength="0">
+      <Lines>
+        <Line Text="我不知道……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1377941732" Priority="6" Flags="512" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="她說她永遠都會保持&lt;I=R=靜寂|Quiet&gt;">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1436752355" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="別讓他們靠近">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1445345134" Priority="2" Flags="1024" CharacterId="28" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，請回答！">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1449119947" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="上方有敵人！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1489207262" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="你被包圍了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1542173490" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="右方出現敵人">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1574987049" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="附近又有另一個機械化部隊接近">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1613529338" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，&lt;I=R=靜寂|Quiet&gt;快死了！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1618287615" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="我這麼說是因為我相信你聽得到" />
+      </Lines>
+    </Entry>
+    <Entry Id="1638935281" Priority="2" Flags="1024" CharacterId="203" AdditionalLength="0">
+      <Lines>
+        <Line Text="[L=ru]喂，別脫隊">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1648333549" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="你必須先殲滅敵人" />
+      </Lines>
+    </Entry>
+    <Entry Id="1694648177" Priority="2" Flags="1024" CharacterId="28" AdditionalLength="0">
+      <Lines>
+        <Line Text="這裡是&lt;I=R=皮廓德|Pequod&gt;">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="&lt;I=R=亞哈|Ahab&gt;，告訴我你的位置" />
+      </Lines>
+    </Entry>
+    <Entry Id="1705813237" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1731958497" Priority="2" Flags="1024" CharacterId="53" AdditionalLength="0">
+      <Lines>
+        <Line Text="繞回來，8點鐘方向">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1755375817" Priority="2" Flags="1024" CharacterId="28" AdditionalLength="0">
+      <Lines>
+        <Line Text="這裡是&lt;I=R=皮廓德|Pequod&gt;，&lt;I=R=亞哈|Ahab&gt;，&lt;I=R=亞哈|Ahab&gt;，聽到請回答！">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1774948026" Priority="2" Flags="1024" CharacterId="53" AdditionalLength="0">
+      <Lines>
+        <Line Text="所以我……">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="我選擇了感謝的語言，&#xD;&#xA;然後重回&lt;I=R=靜寂|Quiet&gt;" />
+      </Lines>
+    </Entry>
+    <Entry Id="1776698947" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="還差一點">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1797008787" Priority="2" Flags="1024" CharacterId="53" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=203][L=ru]喂，別脫隊">
+          <Timing Start="15606" End="15840" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1805265169" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1825915475" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="從iDROID下達指示">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1853630310" Priority="6" Flags="512" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=靜寂|Quiet&gt;的喉嚨裡有聲帶寄生蟲">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1906531963" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="剩下幾名敵人而已">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1921104270" Priority="2" Flags="1024" CharacterId="53" AdditionalLength="0">
+      <Lines>
+        <Line Text="[L=nv]Boss在這裡">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="[L=nv]動作快" />
+      </Lines>
+    </Entry>
+    <Entry Id="1935977419" Priority="2" Flags="1024" CharacterId="28" AdditionalLength="0">
+      <Lines>
+        <Line Text="……妳是？ ">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="&lt;I=R=靜寂|Quiet&gt;，我不知道妳會「說話」" />
+      </Lines>
+    </Entry>
+    <Entry Id="1950110512" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="逃不掉了！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1972517650" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="敵方出現增援……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1973525311" Priority="2" Flags="1024" CharacterId="53" AdditionalLength="0">
+      <Lines>
+        <Line Text="轉回1點鐘方向">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2044454124" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="你要去哪裡？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2064173505" Priority="2" Flags="1024" CharacterId="53" AdditionalLength="0">
+      <Lines>
+        <Line Text="還差1英哩">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2074019306" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="你到底到哪裡去了？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2111269378" Priority="2" Flags="1024" CharacterId="53" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=皮廓德|Pequod&gt;，我看到你了">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="已可以目視" />
+      </Lines>
+    </Entry>
+    <Entry Id="2131183041" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="快點趕過去吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2165333353" Priority="2" Flags="1024" CharacterId="53" AdditionalLength="0">
+      <Lines>
+        <Line Text="不，你離我們越來越遠了">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2173144183" Priority="6" Flags="512" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="但&lt;I=R=靜寂|Quiet&gt;選擇不說話">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2202011823" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="她殺了很多蘇聯軍的人馬">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2225512054" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss……快回答……">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2244024993" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="好嚴重的沙暴">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2264705107" Priority="2" Flags="1024" CharacterId="28" AdditionalLength="0">
+      <Lines>
+        <Line Text="了解">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2270739248" Priority="2" Flags="1024" CharacterId="28" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=亞哈|Ahab&gt;，我聽不懂妳說的話，請再說一次">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2271933608" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，我們分析了你找到的俘虜移送計畫">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2276410040" Priority="2" Flags="1024" CharacterId="53" AdditionalLength="0">
+      <Lines>
+        <Line Text="10點鐘方向">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2280043933" Priority="2" Flags="1024" CharacterId="53" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=53]我接近你們的目的是為了要報仇……">
+          <Timing Start="153" End="466" />
+        </Line>
+        <Line Text="[C=53]我剩下的唯一一種語言就是「報仇」">
+          <Timing Start="560" End="960" />
+        </Line>
+        <Line Text="但我們共通的語言……">
+          <Timing Start="1067" End="1285" />
+        </Line>
+        <Line Text="不，那其實不是語言">
+          <Timing Start="1397" End="1646" />
+        </Line>
+        <Line Text="[C=53]所以我……">
+          <Timing Start="1786" End="1962" />
+        </Line>
+        <Line Text="我選擇了感謝的語言，&#xD;&#xA;然後重回&lt;I=R=靜寂|Quiet&gt;">
+          <Timing Start="2069" End="2660" />
+        </Line>
+        <Line Text="[C=53]我是&lt;I=R=靜寂|Quiet&gt;……">
+          <Timing Start="3166" End="3341" />
+        </Line>
+        <Line Text="我……">
+          <Timing Start="3460" End="3604" />
+        </Line>
+        <Line Text="不存在於任何一種語言之中">
+          <Timing Start="3657" End="3920" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2284517507" Priority="2" Flags="1024" CharacterId="53" AdditionalLength="0">
+      <Lines>
+        <Line Text="沒錯，就是這樣">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2302897648" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2354057884" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="聲帶寄生蟲是&#xD;&#xA;&lt;I=R=骷髏臉|Skull Face&gt;留下的禍害">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2354556678" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，你在哪裡？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2376530736" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="你們是一體的……">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="你們一定要一起活著回來" />
+      </Lines>
+    </Entry>
+    <Entry Id="2389078377" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="找到掩護，盯緊敵人">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2411368412" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2422648577" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss！Boss！！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2435015902" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="敵人從左方來襲">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2439843102" Priority="6" Flags="512" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="但那個「突變種」&#xD;&#xA;顯示光是不說話是不夠的">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2456229445" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，你要丟下&lt;I=R=靜寂|Quiet&gt;嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2470633487" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="他們想報仇也是無可厚非的">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2491113787" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="拉瑪‧哈特宮殿……">
+          <Timing Start="0" End="165" />
+        </Line>
+        <Line Text="根據情報，&#xD;&#xA;&lt;I=R=靜寂|Quiet&gt;就被關在這裡">
+          <Timing Start="180" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2500936139" Priority="6" Flags="512" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="我想，是時候告訴你了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2571403277" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="上面！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2610788364" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="小心點，別跟他們硬碰硬">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2612911498" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=13]&lt;I=R=靜寂|Quiet&gt;！">
+          <Timing Start="9036" End="9105" />
+        </Line>
+        <Line Text="[C=15]Boss……快回答……">
+          <Timing Start="11400" End="11736" />
+        </Line>
+        <Line Text="[C=13]很快就會有其他人來了">
+          <Timing Start="12323" End="12446" />
+        </Line>
+        <Line Text="[C=13]沒有水……也沒有太陽">
+          <Timing Start="12593" End="12780" />
+        </Line>
+        <Line Text="[C=13]千萬別乾枯了啊">
+          <Timing Start="13070" End="13220" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2620643210" Priority="6" Flags="512" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="她用納瓦霍語告訴我事情的經過">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="納瓦霍語是聲帶寄生蟲&#xD;&#xA;唯一不會有反應的語言" />
+      </Lines>
+    </Entry>
+    <Entry Id="2632804702" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="上空出現敵人！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2636186638" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，">
+          <Timing Start="0" End="58" />
+        </Line>
+        <Line Text="目標是&lt;I=R=靜寂|Quiet&gt;&#xD;&#xA;和她身上的英語株">
+          <Timing Start="101" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2640064720" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="快前往降落區">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2661571716" Priority="2" Flags="1024" CharacterId="28" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=亞哈|Ahab&gt;？">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="等一下，妳是誰？&#xD;&#xA;請表明身分" />
+      </Lines>
+    </Entry>
+    <Entry Id="2704364674" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="快解決他們">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2728867335" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="敵人從右方來襲">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2735955919" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="消滅她與聲帶寄生蟲">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2784050099" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，&lt;I=R=靜寂|Quiet&gt;有危險了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2793638454" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=靜寂|Quiet&gt;……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2813400846" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="你被包圍了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2820830995" Priority="2" Flags="1024" CharacterId="214" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss！ Boss！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2862085014" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="千萬別錯過機會">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2876368982" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="快掩護她！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2881594504" Priority="6" Flags="512" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="為了留在這裡，她發過誓">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2891181336" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="彈藥夠嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2926230649" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="你的任務是把她帶回來，&#xD;&#xA;但如果情非得已，也可能必須殺了她">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2949434285" Priority="6" Flags="512" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="只要聲帶寄生蟲還在她身上的一天，&#xD;&#xA;她永遠無法預測會發生什麼事">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2963939877" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="前方出現敵人">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2966205595" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，只能殲滅他們了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2966591770" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們接獲情報指出，&#xD;&#xA;蘇聯機械化部隊經過這個區域">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3020331565" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="該死的！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3038103988" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3074649390" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="沒有水……也沒有太陽">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3077973889" Priority="2" Flags="1024" CharacterId="28" AdditionalLength="0">
+      <Lines>
+        <Line Text="請再說一次，我聽不懂">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="可以用英文再說一次嗎？" />
+      </Lines>
+    </Entry>
+    <Entry Id="3087446949" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3089124261" Priority="2" Flags="1024" CharacterId="53" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=53]我不是故意保持&lt;I=R=靜寂|Quiet&gt;">
+          <Timing Start="5526" End="5733" />
+        </Line>
+        <Line Text="我也想表達我的感受……">
+          <Timing Start="5896" End="6159" />
+        </Line>
+        <Line Text="只可惜我們沒有「共通的語言」">
+          <Timing Start="6550" End="6782" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3093982473" Priority="6" Flags="512" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="當成暗殺失敗時的最後王牌">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3117805226" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="可惡，又出現更多敵人了……！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3139605069" Priority="2" Flags="1024" CharacterId="1" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=13]快點解決吧">
+          <Timing Start="30000" End="30110" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3147852602" Priority="2" Flags="1024" CharacterId="214" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=214]Boss！ Boss！">
+          <Timing Start="296" End="486" />
+        </Line>
+        <Line Text="[C=214]已注射血清">
+          <Timing Start="753" End="886" />
+        </Line>
+        <Line Text="[C=13]&lt;I=R=靜寂|Quiet&gt;呢？">
+          <Timing Start="973" End="1110" />
+        </Line>
+        <Line Text="[C=214]我不知道……">
+          <Timing Start="1333" End="1393" />
+        </Line>
+        <Line Text="[C=214]我們必須離開這裡">
+          <Timing Start="1506" End="1600" />
+        </Line>
+        <Line Text="[C=214]快點走吧">
+          <Timing Start="2720" End="2826" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3158625893" Priority="2" Flags="1024" CharacterId="214" AdditionalLength="0">
+      <Lines>
+        <Line Text="已注射血清">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3166368321" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="千萬別乾枯了啊">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3167860461" Priority="2" Flags="1024" CharacterId="53" AdditionalLength="0">
+      <Lines>
+        <Line Text="維持這個方向直線前進！">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="還差半英哩" />
+      </Lines>
+    </Entry>
+    <Entry Id="3174860228" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="準備好了嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3194682559" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss！">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="我們接收不到你iDROID的訊號" />
+      </Lines>
+    </Entry>
+    <Entry Id="3244162867" Priority="2" Flags="1024" CharacterId="28" AdditionalLength="0">
+      <Lines>
+        <Line Text="這裡是&lt;I=R=皮廓德|Pequod&gt;，聽到請回答！">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3290412074" Priority="2" Flags="1024" CharacterId="28" AdditionalLength="0">
+      <Lines>
+        <Line Text="了解，請引導我們到妳的位置">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3339590858" Priority="2" Flags="1024" CharacterId="53" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3368312490" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=28]這裡是&lt;I=R=皮廓德|Pequod&gt;，聽到請回答！">
+          <Timing Start="1773" End="1973" />
+        </Line>
+        <Line Text="[C=28]這裡是&lt;I=R=皮廓德|Pequod&gt;">
+          <Timing Start="2070" End="2183" />
+        </Line>
+        <Line Text="&lt;I=R=亞哈|Ahab&gt;，告訴我你的位置">
+          <Timing Start="2203" End="2386" />
+        </Line>
+        <Line Text="[C=28]我們不能繼續停在這裡了">
+          <Timing Start="2420" End="2566" />
+        </Line>
+        <Line Text="[C=28]Boss，請回答！">
+          <Timing Start="2642" End="2746" />
+        </Line>
+        <Line Text="[C=53][L=nv]Boss在這裡">
+          <Timing Start="2789" End="2901" />
+        </Line>
+        <Line Text="[L=nv]動作快">
+          <Timing Start="2970" End="3036" />
+        </Line>
+        <Line Text="[C=28]&lt;I=R=亞哈|Ahab&gt;，我聽不懂妳說的話，請再說一次">
+          <Timing Start="3090" End="3420" />
+        </Line>
+        <Line Text="[C=53][L=nv]動作快！">
+          <Timing Start="3483" End="3562" />
+        </Line>
+        <Line Text="[L=nv]Boss快要死了！">
+          <Timing Start="3602" End="3916" />
+        </Line>
+        <Line Text="[C=28]請再說一次，我聽不懂">
+          <Timing Start="4026" End="4191" />
+        </Line>
+        <Line Text="可以用英文再說一次嗎？">
+          <Timing Start="4231" End="4373" />
+        </Line>
+        <Line Text="[C=28]這裡是&lt;I=R=皮廓德|Pequod&gt;，&lt;I=R=亞哈|Ahab&gt;，&lt;I=R=亞哈|Ahab&gt;，聽到請回答！">
+          <Timing Start="4630" End="4950" />
+        </Line>
+        <Line Text="[C=28]妳聽得懂英文嗎？">
+          <Timing Start="5163" End="5349" />
+        </Line>
+        <Line Text="嘿，妳聽得懂我說的話嗎？">
+          <Timing Start="5369" End="5576" />
+        </Line>
+        <Line Text="[C=28]我們不能繼續停留在這裡了">
+          <Timing Start="5818" End="5963" />
+        </Line>
+        <Line Text="[C=28]能見度太差了">
+          <Timing Start="6010" End="6159" />
+        </Line>
+        <Line Text="我們必須先撤退&#xD;&#xA;中斷通訊……">
+          <Timing Start="6201" End="6502" />
+        </Line>
+        <Line Text="[C=53]Boss跟我在一起">
+          <Timing Start="9870" End="10002" />
+        </Line>
+        <Line Text="[C=28]&lt;I=R=亞哈|Ahab&gt;？">
+          <Timing Start="10216" End="10289" />
+        </Line>
+        <Line Text="等一下，妳是誰？&#xD;&#xA;請表明身分">
+          <Timing Start="10351" End="10586" />
+        </Line>
+        <Line Text="[C=53]沒時間了，動作快！">
+          <Timing Start="10618" End="10816" />
+        </Line>
+        <Line Text="[C=28]妳在哪裡？&#xD;&#xA;請告知妳的位置！">
+          <Timing Start="11148" End="11398" />
+        </Line>
+        <Line Text="[C=53]不，你離我們越來越遠了">
+          <Timing Start="12750" End="12966" />
+        </Line>
+        <Line Text="[C=53]繞回來，8點鐘方向">
+          <Timing Start="13020" End="13200" />
+        </Line>
+        <Line Text="[C=28]了解，請引導我們到妳的位置">
+          <Timing Start="13253" End="13446" />
+        </Line>
+        <Line Text="[C=53]10點鐘方向">
+          <Timing Start="13923" End="14089" />
+        </Line>
+        <Line Text="[C=28]了解">
+          <Timing Start="14210" End="14276" />
+        </Line>
+        <Line Text="[C=53]轉回1點鐘方向">
+          <Timing Start="14646" End="14808" />
+        </Line>
+        <Line Text="[C=28]了解，1點鐘方向">
+          <Timing Start="14880" End="15023" />
+        </Line>
+        <Line Text="[C=53]稍微向左轉">
+          <Timing Start="15326" End="15480" />
+        </Line>
+        <Line Text="[C=53]直線前進">
+          <Timing Start="15779" End="15916" />
+        </Line>
+        <Line Text="[C=53]還差1.5英哩">
+          <Timing Start="16040" End="16193" />
+        </Line>
+        <Line Text="[C=53]稍微往右……">
+          <Timing Start="16663" End="16785" />
+        </Line>
+        <Line Text="再往右一點……">
+          <Timing Start="16879" End="16986" />
+        </Line>
+        <Line Text="[C=53]沒錯，就是這樣">
+          <Timing Start="17333" End="17443" />
+        </Line>
+        <Line Text="[C=53]還差1英哩">
+          <Timing Start="17700" End="17810" />
+        </Line>
+        <Line Text="[C=53]吹來強風，&#xD;&#xA;快點稍微往右移動！">
+          <Timing Start="18036" End="18356" />
+        </Line>
+        <Line Text="[C=53]往左……">
+          <Timing Start="19003" End="19066" />
+        </Line>
+        <Line Text="[C=53]再稍微往左……">
+          <Timing Start="19103" End="19253" />
+        </Line>
+        <Line Text="沒錯">
+          <Timing Start="19416" End="19496" />
+        </Line>
+        <Line Text="[C=53]維持這個方向直線前進！">
+          <Timing Start="19570" End="19827" />
+        </Line>
+        <Line Text="還差半英哩">
+          <Timing Start="19843" End="19966" />
+        </Line>
+        <Line Text="[C=53]&lt;I=R=皮廓德|Pequod&gt;，我看到你了">
+          <Timing Start="20556" End="20690" />
+        </Line>
+        <Line Text="已可以目視">
+          <Timing Start="20708" End="20797" />
+        </Line>
+        <Line Text="[C=28]&lt;I=R=亞哈|Ahab&gt;，看到妳了！可以目視！">
+          <Timing Start="20916" End="21160" />
+        </Line>
+        <Line Text="[C=53]&lt;I=R=皮廓德|Pequod&gt;，快點！這邊！">
+          <Timing Start="21393" End="21541" />
+        </Line>
+        <Line Text="[C=28]……妳是？ ">
+          <Timing Start="21710" End="21798" />
+        </Line>
+        <Line Text="&lt;I=R=靜寂|Quiet&gt;，我不知道妳會「說話」">
+          <Timing Start="21960" End="22157" />
+        </Line>
+        <Line Text="[C=53]Boss在這裡">
+          <Timing Start="22260" End="22361" />
+        </Line>
+        <Line Text="&lt;I=R=皮廓德|Pequod&gt;，快點，拜託！">
+          <Timing Start="22450" End="22649" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3388180728" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="第三隻英語株……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3391498330" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="先把&lt;I=R=靜寂|Quiet&gt;帶回來">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3397378042" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="快點……">
+          <Timing Start="0" End="56" />
+        </Line>
+        <Line Text="快到降落區……">
+          <Timing Start="72" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3500227167" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="也無法掌握你的電波">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3500323516" Priority="2" Flags="1024" CharacterId="53" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3502401540" Priority="2" Flags="1024" CharacterId="53" AdditionalLength="0">
+      <Lines>
+        <Line Text="還差1.5英哩">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3514672729" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="敵人接近了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3533978461" Priority="2" Flags="1024" CharacterId="53" AdditionalLength="0">
+      <Lines>
+        <Line Text="我不是故意保持&lt;I=R=靜寂|Quiet&gt;">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="我也想表達我的感受……" />
+        <Line Text="只可惜我們沒有「共通的語言」" />
+      </Lines>
+    </Entry>
+    <Entry Id="3577040692" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="她恢復老樣子了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3583598077" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們必須消滅牠們">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3610914269" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="所以她才會離開？">
+          <Timing Start="0" End="145" />
+        </Line>
+        <Line Text="她躲起來，&#xD;&#xA;確保英語株不會發作">
+          <Timing Start="155" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3663218298" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="還有更多……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3711773483" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，你知道降落區在哪裡嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3732477580" Priority="2" Flags="1024" CharacterId="53" AdditionalLength="0">
+      <Lines>
+        <Line Text="往左……">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3750349287" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="等之後再回收&lt;I=R=靜寂|Quiet&gt;">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3788813999" Priority="2" Flags="1024" CharacterId="28" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們不能繼續停在這裡了">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3799936166" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=靜寂|Quiet&gt;呢？">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3819791984" Priority="2" Flags="1024" CharacterId="28" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=亞哈|Ahab&gt;，看到妳了！可以目視！">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3843492567" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3863821221" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="扶我起來">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3879375486" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="等之後再設法脫離">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3885756683" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="如果需要補給就趁現在">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3919134618" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3969128781" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="向Boss報仇？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4000346781" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，別衝動">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4018893228" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="她在設法不讓敵人攻擊你">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4043164777" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="前方有敵人">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4045427060" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="我就知道……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4047449335" Priority="2" Flags="1024" CharacterId="214" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們必須離開這裡">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4053551815" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=史內克|Snake&gt;，別讓你的夥伴喪命">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4073431774" Priority="2" Flags="1024" CharacterId="28" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們不能繼續停留在這裡了">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4106289741" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="誰曉得，搞不好她只是想要讓全世界都感染">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4159536033" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=靜寂|Quiet&gt;準備好要戰鬥了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4162687476" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="小心點！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4187471730" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="別離開&lt;I=R=靜寂|Quiet&gt;身邊">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+  </Entries>
+</SubpFile>

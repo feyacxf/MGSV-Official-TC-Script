@@ -1,0 +1,312 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SubpFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Entries>
+    <Entry Id="51269858" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="破壞通訊機或所有天線，&#xD;&#xA;就可以切斷敵方哨站間的聯繫">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="113622056" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，你得截斷蘇聯軍基地間的通訊網，&#xD;&#xA;妨礙他們的增援體制">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="180296517" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="一個都沒剩下">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="544124555" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="用爆裂物應該就足以解決了">
+          <Timing Start="0" End="230" />
+        </Line>
+        <Line Text="怎麼做就交給你決定">
+          <Timing Start="249" End="385" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="746613242" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="旗子？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="976606765" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="應該還有其他天線">
+          <Timing Start="0" End="100" />
+        </Line>
+        <Line Text="繼續找吧">
+          <Timing Start="123" End="185" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="996981017" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="那一定有什麼含意">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1015399648" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="嗯……？你身上沒帶能引發爆炸的武器嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1056712018" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="漂亮，那是第二根">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1106392345" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="那架無線電通訊機&#xD;&#xA;是用來中繼哨站間發出的訊號">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1126152036" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們找出所有目標的位置了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1204346520" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="敵方哨站間的所有情報交流&#xD;&#xA;都會經過那座無線電通訊機">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1266220784" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="很好，我們找出所有天線的位置了">
+          <Timing Start="0" End="186" />
+        </Line>
+        <Line Text="把3根天線全部破壞掉吧。手法交由你來決定">
+          <Timing Start="217" End="485" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1620642322" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="那你可能得從敵人手中偷來，&#xD;&#xA;或者透過iDROID要求發送補給">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1641610141" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="很好，我們找出所有天線的位置了">
+          <Timing Start="0" End="160" />
+        </Line>
+        <Line Text="把2根天線全部破壞掉吧。手法交由你來決定">
+          <Timing Start="188" End="437" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1758450132" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="有沒有看到其他的？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1758610235" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="在地理位置上背對著山壁，而且還有強大火力駐守，&#xD;&#xA;戒備相當森嚴">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1779030263" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="很好，那就是目標">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1892925212" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="想要截斷他們的通訊，你得把通訊站裡的3根天線全都破壞掉，&#xD;&#xA;或者摧毀無線電通訊機本身">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1951356765" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="很好，我們找出所有天線的位置了">
+          <Timing Start="0" End="170" />
+        </Line>
+        <Line Text="把4根天線全部破壞掉吧。手法交由你來決定">
+          <Timing Start="200" End="486" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1990623872" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="不過那不是最後一根。繼續吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2067993286" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="等等，米勒。這裡的通訊設備早就被摧毀了！">
+          <Timing Start="30" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2171806797" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="只要破壞掉它，對方的在地通訊網就會停擺">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2204260595" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="那是收發訊號用的天線">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2223953369" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="前往東方通訊站，破壞裡面的通訊設備">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2321684961" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="什麼？">
+          <Timing Start="0" End="50" />
+        </Line>
+        <Line Text="所有通訊設備……都被摧毀了？">
+          <Timing Start="90" End="294" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2409213599" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="那座通訊所&#xD;&#xA;是蘇聯在這一帶的通訊樞紐">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2650330467" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="那個也是目標之一">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2675303415" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="聽見了嗎？">
+          <Timing Start="0" End="60" />
+        </Line>
+        <Line Text="敵方哨站間的通訊網被切斷了">
+          <Timing Start="112" End="396" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2939100019" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="那根天線是目標之一">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2965887708" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="前往東方通訊所，&#xD;&#xA;破壞目標通訊設備">
+          <Timing Start="0" End="350" />
+        </Line>
+        <Line Text="位置已經標註在你的iDROID上了">
+          <Timing Start="388" End="546" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3215348799" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="你到了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3251075563" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="唔……做得很好，Boss">
+          <Timing Start="0" End="239" />
+        </Line>
+        <Line Text="任務完成了！">
+          <Timing Start="299" End="384" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3409484931" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="想要截斷他們的通訊，你得把通訊站裡的4根天線全都破壞掉，&#xD;&#xA;或者摧毀無線電通訊機本身">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3579285592" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="想要截斷他們的通訊，你得把通訊站裡的2根天線全都破壞掉，&#xD;&#xA;或者摧毀無線電通訊機本身">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3585641677" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="破壞掉所有天線，&#xD;&#xA;就能切斷敵方在當地的通訊網路">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3766192657" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="很好，那是第一根">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3817358607" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="把那個破壞掉，任務就完成了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3840594045" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="把剩下的天線也破壞掉吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3973638333" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="首先，用望遠鏡找出&#xD;&#xA;那裡的通訊設備吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+  </Entries>
+</SubpFile>

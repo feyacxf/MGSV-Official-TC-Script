@@ -1,0 +1,1734 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SubpFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Entries>
+    <Entry Id="34883306" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="他似乎無法說話，但我們會想到辦法問出情報的">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="46228175" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="沒錯">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="55874069" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="他們的速度和跳躍力，實在不可能是人類&#xD;&#xA;還有那些怪物……">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="64555342" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="是洞窟啊">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="91981079" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=蜜蜂|Honey Bee&gt;一定仍舊藏在他們當作根據地的&#xD;&#xA;&lt;I=R=斯瑪瑟要塞|Da Smasei Laman&gt;">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="102902252" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="罕密德隊的倖存者似乎朝山岳中繼基地去了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="103020545" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="快逃，Boss！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="136496042" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="把它找出來並回收！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="148620100" Priority="10" Flags="1027" CharacterId="204" AdditionalLength="0">
+      <Lines>
+        <Line Text="到底藏在哪裡！？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="148620100" Priority="10" Flags="1027" CharacterId="204" AdditionalLength="0">
+      <Lines>
+        <Line Text="到底藏在哪裡！？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="174257661" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="現在快搭直昇機離開那裡">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="177608920" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="不需要打倒那些人">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="182085153" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="即使可能醜陋無比……">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="205949838" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="他也知道那個神秘的男人">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="217590444" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="看來極有可能就是罕密德隊的倖存者">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="223060091" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="把目標帶回來">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="239207126" Priority="10" Flags="1026" CharacterId="203" AdditionalLength="0">
+      <Lines>
+        <Line Text="了解，我們現在過去">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="239207126" Priority="10" Flags="1026" CharacterId="203" AdditionalLength="0">
+      <Lines>
+        <Line Text="了解，我們現在過去">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="243655363" Priority="2" Flags="1024" CharacterId="37" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=37]你似乎睡得很飽啊，Big Boss">
+          <Timing Start="5034" End="5281" />
+        </Line>
+        <Line Text="[C=37]……看看你，改變還真大啊">
+          <Timing Start="5596" End="6052" />
+        </Line>
+        <Line Text="[C=37]你是為了那種不重要的武器，才成了惡魔嗎？">
+          <Timing Start="6092" End="6462" />
+        </Line>
+        <Line Text="[C=37]我相信總有一天，你們終究會找到真相吧">
+          <Timing Start="7336" End="7773" />
+        </Line>
+        <Line Text="[C=37]如果你們有辦法活著離開這裡的話">
+          <Timing Start="8978" End="9232" />
+        </Line>
+        <Line Text="[C=37]這次就真的安眠吧">
+          <Timing Start="10075" End="10306" />
+        </Line>
+        <Line Text="[C=37]地獄見了，Boss！">
+          <Timing Start="10740" End="11066" />
+        </Line>
+        <Line Text="[C=15]剛才那是什麼？！超大的……！">
+          <Timing Start="12188" End="12551" />
+        </Line>
+        <Line Text="[C=15]是霧之部隊……骷髏部隊！">
+          <Timing Start="17381" End="17654" />
+        </Line>
+        <Line Text="[C=15]他對那個士兵做了什麼……？">
+          <Timing Start="17662" End="17868" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="272439748" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="他說不定知道&lt;I=R=蜜蜂|Honey Bee&gt;的藏匿地點">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="278392860" Priority="10" Flags="1026" CharacterId="203" AdditionalLength="0">
+      <Lines>
+        <Line Text="這就是「蜜蜂」？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="278392860" Priority="10" Flags="1026" CharacterId="203" AdditionalLength="0">
+      <Lines>
+        <Line Text="這就是「蜜蜂」？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="292839050" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="現在就差把它帶回來了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="297405379" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=15]可惡……">
+          <Timing Start="1662" End="1730" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="300747895" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="是平時的武裝呢">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="319713711" Priority="10" Flags="1027" CharacterId="203" AdditionalLength="0">
+      <Lines>
+        <Line Text="這邊？！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="319713711" Priority="10" Flags="1027" CharacterId="203" AdditionalLength="0">
+      <Lines>
+        <Line Text="這邊？！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="329957677" Priority="29" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="回收它">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="333040109" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="蘇聯兵們找到&lt;I=R=蜜蜂|Honey Bee&gt;了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="362417254" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=蜜蜂|Honey Bee&gt;應該就藏在要塞的某處">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="374524675" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="回收&lt;I=R=蜜蜂|Honey Bee&gt;">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="398649861" Priority="10" Flags="1027" CharacterId="204" AdditionalLength="0">
+      <Lines>
+        <Line Text="再不快招，就燒了你的村子！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="398649861" Priority="10" Flags="1027" CharacterId="204" AdditionalLength="0">
+      <Lines>
+        <Line Text="再不快招，就燒了你的村子！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="419300168" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="已經掌握到線索">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="425246370" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="可惡，路上到處都是……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="426736538" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="可別使用&lt;I=R=蜜蜂|Honey Bee&gt;">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="431823829" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="不可以，Boss，不要使用&lt;I=R=蜜蜂|Honey Bee&gt;">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="446886553" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="那是蘇聯軍的中繼基地">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="497081944" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="竟然打倒了骷髏部隊……">
+          <Timing Start="0" End="140" />
+        </Line>
+        <Line Text="Boss，你果真是活生生的傳奇">
+          <Timing Start="190" End="453" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="511006555" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="過去回收吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="546829695" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="蘇聯兵想必是打算讓俘虜帶路，去&lt;I=R=蜜蜂|Honey Bee&gt;的所在地">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="658891183" Priority="10" Flags="1026" CharacterId="203" AdditionalLength="0">
+      <Lines>
+        <Line Text="這個&lt;I=R=游擊隊員|dushman&gt;好像真是個啞巴">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="658891183" Priority="10" Flags="1026" CharacterId="203" AdditionalLength="0">
+      <Lines>
+        <Line Text="這個&lt;I=R=游擊隊員|dushman&gt;好像真是個啞巴">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="735566908" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=15]是罕密德隊的倖存者啊">
+          <Timing Start="553" End="811" />
+        </Line>
+        <Line Text="[C=15]他是個啞巴？">
+          <Timing Start="1811" End="1917" />
+        </Line>
+        <Line Text="[C=15]他知道&lt;I=R=蜜蜂|Honey Bee&gt;這是我們的機會！">
+          <Timing Start="3163" End="3407" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="767513593" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="等他們露出破綻，就趁機搶走&lt;I=R=蜜蜂|Honey Bee&gt;">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="799489722" Priority="10" Flags="1026" CharacterId="203" AdditionalLength="0">
+      <Lines>
+        <Line Text="CP，這裡是搜索隊 我們在山裡捉到的罕密德隊殘黨，已經押到中繼基地">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="799489722" Priority="10" Flags="1026" CharacterId="203" AdditionalLength="0">
+      <Lines>
+        <Line Text="CP，這裡是搜索隊 我們在山裡捉到的罕密德隊殘黨，已經押到中繼基地">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="812799611" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="依剛才的俘虜所說，罕密德隊的&#xD;&#xA;倖存者似乎朝那裡去了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="823812243" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="不過蘇聯軍很可能已經捉到他了……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="859175499" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="剛才回收的俘虜似乎是罕密德隊的倖存者">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="885864094" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="他一定知道&lt;I=R=蜜蜂|Honey Bee&gt;的下落">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="895950089" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="小心，別被發現了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="917427477" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="他向那個男人搭話，但男人一句話也不說，&#xD;&#xA;只是往山岳中繼基地的方向逃走">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="921242114" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="如果他們在這裡用了&lt;I=R=生化|BC&gt;武器，那至少會戴面具吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="936990850" Priority="29" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="還有沒有什麼線索呢？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="938509086" Priority="2" Flags="1024" CharacterId="37" AdditionalLength="0">
+      <Lines>
+        <Line Text="你似乎睡得很飽啊，Big Boss">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="960199816" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="中情局把這東西借給聖戰士之中的罕密德隊">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="978571227" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="他是個啞巴？">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="991661017" Priority="10" Flags="1026" CharacterId="237" AdditionalLength="0">
+      <Lines>
+        <Line Text="讓他寫在紙上">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="991661017" Priority="10" Flags="1026" CharacterId="237" AdditionalLength="0">
+      <Lines>
+        <Line Text="讓他寫在紙上">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1020828689" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="罕密德隊似乎有倖存者">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1058002527" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，務必確保俘虜安全">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1064622170" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="把&lt;I=R=蜜蜂|Honey Bee&gt;帶回母基地">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1083408017" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="剛才那是什麼？！超大的……！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1099163331" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="罕密德隊的倖存者到哪裡去了？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1108686486" Priority="10" Flags="1027" CharacterId="204" AdditionalLength="0">
+      <Lines>
+        <Line Text="你知不知道因為「蜜蜂」，有多少人被幹掉了！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1108686486" Priority="10" Flags="1027" CharacterId="204" AdditionalLength="0">
+      <Lines>
+        <Line Text="你知不知道因為「蜜蜂」，有多少人被幹掉了！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1120672545" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="全力以赴吧！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1176349511" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="這是中情局的命令">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1185045469" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="雖然內容物細節不明，但也許是&lt;I=R=自動追蹤|homing&gt;武器？">
+          <Timing Start="0" End="345" />
+        </Line>
+        <Line Text="從體積來看，恐怕是可攜式飛彈">
+          <Timing Start="376" End="541" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1191407079" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="那個倖存者說不定是個啞巴">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1192924854" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="所以罕密德隊到底是被什麼給殲滅的？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1230116454" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，別拘束了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1262289677" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="如果是的話，他應該知道&lt;I=R=蜜蜂|Honey Bee&gt;的事">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1272079955" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="是&lt;I=R=撒哈萊村|Qarya Sakhra Ee&gt;">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1280372245" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="那個士兵看起來真奇怪">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1295457586" Priority="10" Flags="1026" CharacterId="237" AdditionalLength="0">
+      <Lines>
+        <Line Text="知道了。把他帶去要塞，讓他親自帶路">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1295457586" Priority="10" Flags="1026" CharacterId="237" AdditionalLength="0">
+      <Lines>
+        <Line Text="知道了。把他帶去要塞，讓他親自帶路">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1314238183" Priority="10" Flags="1027" CharacterId="204" AdditionalLength="0">
+      <Lines>
+        <Line Text="只會對美國搖尾巴！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1314238183" Priority="10" Flags="1027" CharacterId="204" AdditionalLength="0">
+      <Lines>
+        <Line Text="只會對美國搖尾巴！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1324911968" Priority="2" Flags="1024" CharacterId="37" AdditionalLength="0">
+      <Lines>
+        <Line Text="地獄見了，Boss！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1331991134" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="成功回收目標">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1333644812" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="他對那個士兵做了什麼……？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1342038036" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1373121192" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="俘虜被幹掉了">
+          <Timing Start="0" End="110" />
+        </Line>
+        <Line Text="我們失去了唯一知道目標所在地的人……">
+          <Timing Start="160" End="442" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1375235418" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="據他所說，那個男人是生面孔">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1378854911" Priority="2" Flags="1024" CharacterId="37" AdditionalLength="0">
+      <Lines>
+        <Line Text="我相信總有一天，你們終究會找到真相吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1390556680" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們會試著向他問出情報">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1399237184" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="把&lt;I=R=蜜蜂|Honey Bee&gt;帶回來">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1432996816" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="這個俘虜也有看見剛剛提到的男人">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1450160120" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="你有&lt;I=R=夜視鏡|NVG&gt;嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1468990576" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="沒錯，勇猛的聖戰士不戰而敗，不僅被全數殲滅，&#xD;&#xA;也沒有使用過生化武器的痕跡">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="這代表了什麼？" />
+      </Lines>
+    </Entry>
+    <Entry Id="1476470540" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="真是最適合藏東西的地方……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1499089458" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="是霧之部隊……骷髏部隊！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1514307861" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="它應該藏在&lt;I=R=斯瑪瑟要塞|Da Smasei Laman&gt;的某處">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1540007708" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="蘇聯兵也被他們幹掉了">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1546883106" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="已經向剛才的俘虜問出情報">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1555755809" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="骷髏部隊……">
+          <Timing Start="0" End="90" />
+        </Line>
+        <Line Text="他們到底有什麼目的？">
+          <Timing Start="136" End="270" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1593334236" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="最近，蘇聯的&lt;I=R=戰鬥直昇機|gunship&gt;一直被這東西給擊落">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1653657701" Priority="10" Flags="1026" CharacterId="203" AdditionalLength="0">
+      <Lines>
+        <Line Text="目前正在審問">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1653657701" Priority="10" Flags="1026" CharacterId="203" AdditionalLength="0">
+      <Lines>
+        <Line Text="目前正在審問">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1671461522" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="過去回收吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1695763582" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="是罕密德隊的倖存者啊">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1697095926" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們需要他提供目標的情報……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1704833165" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="麻煩的是，蘇聯軍也在覬覦這個新武器">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1705473373" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="那是&lt;I=R=斯瑪瑟要塞|Da Smasei Laman&gt;吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1721598301" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="你一到那裡，就去尋找目標">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1740966983" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="還有，罕密德隊似乎有一名倖存者">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1755335800" Priority="10" Flags="1026" CharacterId="203" AdditionalLength="0">
+      <Lines>
+        <Line Text="CP，這裡是搜索隊，「蜜蜂」已回收">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1755335800" Priority="10" Flags="1026" CharacterId="203" AdditionalLength="0">
+      <Lines>
+        <Line Text="CP，這裡是搜索隊，「蜜蜂」已回收">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1766454931" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="看來他們也在搜索&lt;I=R=蜜蜂|Honey Bee&gt;">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1774140389" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="骷髏部隊的行動實在太迅速">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1781610184" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="這是保存&lt;I=R=蜜蜂|Honey Bee&gt;的箱子">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1827864843" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="只要跟著他們，就能找到目標……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1858441087" Priority="10" Flags="1027" CharacterId="204" AdditionalLength="0">
+      <Lines>
+        <Line Text="還給我裝啞巴！？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1858441087" Priority="10" Flags="1027" CharacterId="204" AdditionalLength="0">
+      <Lines>
+        <Line Text="還給我裝啞巴！？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1899581131" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="罕密德隊唯一的倖存者是個啞巴……">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1918186798" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="蘇聯兵想必正強迫俘虜替他們帶路……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1921048547" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="裡頭會不會有&lt;I=R=蜜蜂|Honey Bee&gt;的線索呢？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1999387107" Priority="10" Flags="1027" CharacterId="204" AdditionalLength="0">
+      <Lines>
+        <Line Text="「蜜蜂」在哪裡？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1999387107" Priority="10" Flags="1027" CharacterId="204" AdditionalLength="0">
+      <Lines>
+        <Line Text="「蜜蜂」在哪裡？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2000020123" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，找出並回收代號「&lt;I=R=蜜蜂|Honey Bee&gt;」&#xD;&#xA;的美軍新武器">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2018197776" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="說不定有藏匿目標時留下的痕跡">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2046967036" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="就大幹一場吧！">
+          <Timing Start="96" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2057197679" Priority="10" Flags="1027" CharacterId="204" AdditionalLength="0">
+      <Lines>
+        <Line Text="明明自己一個人逃出來讓其他人等死，&#xD;&#xA;別嘴硬了你！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2057197679" Priority="10" Flags="1027" CharacterId="204" AdditionalLength="0">
+      <Lines>
+        <Line Text="明明自己一個人逃出來讓其他人等死，&#xD;&#xA;別嘴硬了你！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2068483702" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，富爾頓回收那個俘虜">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2095019134" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，有好消息">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2124859905" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="把&lt;I=R=蜜蜂|Honey Bee&gt;帶回母基地">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2150566003" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="說不定會有目標的線索">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2157109695" Priority="10" Flags="1026" CharacterId="204" AdditionalLength="0">
+      <Lines>
+        <Line Text="喂">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2157109695" Priority="10" Flags="1026" CharacterId="204" AdditionalLength="0">
+      <Lines>
+        <Line Text="喂">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2178845844" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="他不是罕密德隊的倖存者嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2227089489" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="他知道&lt;I=R=蜜蜂|Honey Bee&gt;這是我們的機會！">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2228580598" Priority="10" Flags="1026" CharacterId="237" AdditionalLength="0">
+      <Lines>
+        <Line Text="搜索隊，這裡是CP，知道了&#xD;&#xA;我們會從總部派遣直昇機，你們往降落區前進">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2228580598" Priority="10" Flags="1026" CharacterId="237" AdditionalLength="0">
+      <Lines>
+        <Line Text="搜索隊，這裡是CP，知道了&#xD;&#xA;我們會從總部派遣直昇機，你們往降落區前進">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2246964574" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="誰會想到&lt;I=R=蜜蜂|Honey Bee&gt;……竟然藏在這種地方">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2280378786" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="那個俘虜知道藏匿&lt;I=R=蜜蜂|Honey Bee&gt;的地點……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2285141891" Priority="10" Flags="1026" CharacterId="205" AdditionalLength="0">
+      <Lines>
+        <Line Text="找到了！沒想到竟然在這種地方……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2285141891" Priority="10" Flags="1026" CharacterId="205" AdditionalLength="0">
+      <Lines>
+        <Line Text="找到了！沒想到竟然在這種地方……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2305352263" Priority="10" Flags="1026" CharacterId="203" AdditionalLength="0">
+      <Lines>
+        <Line Text="這邊嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2305352263" Priority="10" Flags="1026" CharacterId="203" AdditionalLength="0">
+      <Lines>
+        <Line Text="這邊嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2381467668" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們必須找出答案">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2394133489" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="只要把&lt;I=R=蜜蜂|Honey Bee&gt;帶回來就行了！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2416983176" Priority="2" Flags="1024" CharacterId="173" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2424463646" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="用iDROID呼叫直昇機">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2449787051" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="你可以在iDROID上確認&lt;I=R=蜜蜂|Honey Bee&gt;的照片">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2465174123" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="那個俘虜是罕密德隊的倖存者嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2487329182" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="等他們得到&lt;I=R=蜜蜂|Honey Bee&gt;之後再搶過來也是個辦法">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2560548451" Priority="10" Flags="1027" CharacterId="204" AdditionalLength="0">
+      <Lines>
+        <Line Text="「蜜蜂」在哪裡？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2560548451" Priority="10" Flags="1027" CharacterId="204" AdditionalLength="0">
+      <Lines>
+        <Line Text="「蜜蜂」在哪裡？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2608062069" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="那個俘虜是罕密德隊的倖存者嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2643659527" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="但是罕密德隊已經被殲滅了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2659549912" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們毫無線索，就相信你的直覺吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2695618680" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，快拯救那個俘虜">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2716135732" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="可以在iDROID上確認目標的照片">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2725425817" Priority="10" Flags="1027" CharacterId="204" AdditionalLength="0">
+      <Lines>
+        <Line Text="快招！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2725425817" Priority="10" Flags="1027" CharacterId="204" AdditionalLength="0">
+      <Lines>
+        <Line Text="快招！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2781993017" Priority="10" Flags="1027" CharacterId="204" AdditionalLength="0">
+      <Lines>
+        <Line Text="到底說不說！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2781993017" Priority="10" Flags="1027" CharacterId="204" AdditionalLength="0">
+      <Lines>
+        <Line Text="到底說不說！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2817362416" Priority="10" Flags="1026" CharacterId="203" AdditionalLength="0">
+      <Lines>
+        <Line Text="這就是「蜜蜂」？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2817362416" Priority="10" Flags="1026" CharacterId="203" AdditionalLength="0">
+      <Lines>
+        <Line Text="這就是「蜜蜂」？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2831094685" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="只要我們決心搞清楚，真相就會自己揭露">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2845443868" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="蘇聯兵正讓俘虜負責帶路……&#xD;&#xA;跟在他們後面">
+          <Timing Start="0" End="325" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2865838982" Priority="10" Flags="1026" CharacterId="237" AdditionalLength="0">
+      <Lines>
+        <Line Text="搜索隊，這裡是CP，明白了，趕快讓他全說出來">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2865838982" Priority="10" Flags="1026" CharacterId="237" AdditionalLength="0">
+      <Lines>
+        <Line Text="搜索隊，這裡是CP，明白了，趕快讓他全說出來">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2877030837" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，事已至此，就試試看&lt;I=R=蜜蜂|Honey Bee&gt;的性能吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2883274461" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="回收美軍的最新武器&lt;I=R=蜜蜂|Honey Bee&gt;">
+          <Timing Start="0" End="324" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2896410226" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="雖然是個啞巴，但他在&lt;I=R=地圖|map&gt;上標記了&lt;I=R=蜜蜂|Honey Bee&gt;的位置">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2898661060" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="只要保護他，應該就能得到&#xD;&#xA;&lt;I=R=蜜蜂|Honey Bee&gt;的情報">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2930123098" Priority="2" Flags="1024" CharacterId="37" AdditionalLength="0">
+      <Lines>
+        <Line Text="這次就真的安眠吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2941868128" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="任務內容是把&lt;I=R=蜜蜂|Honey Bee&gt;帶回母基地">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2976577101" Priority="29" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=蜜蜂|Honey Bee&gt;一定在那座要塞裡……&#xD;&#xA;但要搜索的範圍實在太大了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3017210392" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="必須搶在他們之前找到&lt;I=R=蜜蜂|Honey Bee&gt;，並且回收">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3025204781" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="那個貌似控制著他們的骷髏臉男人……&#xD;&#xA;以及把骷髏臉男人帶走的巨大東西……">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="他們到底是什麼？" />
+      </Lines>
+    </Entry>
+    <Entry Id="3044462419" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="Cipher……">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3047184347" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="一定要把它完好無缺地帶回來！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3099538917" Priority="10" Flags="1026" CharacterId="204" AdditionalLength="0">
+      <Lines>
+        <Line Text="喂">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3099538917" Priority="10" Flags="1026" CharacterId="204" AdditionalLength="0">
+      <Lines>
+        <Line Text="喂">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3158902310" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="要是被擊中，可不是鬧著玩的">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3178280320" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="還有一件令我在意的事……">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3189664217" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="他雖然不知道&lt;I=R=蜜蜂|Honey Bee&gt;，&#xD;&#xA;但似乎有在山裡看到負傷的男人">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3208364361" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="他的喉嚨斷了……這不是&lt;I=R=蘇聯|GRU&gt;的手法">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3220250888" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="我傳到你的iDROID了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3226914535" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="這是巧合嗎？">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3229737248" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="找到&lt;I=R=蜜蜂|Honey Bee&gt;並將之回收">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3248031253" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="你得在那個武器被搬出&lt;I=R=斯瑪瑟要塞|Da Smasei Laman&gt;之前把它搶過來">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3271494984" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="你為什麼殺了他？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3289695439" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="是誰下的手……？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3311869515" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="這支霧中的部隊……">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3416596058" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="那說不定就是罕密德隊的倖存者">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3421905710" Priority="10" Flags="1026" CharacterId="203" AdditionalLength="0">
+      <Lines>
+        <Line Text="沒辦法，他手受的傷太重了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3421905710" Priority="10" Flags="1026" CharacterId="203" AdditionalLength="0">
+      <Lines>
+        <Line Text="沒辦法，他手受的傷太重了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3436056848" Priority="10" Flags="1027" CharacterId="204" AdditionalLength="0">
+      <Lines>
+        <Line Text="混帳！你是想跟你的好友們作伴是吧？！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3436056848" Priority="10" Flags="1027" CharacterId="204" AdditionalLength="0">
+      <Lines>
+        <Line Text="混帳！你是想跟你的好友們作伴是吧？！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3442601634" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="那是蘇聯軍的中繼基地">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3538249520" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="他們到底想做什麼？&#xD;&#xA;有什麼目的？為什麼挑阿富汗？！">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3614577685" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=15]這支霧中的部隊……">
+          <Timing Start="240" End="400" />
+        </Line>
+        <Line Text="[C=15]他們的速度和跳躍力，實在不可能是人類&#xD;&#xA;還有那些怪物……">
+          <Timing Start="423" End="1024" />
+        </Line>
+        <Line Text="[C=13]蘇聯兵也被他們幹掉了">
+          <Timing Start="1033" End="1206" />
+        </Line>
+        <Line Text="[C=15]那個貌似控制著他們的骷髏臉男人……&#xD;&#xA;以及把骷髏臉男人帶走的巨大東西……">
+          <Timing Start="1233" End="1725" />
+        </Line>
+        <Line Text="他們到底是什麼？">
+          <Timing Start="1778" End="1900" />
+        </Line>
+        <Line Text="[C=13]Cipher……">
+          <Timing Start="1980" End="2070" />
+        </Line>
+        <Line Text="[C=15]他們到底想做什麼？&#xD;&#xA;有什麼目的？為什麼挑阿富汗？！">
+          <Timing Start="2125" End="2606" />
+        </Line>
+        <Line Text="[C=15]還有一件令我在意的事……">
+          <Timing Start="4049" End="4246" />
+        </Line>
+        <Line Text="[C=13]罕密德隊被殲滅的原因">
+          <Timing Start="4334" End="4475" />
+        </Line>
+        <Line Text="[C=15]沒錯，勇猛的聖戰士不戰而敗，不僅被全數殲滅，&#xD;&#xA;也沒有使用過生化武器的痕跡">
+          <Timing Start="4482" End="5170" />
+        </Line>
+        <Line Text="這代表了什麼？">
+          <Timing Start="5237" End="5368" />
+        </Line>
+        <Line Text="[C=13]我們必須找出答案">
+          <Timing Start="5403" End="5563" />
+        </Line>
+        <Line Text="[C=15]沒錯">
+          <Timing Start="5627" End="5769" />
+        </Line>
+        <Line Text="[C=15]只要我們決心搞清楚，真相就會自己揭露">
+          <Timing Start="5794" End="6106" />
+        </Line>
+        <Line Text="[C=15]即使可能醜陋無比……">
+          <Timing Start="6185" End="6319" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3634025873" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="糟糕，是敵方的戰鬥直昇機！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3691426243" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="靠你囉，Boss">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3695359806" Priority="29" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=蜜蜂|Honey Bee&gt;就藏在那個地方">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3750192602" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="現在找出&lt;I=R=蜜蜂|Honey Bee&gt;的下落">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3782411102" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="……反正那些追加報酬已經泡湯了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3793298159" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，別忘了目標">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3805011363" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="可惡……">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3807297959" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="看起來不像是受傷或服用&lt;I=R=藥物|drug&gt;……">
+          <Timing Start="0" End="250" />
+        </Line>
+        <Line Text="小心一點">
+          <Timing Start="293" End="382" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3845893013" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="蘇聯軍一定是逼他帶路，好找到目標吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3879639905" Priority="2" Flags="1024" CharacterId="37" AdditionalLength="0">
+      <Lines>
+        <Line Text="如果你們有辦法活著離開這裡的話">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3893369827" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="委託人要求我們回收的時候要保有砲彈">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3929292198" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="所以呢？">
+          <Timing Start="0" End="50" />
+        </Line>
+        <Line Text="要救他嗎？">
+          <Timing Start="114" End="189" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3940671200" Priority="2" Flags="1024" CharacterId="37" AdditionalLength="0">
+      <Lines>
+        <Line Text="你是為了那種不重要的武器，才成了惡魔嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3942870557" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="罕密德隊被殲滅的原因">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3943171363" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="那個俘虜吐出一些情報了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3947687845" Priority="10" Flags="1026" CharacterId="204" AdditionalLength="0">
+      <Lines>
+        <Line Text="他似乎真的不會說話">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3947687845" Priority="10" Flags="1026" CharacterId="204" AdditionalLength="0">
+      <Lines>
+        <Line Text="他似乎真的不會說話">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3963357896" Priority="2" Flags="1024" CharacterId="37" AdditionalLength="0">
+      <Lines>
+        <Line Text="……看看你，改變還真大啊">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3973356991" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="雖然下落不明，但只要找到他，&#xD;&#xA;說不定就能知道目標的所在地">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3976729278" Priority="10" Flags="1027" CharacterId="204" AdditionalLength="0">
+      <Lines>
+        <Line Text="信不信我宰了你！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3976729278" Priority="10" Flags="1027" CharacterId="204" AdditionalLength="0">
+      <Lines>
+        <Line Text="信不信我宰了你！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3989372239" Priority="10" Flags="1027" CharacterId="204" AdditionalLength="0">
+      <Lines>
+        <Line Text="我知道你把它藏在要塞裡！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3989372239" Priority="10" Flags="1027" CharacterId="204" AdditionalLength="0">
+      <Lines>
+        <Line Text="我知道你把它藏在要塞裡！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3999743825" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="蘇聯軍恐怕要他負責帶路，到&lt;I=R=蜜蜂|Honey Bee&gt;那裡去吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4000928291" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="搭直昇機離開那裡">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4039961035" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="要是有自動追蹤武器的話……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4117546474" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="知道目標的位置了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4155198770" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="這個俘虜沒用啦……">
+          <Timing Start="0" End="196" />
+        </Line>
+        <Line Text="看來他們已經找到獵物了">
+          <Timing Start="240" End="381" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4174004328" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="前往&lt;I=R=斯瑪瑟要塞|Da Smasei Laman&gt;">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4200171777" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="蘇聯軍的戰鬥直昇機……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4209078335" Priority="10" Flags="1027" CharacterId="204" AdditionalLength="0">
+      <Lines>
+        <Line Text="怎麼樣啊！？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4209078335" Priority="10" Flags="1027" CharacterId="204" AdditionalLength="0">
+      <Lines>
+        <Line Text="怎麼樣啊！？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4214847267" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="也可以先按兵不動，看蘇聯軍打算如何出手……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4252584293" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="動作快，要是讓他們成功運到直昇機上就完蛋了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4263514791" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="你可以在iDROID上確認目標位置">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+  </Entries>
+</SubpFile>

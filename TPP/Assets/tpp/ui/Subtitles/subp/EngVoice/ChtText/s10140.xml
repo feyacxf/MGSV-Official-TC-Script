@@ -1,0 +1,1316 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SubpFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Entries>
+    <Entry Id="58544551" Priority="23" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=譯碼者|Code Talker&gt;死了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="64036782" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=骷髏臉|Skull Face&gt;打算把這些在他掌控下的核武">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="賣到世界各地" />
+      </Lines>
+    </Entry>
+    <Entry Id="78332618" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="快點，Boss">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="79445716" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="那場試爆是在5年前進行的，">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="場所選在南印度洋" />
+      </Lines>
+    </Entry>
+    <Entry Id="100379801" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="雙方再度進入冷戰，">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="而沒有核武的國家&#xD;&#xA;則會對&lt;I=R=骷髏臉|Skull Face&gt;兜售的產品趨之若鶩" />
+      </Lines>
+    </Entry>
+    <Entry Id="124282679" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="除非打倒他們讓霧散去，&#xD;&#xA;否則我們無法前去回收你們">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="145309625" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，離&lt;I=R=譯碼者|Code Talker&gt;遠一點">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="155845331" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=29]又是自白劑嗎？">
+          <Timing Start="1469" End="1675" />
+        </Line>
+        <Line Text="[C=16]你的腳是用什麼做的？">
+          <Timing Start="1736" End="1934" />
+        </Line>
+        <Line Text="鈦合金？">
+          <Timing Start="2002" End="2107" />
+        </Line>
+        <Line Text="一路延伸到大腿骨……">
+          <Timing Start="2262" End="2435" />
+        </Line>
+        <Line Text="[C=29]金屬古菌！">
+          <Timing Start="3940" End="4176" />
+        </Line>
+        <Line Text="[C=16]薩赫勒猿人">
+          <Timing Start="4236" End="4356" />
+        </Line>
+        <Line Text="[C=16]它在哪裡？">
+          <Timing Start="4423" End="4490" />
+        </Line>
+        <Line Text="[C=29]什麼……？">
+          <Timing Start="4700" End="4781" />
+        </Line>
+        <Line Text="[C=15]得趕在他的計畫完成前找出來">
+          <Timing Start="4836" End="5050" />
+        </Line>
+        <Line Text="[C=15]薩赫勒猿人是最後的一個環節">
+          <Timing Start="5173" End="5400" />
+        </Line>
+        <Line Text="[C=29]你在說什麼？">
+          <Timing Start="5486" End="5628" />
+        </Line>
+        <Line Text="[C=15]如果讓蘇聯推出一種具有機動力、&#xD;&#xA;又能任由他們掌控的核武……">
+          <Timing Start="5640" End="6017" />
+        </Line>
+        <Line Text="[C=15]東西陣營之間&#xD;&#xA;又將重回古巴危機時代的緊張關係">
+          <Timing Start="6370" End="6750" />
+        </Line>
+        <Line Text="[C=16]雙方再度進入冷戰，">
+          <Timing Start="6933" End="7140" />
+        </Line>
+        <Line Text="而沒有核武的國家&#xD;&#xA;則會對&lt;I=R=骷髏臉|Skull Face&gt;兜售的產品趨之若鶩">
+          <Timing Start="7222" End="7766" />
+        </Line>
+        <Line Text="[C=16]核武將在一夜之間遍及世界各地……">
+          <Timing Start="7786" End="7998" />
+        </Line>
+        <Line Text="[C=16]世界的平衡──">
+          <Timing Start="8124" End="8364" />
+        </Line>
+        <Line Text="將維持在毀滅的邊緣">
+          <Timing Start="8411" End="8620" />
+        </Line>
+        <Line Text="[C=15]但我們都知道，這只是一面盾牌">
+          <Timing Start="8656" End="8850" />
+        </Line>
+        <Line Text="[C=15]一個幌子">
+          <Timing Start="8896" End="8973" />
+        </Line>
+        <Line Text="[C=16]真正的關鍵在「民族淨化蟲」">
+          <Timing Start="9023" End="9346" />
+        </Line>
+        <Line Text="[C=16]那是唯一擁有超過核武的威力，&#xD;&#xA;但仍可實際使用的&lt;I=R=大規模毀滅性武器|WMD&gt;">
+          <Timing Start="9380" End="9973" />
+        </Line>
+        <Line Text="[C=16]&lt;I=R=骷髏臉|Skull Face&gt;是這個世界……">
+          <Timing Start="10060" End="10310" />
+        </Line>
+        <Line Text="同時也是&lt;I=R=瑟羅|Zero&gt;最大的威脅">
+          <Timing Start="10352" End="10442" />
+        </Line>
+        <Line Text="[C=16]……其他的環節都已準備就緒">
+          <Timing Start="10523" End="10673" />
+        </Line>
+        <Line Text="[C=16]只剩下在阿富汗這個舞台&#xD;&#xA;讓薩赫勒猿人亮相了">
+          <Timing Start="10796" End="11230" />
+        </Line>
+        <Line Text="[C=29]沒有我，他們是無法啟動它的……">
+          <Timing Start="11286" End="11613" />
+        </Line>
+        <Line Text="[C=29]OKB Zero──薩赫勒猿人&#xD;&#xA;就在蘇聯軍基地營區的後方！">
+          <Timing Start="15726" End="16310" />
+        </Line>
+        <Line Text="那是蘇聯的「賢者們」所建造的研究室">
+          <Timing Start="16354" End="16613" />
+        </Line>
+        <Line Text="你們要找的東西就在那裡">
+          <Timing Start="16833" End="17011" />
+        </Line>
+        <Line Text="[C=29]但我不知道他是怎麼控制它的">
+          <Timing Start="17166" End="17393" />
+        </Line>
+        <Line Text="[C=29]照理說那在設計上&#xD;&#xA;無法供載人操作">
+          <Timing Start="17470" End="17757" />
+        </Line>
+        <Line Text="[C=29]不！不！">
+          <Timing Start="21600" End="21757" />
+        </Line>
+        <Line Text="等等！">
+          <Timing Start="22220" End="22320" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="199291202" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="他們在對付你的時候，&#xD;&#xA;應該沒空分神去追殺&lt;I=R=譯碼者|Code Talker&gt;才對">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="220780383" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="多虧了&lt;I=R=譯碼者|Code Talker&gt;，我們終於阻止了&#xD;&#xA;聲帶寄生蟲的疫情">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="261663841" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="264539804" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="再將製成的核武搭載到能順應任何地形的&#xD;&#xA;&lt;I=R=二足步行兵器|bipedal machines&gt;">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="如此一來，任何國家、武裝集團，&#xD;&#xA;甚至是最小規模的恐怖組織，" />
+        <Line Text="都能擁有核武" />
+      </Lines>
+    </Entry>
+    <Entry Id="319422602" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="幹得好，Boss">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="404978199" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="關於在母基地裡蔓延的病原體……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="412154719" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="這是寄生在寄生蟲上的細菌， ">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="可以將雄性寄生蟲轉化為雌性，" />
+        <Line Text="防止牠們繁衍" />
+      </Lines>
+    </Entry>
+    <Entry Id="418512980" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，你不能就這樣把&lt;I=R=譯碼者|Code Talker&gt;丟在那！">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="434852309" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text="不！不！">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="等等！" />
+      </Lines>
+    </Entry>
+    <Entry Id="465173679" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們不能失去&lt;I=R=譯碼者|Code Talker&gt;">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="522962238" Priority="23" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="你哪根筋不對勁啊？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="572481747" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=15]我們收到來自阿富汗的聯絡">
+          <Timing Start="403" End="560" />
+        </Line>
+        <Line Text="[C=15]蘇聯軍的基地營區全軍覆沒&#xD;&#xA;現場沒有戰鬥的跡象……是那些寄生蟲">
+          <Timing Start="760" End="1183" />
+        </Line>
+        <Line Text="[C=15]&lt;I=R=骷髏臉|Skull Face&gt;的人之後繼續北上">
+          <Timing Start="1286" End="1487" />
+        </Line>
+        <Line Text="[C=15]目標是OKB Zero">
+          <Timing Start="1546" End="1716" />
+        </Line>
+        <Line Text="他打算在那裡啟動薩赫勒猿人">
+          <Timing Start="1724" End="1936" />
+        </Line>
+        <Line Text="[C=15]如果我們不阻止他，他將會以征服一切的&#xD;&#xA;勝利者之姿留名青史">
+          <Timing Start="2020" End="2403" />
+        </Line>
+        <Line Text="[C=15]我們不能讓那種事發生">
+          <Timing Start="2490" End="2633" />
+        </Line>
+        <Line Text="[C=15]徹底地消滅他……">
+          <Timing Start="2673" End="2771" />
+        </Line>
+        <Line Text="消除任何與他的存在有關的痕跡">
+          <Timing Start="2799" End="3006" />
+        </Line>
+        <Line Text="[C=13]我這次需要支援">
+          <Timing Start="3426" End="3628" />
+        </Line>
+        <Line Text="[C=15]我在當地和你會合">
+          <Timing Start="4216" End="4376" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="616644655" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="676018038" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="這可不像兜售小型軍火給民兵團體那麼簡單啊……">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="681221649" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="如果讓蘇聯推出一種具有機動力、&#xD;&#xA;又能任由他們掌控的核武……">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="695541181" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="另一種金屬古菌&#xD;&#xA;可以即時使臨界產生器失效">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="這是由他獨佔的安全裝置" />
+      </Lines>
+    </Entry>
+    <Entry Id="707532802" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="727141251" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="徹底地消滅他……">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="消除任何與他的存在有關的痕跡" />
+      </Lines>
+    </Entry>
+    <Entry Id="753415751" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="得趕在他的計畫完成前找出來">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="760775047" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="你的腳是用什麼做的？">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="鈦合金？" />
+        <Line Text="一路延伸到大腿骨……" />
+      </Lines>
+    </Entry>
+    <Entry Id="764715831" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="835151703" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="844588797" Priority="2" Flags="1024" CharacterId="28" AdditionalLength="0">
+      <Lines>
+        <Line Text="前方出現氣體！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="882680422" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=骷髏臉|Skull Face&gt;的人之後繼續北上">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="895081871" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="真正的關鍵在「民族淨化蟲」">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="915570241" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="我馬上會搭另一架直昇機趕到">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="940030046" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="先把&lt;I=R=譯碼者|Code Talker&gt;放上來">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="950003152" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="薩赫勒猿人">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="960476732" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="世界的平衡──">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="將維持在毀滅的邊緣" />
+      </Lines>
+    </Entry>
+    <Entry Id="1021206838" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="先排除骷髏部隊吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1023761890" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="那是唯一擁有超過核武的威力，&#xD;&#xA;但仍可實際使用的&lt;I=R=大規模毀滅性武器|WMD&gt;">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1024784856" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1122159455" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="二足步行……">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1156966890" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text="但我不知道他是怎麼控制它的">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1163325520" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="衛星沒有偵測到任何測試的跡象&#xD;&#xA;地震儀也是">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1190234621" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="是骷髏部隊兵搞出這陣霧的">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1209691277" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="核武將在一夜之間遍及世界各地……">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1277442320" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="那場核子試爆成功了……">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="現在他們回過頭來對付我" />
+      </Lines>
+    </Entry>
+    <Entry Id="1322279633" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1324848981" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="雖然救不了已經發作的人，&#xD;&#xA;但至少倖存者如今&#xD;&#xA;都已經從隔離平台放出來了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1327408066" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="你沒事吧？">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1351524048" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="你得增殖這種細菌">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1402921375" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="你有何高見？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1465075413" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1468417334" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="從感染者清單來看，">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="這是&lt;I=R=剛果語|Kikongo&gt;株的寄生蟲" />
+      </Lines>
+    </Entry>
+    <Entry Id="1475875419" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=骷髏臉|Skull Face&gt;是這個世界……">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="同時也是&lt;I=R=瑟羅|Zero&gt;最大的威脅" />
+      </Lines>
+    </Entry>
+    <Entry Id="1496860298" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，排除掉骷髏部隊吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1522583765" Priority="23" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="如今想拯救那些被感染的弟兄是不可能的了……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1621909256" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們是它們的獵物……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1627484991" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="骷髏部隊……！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1636726011" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1748778013" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="兩大超級強權">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="也將失勢" />
+      </Lines>
+    </Entry>
+    <Entry Id="1799555096" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="所以他們才需要休伊">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1802807580" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，現在移動&lt;I=R=譯碼者|Code Talker&gt;太危險了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1905159305" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="是他們！？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1940250673" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="不能讓他被流彈打中">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1942452183" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="薩赫勒猿人是最後的一個環節">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1943770132" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="快點">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1975195705" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們需要&lt;I=R=譯碼者|Code Talker&gt;才能拯救被感染的弟兄">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1983985769" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="只要他想，&#xD;&#xA;他隨時都能使這些武器失效">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="無論擁有核武的人是誰，" />
+        <Line Text="或者他們使用核武的動機為何" />
+      </Lines>
+    </Entry>
+    <Entry Id="2066401213" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text="什麼……？">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2074110465" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="快點！">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="那些傢伙要來了" />
+      </Lines>
+    </Entry>
+    <Entry Id="2108551646" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="沒錯">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2134442020" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="先排除骷髏部隊吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2156496203" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="它在哪裡？">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2167572106" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="把骷髏部隊兵往你那裡引過去">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2180556728" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們收到來自阿富汗的聯絡">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2248845376" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="我在當地和你會合">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2270536264" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="到了現場之後，我會向你的醫療人員說明細節">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2276979848" Priority="23" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="你殺了&lt;I=R=奧塞羅特|Ocelot&gt;……！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2278405148" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=史內克|Snake&gt;！">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2316196037" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="上直昇機，然後和&lt;I=R=奧塞羅特|Ocelot&gt;會合">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2325324935" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="上來吧，Boss">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2345079282" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="回頭吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2512232459" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="如果讓他們的做法普及，">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="至今為止的核武將失去一切價值──" />
+        <Line Text="不論是政治上的、軍事上的，或經濟上的" />
+      </Lines>
+    </Entry>
+    <Entry Id="2550003310" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="的確">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="為了不被察覺，" />
+        <Line Text="他選擇的方式是&#xD;&#xA;出口含有微量鈾的礦物……" />
+        <Line Text="也就是&lt;I=R=金屬古菌|metallic archaea&gt;" />
+      </Lines>
+    </Entry>
+    <Entry Id="2555452660" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="核武將會充斥在世界上的每個角落，">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="嚇阻力將因此而過度飽和" />
+      </Lines>
+    </Entry>
+    <Entry Id="2648416505" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="幹得漂亮，Boss">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2686857747" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=117]&lt;I=R=骷髏臉|Skull Face&gt;已經不在非洲了">
+          <Timing Start="1050" End="1343" />
+        </Line>
+        <Line Text="[C=117]那場核子試爆成功了……">
+          <Timing Start="1456" End="1718" />
+        </Line>
+        <Line Text="現在他們回過頭來對付我">
+          <Timing Start="1743" End="1980" />
+        </Line>
+        <Line Text="[C=15]衛星沒有偵測到任何測試的跡象&#xD;&#xA;地震儀也是">
+          <Timing Start="2083" End="2420" />
+        </Line>
+        <Line Text="[C=117]那場試爆是在5年前進行的，">
+          <Timing Start="2443" End="2768" />
+        </Line>
+        <Line Text="場所選在南印度洋">
+          <Timing Start="2792" End="2983" />
+        </Line>
+        <Line Text="[C=117]他們在最後一次做了完全相反的實驗……">
+          <Timing Start="3313" End="3550" />
+        </Line>
+        <Line Text="目的是抑制核爆">
+          <Timing Start="3600" End="3763" />
+        </Line>
+        <Line Text="[C=15]你的意思是……">
+          <Timing Start="3833" End="3910" />
+        </Line>
+        <Line Text="[C=117]&lt;I=R=骷髏臉|Skull Face&gt;打算把這些在他掌控下的核武">
+          <Timing Start="3976" End="4320" />
+        </Line>
+        <Line Text="賣到世界各地">
+          <Timing Start="4374" End="4566" />
+        </Line>
+        <Line Text="[C=16]這可不像兜售小型軍火給民兵團體那麼簡單啊……">
+          <Timing Start="4643" End="4910" />
+        </Line>
+        <Line Text="[C=117]的確">
+          <Timing Start="5006" End="5161" />
+        </Line>
+        <Line Text="為了不被察覺，">
+          <Timing Start="5202" End="5431" />
+        </Line>
+        <Line Text="他選擇的方式是&#xD;&#xA;出口含有微量鈾的礦物……">
+          <Timing Start="5500" End="5937" />
+        </Line>
+        <Line Text="也就是&lt;I=R=金屬古菌|metallic archaea&gt;">
+          <Timing Start="6032" End="6240" />
+        </Line>
+        <Line Text="[C=117]到了當地，">
+          <Timing Start="6336" End="6446" />
+        </Line>
+        <Line Text="再藉由金屬古菌的特性">
+          <Timing Start="6537" End="6720" />
+        </Line>
+        <Line Text="濃縮鈾元素，">
+          <Timing Start="6746" End="6906" />
+        </Line>
+        <Line Text="製成核武">
+          <Timing Start="6946" End="7085" />
+        </Line>
+        <Line Text="[C=117]再將製成的核武搭載到能順應任何地形的&#xD;&#xA;&lt;I=R=二足步行兵器|bipedal machines&gt;">
+          <Timing Start="7110" End="7461" />
+        </Line>
+        <Line Text="如此一來，任何國家、武裝集團，&#xD;&#xA;甚至是最小規模的恐怖組織，">
+          <Timing Start="7517" End="8118" />
+        </Line>
+        <Line Text="都能擁有核武">
+          <Timing Start="8150" End="8363" />
+        </Line>
+        <Line Text="[C=13]二足步行……">
+          <Timing Start="8520" End="8633" />
+        </Line>
+        <Line Text="[C=13]所以他們才需要休伊">
+          <Timing Start="8730" End="8913" />
+        </Line>
+        <Line Text="[C=15]用核武生意來取代傳統的軍火生意……&#xD;&#xA;而且那是由&lt;I=R=骷髏臉|Skull Face&gt;所獨佔的市場">
+          <Timing Start="8953" End="9426" />
+        </Line>
+        <Line Text="[C=117]核武將會充斥在世界上的每個角落，">
+          <Timing Start="9480" End="9944" />
+        </Line>
+        <Line Text="嚇阻力將因此而過度飽和">
+          <Timing Start="9987" End="10276" />
+        </Line>
+        <Line Text="[C=16]所以他們才進行了抑制核爆的實驗">
+          <Timing Start="10303" End="10603" />
+        </Line>
+        <Line Text="[C=117]沒錯">
+          <Timing Start="10633" End="10770" />
+        </Line>
+        <Line Text="[C=117]另一種金屬古菌&#xD;&#xA;可以即時使臨界產生器失效">
+          <Timing Start="10843" End="11347" />
+        </Line>
+        <Line Text="這是由他獨佔的安全裝置">
+          <Timing Start="11427" End="11686" />
+        </Line>
+        <Line Text="[C=117]只要他想，&#xD;&#xA;他隨時都能使這些武器失效">
+          <Timing Start="11856" End="12351" />
+        </Line>
+        <Line Text="無論擁有核武的人是誰，">
+          <Timing Start="12396" End="12603" />
+        </Line>
+        <Line Text="或者他們使用核武的動機為何">
+          <Timing Start="12647" End="12816" />
+        </Line>
+        <Line Text="[C=13]這些核武……">
+          <Timing Start="12923" End="12994" />
+        </Line>
+        <Line Text="掌握在個人手中，而非特定國家">
+          <Timing Start="13108" End="13383" />
+        </Line>
+        <Line Text="[C=16]如果讓他們的做法普及，">
+          <Timing Start="13443" End="13570" />
+        </Line>
+        <Line Text="至今為止的核武將失去一切價值──">
+          <Timing Start="13635" End="13810" />
+        </Line>
+        <Line Text="不論是政治上的、軍事上的，或經濟上的">
+          <Timing Start="13881" End="14143" />
+        </Line>
+        <Line Text="[C=16]兩大超級強權">
+          <Timing Start="14230" End="14402" />
+        </Line>
+        <Line Text="也將失勢">
+          <Timing Start="14564" End="14690" />
+        </Line>
+        <Line Text=" ">
+          <Timing Start="14936" End="15173" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2710930210" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text="金屬古菌！">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2724416194" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="目標是OKB Zero">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="他打算在那裡啟動薩赫勒猿人" />
+      </Lines>
+    </Entry>
+    <Entry Id="2750297610" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="一個幌子">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2760577437" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="用這個">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="這是&lt;I=R=沃爾巴克氏菌|Wolbachia&gt;的一種，" />
+        <Line Text="取自那些寄生蟲的樣本" />
+      </Lines>
+    </Entry>
+    <Entry Id="2783039205" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們得阻止母基地裡的疫情">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2820596756" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="支援直昇機沒辦法接近你現在的位置">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2875530999" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2896042365" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text="沒有我，他們是無法啟動它的……">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2943774902" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text="你在說什麼？">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2956941753" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=骷髏臉|Skull Face&gt;已經不在非洲了">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2984408755" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=15]我們得阻止母基地裡的疫情">
+          <Timing Start="803" End="1010" />
+        </Line>
+        <Line Text="[C=16]關於在母基地裡蔓延的病原體……">
+          <Timing Start="1940" End="2163" />
+        </Line>
+        <Line Text="[C=16]你有何高見？">
+          <Timing Start="2206" End="2290" />
+        </Line>
+        <Line Text="[C=117]這是感染了聲帶寄生蟲的典型症狀">
+          <Timing Start="2403" End="2946" />
+        </Line>
+        <Line Text="[C=117]從感染者清單來看，">
+          <Timing Start="3076" End="3364" />
+        </Line>
+        <Line Text="這是&lt;I=R=剛果語|Kikongo&gt;株的寄生蟲">
+          <Timing Start="3415" End="3653" />
+        </Line>
+        <Line Text="[C=117]意思是，這種蟲株會對&lt;I=R=剛果語|Kikongo&gt;的發音有反應，進而觸發症狀">
+          <Timing Start="3743" End="4666" />
+        </Line>
+        <Line Text="[C=15]所以我們該如何阻止症狀發作？">
+          <Timing Start="5526" End="5780" />
+        </Line>
+        <Line Text="[C=117]用這個">
+          <Timing Start="5916" End="6101" />
+        </Line>
+        <Line Text="這是&lt;I=R=沃爾巴克氏菌|Wolbachia&gt;的一種，">
+          <Timing Start="6195" End="6389" />
+        </Line>
+        <Line Text="取自那些寄生蟲的樣本">
+          <Timing Start="6469" End="6760" />
+        </Line>
+        <Line Text="[C=117]這是寄生在寄生蟲上的細菌， ">
+          <Timing Start="6984" End="7402" />
+        </Line>
+        <Line Text="可以將雄性寄生蟲轉化為雌性，">
+          <Timing Start="7458" End="7694" />
+        </Line>
+        <Line Text="防止牠們繁衍">
+          <Timing Start="7750" End="7931" />
+        </Line>
+        <Line Text="[C=117]你得增殖這種細菌">
+          <Timing Start="8083" End="8236" />
+        </Line>
+        <Line Text="[C=15]多虧了&lt;I=R=譯碼者|Code Talker&gt;，我們終於阻止了&#xD;&#xA;聲帶寄生蟲的疫情">
+          <Timing Start="12500" End="13000" />
+        </Line>
+        <Line Text="[C=15]雖然救不了已經發作的人，&#xD;&#xA;但至少倖存者如今&#xD;&#xA;都已經從隔離平台放出來了">
+          <Timing Start="13156" End="13780" />
+        </Line>
+        <Line Text="[C=15]&lt;I=R=骷髏臉|Skull Face&gt;將會為此付出代價">
+          <Timing Start="15493" End="15643" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2984761706" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3034588196" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="所以我們該如何阻止症狀發作？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3035886005" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="把&lt;I=R=譯碼者|Code Talker&gt;帶到降落區，在那裡等我們">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3082799174" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3095659071" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="意思是，這種蟲株會對&lt;I=R=剛果語|Kikongo&gt;的發音有反應，進而觸發症狀">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3117373054" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，快回去！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3131628237" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="霧正逐漸散去">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3132984609" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3264099394" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="這些核武……">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="掌握在個人手中，而非特定國家" />
+      </Lines>
+    </Entry>
+    <Entry Id="3275223808" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text="OKB Zero──薩赫勒猿人&#xD;&#xA;就在蘇聯軍基地營區的後方！">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="那是蘇聯的「賢者們」所建造的研究室" />
+        <Line Text="你們要找的東西就在那裡" />
+      </Lines>
+    </Entry>
+    <Entry Id="3311003899" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="蘇聯軍的基地營區全軍覆沒&#xD;&#xA;現場沒有戰鬥的跡象……是那些寄生蟲">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3356265239" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text="又是自白劑嗎？">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3435013598" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="現在派直昇機過去，&#xD;&#xA;只會害我們再折損一架而已">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3447034805" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3493034058" Priority="2" Flags="1024" CharacterId="53" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3502890373" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text="照理說那在設計上&#xD;&#xA;無法供載人操作">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3530243235" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="到了當地，">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="再藉由金屬古菌的特性" />
+        <Line Text="濃縮鈾元素，" />
+        <Line Text="製成核武" />
+      </Lines>
+    </Entry>
+    <Entry Id="3616610326" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們不能讓那種事發生">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3635981713" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=史內克|Snake&gt;！聽得見我說什麼嗎！">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3653717204" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="現在我們沒辦法派另一架直昇機過去了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3673362385" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="你好像整個人都被籠罩在霧裡">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3685004716" Priority="2" Flags="1024" CharacterId="28" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=28]前方出現氣體！">
+          <Timing Start="260" End="383" />
+        </Line>
+        <Line Text="[C=117]是他們！？">
+          <Timing Start="580" End="686" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3686884221" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="你的意思是……">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3715961717" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=15]&lt;I=R=史內克|Snake&gt;！">
+          <Timing Start="226" End="270" />
+        </Line>
+        <Line Text="[C=15]&lt;I=R=史內克|Snake&gt;！聽得見我說什麼嗎！">
+          <Timing Start="410" End="510" />
+        </Line>
+        <Line Text="[C=15]你沒事吧？">
+          <Timing Start="943" End="1020" />
+        </Line>
+        <Line Text="[C=15]你好像整個人都被籠罩在霧裡">
+          <Timing Start="5273" End="5463" />
+        </Line>
+        <Line Text="[C=15]支援直昇機沒辦法接近你現在的位置">
+          <Timing Start="5543" End="5860" />
+        </Line>
+        <Line Text="[C=117]快點！">
+          <Timing Start="7582" End="7659" />
+        </Line>
+        <Line Text="那些傢伙要來了">
+          <Timing Start="7697" End="7826" />
+        </Line>
+        <Line Text="[C=117]我們是它們的獵物……">
+          <Timing Start="16500" End="16696" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3731476509" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="東西陣營之間&#xD;&#xA;又將重回古巴危機時代的緊張關係">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3747965396" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="用核武生意來取代傳統的軍火生意……&#xD;&#xA;而且那是由&lt;I=R=骷髏臉|Skull Face&gt;所獨佔的市場">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3766684800" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="……其他的環節都已準備就緒">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3848312453" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="但我們都知道，這只是一面盾牌">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3851745672" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="這是感染了聲帶寄生蟲的典型症狀">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3923416121" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="他們在最後一次做了完全相反的實驗……">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="目的是抑制核爆" />
+      </Lines>
+    </Entry>
+    <Entry Id="3929617956" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=骷髏臉|Skull Face&gt;將會為此付出代價">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4000371614" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="所以他們才進行了抑制核爆的實驗">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4012842193" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="那陣霧果然是他們幹的好事">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4019338342" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，你得設法排除掉骷髏部隊">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4037961847" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="只剩下在阿富汗這個舞台&#xD;&#xA;讓薩赫勒猿人亮相了">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4060637629" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="如果我們不阻止他，他將會以征服一切的&#xD;&#xA;勝利者之姿留名青史">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4177464518" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="我這次需要支援">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+  </Entries>
+</SubpFile>

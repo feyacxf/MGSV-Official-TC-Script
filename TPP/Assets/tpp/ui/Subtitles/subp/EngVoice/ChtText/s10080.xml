@@ -1,0 +1,1717 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SubpFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Entries>
+    <Entry Id="12066839" Priority="29" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="那是目標之一：送油幫浦。關閉它">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="21844660" Priority="29" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="記得，分離槽處於高壓狀態&#xD;&#xA;爆炸的威力非常強">
+          <Timing Start="0" End="512" />
+        </Line>
+        <Line Text="請小心">
+          <Timing Start="524" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="42765637" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="你能找到其他逃生路線嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="61475008" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="根據情報分析，代理人是一家幌子公司……">
+          <Timing Start="0" End="300" />
+        </Line>
+        <Line Text="隸屬於Cipher">
+          <Timing Start="311" End="373" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="104555805" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="你到達瑪薩村了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="146265758" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="看來路已經被封鎖了&#xD;&#xA;有辦法繞過去嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="167459564" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="是送油幫浦">
+          <Timing Start="0" End="185" />
+        </Line>
+        <Line Text="使用緊急關閉按鈕關閉它">
+          <Timing Start="200" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="188074222" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="記得計畫爆炸後的出路">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="197808050" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="恩芬達油田過於老舊，">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="已經被廢棄了" />
+      </Lines>
+    </Entry>
+    <Entry Id="227045416" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="橫跨穆內內河的輸油管外洩，&#xD;&#xA;造成整個河岸生靈塗炭">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="227542388" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，">
+          <Timing Start="0" End="55" />
+        </Line>
+        <Line Text="摧毀石油設施，阻止石油外流">
+          <Timing Start="82" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="233967813" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們開創的戰爭事業經過這9年的發展，&#xD;&#xA;已經徹底扭曲了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="242538673" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="下游的村莊如今連水源都沒了">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="249629907" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="你現在所看到的殘局……">
+          <Timing Start="0" End="143" />
+        </Line>
+        <Line Text="……只是其中一個例子">
+          <Timing Start="179" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="254876332" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="如果是的話，屍體應該會因為痛楚扭曲變形">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="303351446" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="將它摧毀應該可以阻止石油外洩">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="304807087" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="緊急關閉按鈕可能在裡面">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="333475375" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="很好，你現在離C-4夠遠了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="352753367" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="煙充滿硫化物">
+          <Timing Start="0" End="289" />
+        </Line>
+        <Line Text="怪不得這區都下酸雨">
+          <Timing Start="289" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="362991864" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="現在你必須關閉送油幫浦">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="376526368" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="漏油導致整個區域受到汙染">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="377832580" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們需要一名南非語口譯人才，&#xD;&#xA;才能聽懂他們的對話">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="398852454" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="恩芬達油田是SANR，">
+          <Timing Start="0" End="252" />
+        </Line>
+        <Line Text="也就是「南非自然資源」的財產">
+          <Timing Start="282" End="519" />
+        </Line>
+        <Line Text="">
+          <Timing Start="569" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="405648111" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="往北，穿越瑪薩村">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="441756368" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="你可以透過iDROID確認它的位置">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="516364927" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="關閉幫浦，就能阻止石油外流">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="527798544" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="你需要使用炸彈。身上有C-4嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="529541870" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="步行機甲！怎麼會出現在這裡？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="544275339" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="款項大多來自一家美國的創投基金">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="546119414" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="看來他們打算追殺你">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="589701383" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="看到了，石油設施">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="590833882" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="這原本是聚落……">
+          <Timing Start="0" End="181" />
+        </Line>
+        <Line Text="……但是已經焚燒殆盡了">
+          <Timing Start="181" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="599213398" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="為了讓&lt;I=R=鑽石犬|Diamond Dogs&gt;日益壯大，&#xD;&#xA;我們什麼髒活都願意幹……">
+          <Timing Start="0" End="260" />
+        </Line>
+        <Line Text="只要能夠報復Cipher……">
+          <Timing Start="278" End="397" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="600738742" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="剩下的目標是油水分離槽&#xD;&#xA;摧毀它">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="631327704" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="燒焦的屍體……可能是村民……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="644363537" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="敵人勢必會加強警備">
+          <Timing Start="0" End="155" />
+        </Line>
+        <Line Text="小心抉擇">
+          <Timing Start="207" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="658963257" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="真糟糕">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="672665515" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="關閉送油幫浦，">
+          <Timing Start="0" End="340" />
+        </Line>
+        <Line Text="並摧毀油水分離槽，就能阻止石油外洩">
+          <Timing Start="354" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="674058223" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="這是我們等待已久的機會">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="706716663" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="它位在設施的西北部，延伸到河上的區塊">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="736757584" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="屍體？怎麼會……？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="802876212" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="殺死小孩……">
+          <Timing Start="0" End="96" />
+        </Line>
+        <Line Text="屬於那孩子的未來，就算微乎其微， ">
+          <Timing Start="132" End="359" />
+        </Line>
+        <Line Text="也會隨之逝亡">
+          <Timing Start="374" End="433" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="826618213" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="分離槽處於高壓狀態，&#xD;&#xA;爆炸的威力相當驚人">
+          <Timing Start="0" End="439" />
+        </Line>
+        <Line Text="記得保持距離">
+          <Timing Start="465" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="845367368" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="表面上來看，他們是油田遭人侵占的受害者">
+          <Timing Start="0" End="359" />
+        </Line>
+        <Line Text="但是那只是幌子">
+          <Timing Start="370" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="848256259" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="村民們的飲用水也靠這條河">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="943560050" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="一旦跨越那條界線……">
+          <Timing Start="0" End="111" />
+        </Line>
+        <Line Text="我們僅存的人性就蕩然無存了">
+          <Timing Start="140" End="367" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="958181986" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="那具屍體怎麼了？">
+          <Timing Start="0" End="126" />
+        </Line>
+        <Line Text="沉到水底了嗎？">
+          <Timing Start="181" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="959350159" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，">
+          <Timing Start="0" End="53" />
+        </Line>
+        <Line Text="去摧毀石油設施，阻止石油外流">
+          <Timing Start="91" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="999689246" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="但是叛軍組織&lt;I=R=爭取安哥拉徹底獨立全國聯盟|UNITA&gt;選擇進駐，">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="開始強勢動員" />
+      </Lines>
+    </Entry>
+    <Entry Id="1018847446" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="那裡的孩童遭到綁架，然後被訓練成士兵">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1046459973" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="又一個石油火災的罹難者嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1055222461" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="使用炸彈摧毀分離槽">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1089117404" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="記得要保持距離">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1089572111" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="雖然這次任務很像是在行善，&#xD;&#xA;但是我們之所以答應還有另一個理由">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1147903911" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，">
+          <Timing Start="0" End="50" />
+        </Line>
+        <Line Text="千萬不要傷害少年士兵">
+          <Timing Start="95" End="403" />
+        </Line>
+        <Line Text="一犯錯任務就結束了">
+          <Timing Start="428" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1174735335" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="可是目前村莊被UNITA佔據">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1194098277" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="太棒了，你成功摧毀了分離槽！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1209508480" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="正門果然戒備森嚴">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1230507952" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="首先，你必須穿越叢林，&#xD;&#xA;前往瑪薩村">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1237459140" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="當油量枯竭時，他們便會拋棄設施">
+          <Timing Start="0" End="275" />
+        </Line>
+        <Line Text="老舊的器材外洩原油只是遲早的事">
+          <Timing Start="325" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1244661811" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們會在內部詢問一下，但是現在……&#xD;&#xA;你得要想辦法撐過去了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1266753594" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="不要當聖誕老人啊">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1279307838" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="SANR到底做了什麼事？&#xD;&#xA;設施周圍居然布滿死屍……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1286198471" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="非洲對於私人武力的需求非常高">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1310596677" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="你必須想辦法通過他們">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1334594492" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="再往下走就是油田了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1355242934" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="關閉它">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1368080338" Priority="10" Flags="1026" CharacterId="207" AdditionalLength="0">
+      <Lines>
+        <Line Text="「[L=ki]好。你來。舉起武器">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1431276653" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="村莊目前被&lt;I=R=爭取安哥拉徹底獨立全國聯盟|UNITA&gt;佔據">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1476788558" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="冷戰對峙、資源剝削、族群對壘……">
+          <Timing Start="0" End="398" />
+        </Line>
+        <Line Text="對已開發國家來說是一筆大生意">
+          <Timing Start="450" End="688" />
+        </Line>
+        <Line Text="卻只給當地人帶來混亂">
+          <Timing Start="716" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1480381449" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="剩下的目標是送油幫浦">
+          <Timing Start="0" End="271" />
+        </Line>
+        <Line Text="你必須關閉它">
+          <Timing Start="295" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1505756081" Priority="29" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="那是目標之一：油水分離槽">
+          <Timing Start="0" End="370" />
+        </Line>
+        <Line Text="摧毀它">
+          <Timing Start="394" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1548700765" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="為了阻止他們重新啟動機器，">
+          <Timing Start="0" End="238" />
+        </Line>
+        <Line Text="你必須關閉送油幫浦，">
+          <Timing Start="263" End="476" />
+        </Line>
+        <Line Text="並且摧毀油水分離槽">
+          <Timing Start="490" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1562517402" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="很好，你安裝C-4炸彈了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1565669715" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="廢水處理廠……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1595870754" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="應該可以輕易抵達">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1607754020" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="就看你的了，Boss">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1676809095" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="那是油水分離槽。任務目標之一">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1691723597" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="你成功摧毀分離槽了！&#xD;&#xA;目的達成">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1708438266" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="但是滅火隊幾乎不會出面援助附近的村莊">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1735894063" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="怎麼了，">
+          <Timing Start="0" End="49" />
+        </Line>
+        <Line Text="第一次看到煙囪嗎？">
+          <Timing Start="69" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1763580964" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="留意敵人的視線">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1765189772" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="這裡前一陣子釀發過油田火災">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1780065909" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="務必小心">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1784659767" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="石油已經跑到下游來了……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1803677323" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="一旦被毀，">
+          <Timing Start="0" End="99" />
+        </Line>
+        <Line Text="他們勢必就得全部重建">
+          <Timing Start="117" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1815599958" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="那是目標之一：送油幫浦&#xD;&#xA;緊急關閉按鈕應該在附近">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1816545762" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="不知道發生什麼事，所有屍體都碳化了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1835643695" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="SANR在該區域肆意開採油田">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1842142574" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="確保他們永遠無法再使用這個設施">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1875196547" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="但是我們不殺孩童">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1906990489" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="在走投無路的情況下，士兵們成了戰爭的走狗">
+          <Timing Start="0" End="370" />
+        </Line>
+        <Line Text="前往紛爭區域擔任「私人武力」">
+          <Timing Start="398" End="796" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1911479637" Priority="29" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="附近應該有一枚緊急關閉按鈕">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1918473878" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="很好，你現在遠離分離槽了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1925401832" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="想要強行突破的話，得要有所覺悟">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1939105317" Priority="10" Flags="1026" CharacterId="207" AdditionalLength="0">
+      <Lines>
+        <Line Text="「[L=ki]就是這樣">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1975115087" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="為了阻止外洩，我們得要關閉送油幫浦，&#xD;&#xA;並且摧毀油水分離槽">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1978051051" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="你必須摧毀分離槽，不是把它關閉">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1990560466" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="你必須使用炸彈">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2009442046" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="目標是安哥拉的恩芬達油田&#xD;&#xA;降落點的上游處">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2044342003" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="">
+          <Timing Start="2583" End="2630" />
+        </Line>
+        <Line Text="[C=15]屍體？怎麼會……？">
+          <Timing Start="2786" End="2973" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2045185644" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="雖然他們是UNITA的成員，">
+          <Timing Start="0" End="173" />
+        </Line>
+        <Line Text="但是當地人受雇於南非的私人武力──">
+          <Timing Start="175" End="412" />
+        </Line>
+        <Line Text="CFA">
+          <Timing Start="414" End="563" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2058039418" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="分離槽還真是巨大啊……">
+          <Timing Start="0" End="130" />
+        </Line>
+        <Line Text="爆炸的話，敵人不可能聽不到">
+          <Timing Start="153" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2075877706" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="摧毀分離槽">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2076374881" Priority="10" Flags="1026" CharacterId="207" AdditionalLength="0">
+      <Lines>
+        <Line Text="「[L=ki]看到敵人的時候，不要猶豫&#xD;&#xA;開槍就對了">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="「[L=ki]好。你來。舉起武器" />
+        <Line Text="「[L=ki]放在肩膀那，像個男人一樣！" />
+        <Line Text="「[L=ki]快，往前靠" />
+        <Line Text="「[L=ki]就是這樣" />
+        <Line Text="「[L=ki]下一個！換你來" />
+        <Line Text="「[L=ki]哼" />
+        <Line Text="「[L=ki]槍舉高！" />
+        <Line Text="「[L=ki]瞄準心臟" />
+        <Line Text="「[L=ki]很好。你現在是士兵了" />
+      </Lines>
+    </Entry>
+    <Entry Id="2106933763" Priority="10" Flags="1026" CharacterId="207" AdditionalLength="0">
+      <Lines>
+        <Line Text="「[L=ki]哼">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2125234300" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，">
+          <Timing Start="0" End="55" />
+        </Line>
+        <Line Text="摧毀石油設施，阻止石油外流">
+          <Timing Start="93" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2154502815" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="送油幫浦確認關閉">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2168950700" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，摧毀石油設施，阻止石油外流">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2169027885" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，別忘了我們此行的目的">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2175637639" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="你身上有C-4嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2184331354" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="繼續跟監UNITA或許能讓我們得知幕後黑手的身分">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2190061252" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="那就是送油幫浦室">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2213857253" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="如果我們不阻止石油外洩，&#xD;&#xA;汙染只會變得更嚴重">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2222500771" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="記得摧毀分離槽的時候，&#xD;&#xA;會產生大爆炸">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2225275704" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="不過……">
+          <Timing Start="0" End="62" />
+        </Line>
+        <Line Text="分離槽處於高壓狀態">
+          <Timing Start="85" End="279" />
+        </Line>
+        <Line Text="爆炸的破壞力一定很可觀">
+          <Timing Start="307" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2234551675" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="不只如此，">
+          <Timing Start="0" End="99" />
+        </Line>
+        <Line Text="三年前，SANR收到一筆非比尋常的巨額資金">
+          <Timing Start="123" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2246382095" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="往北穿越村莊，再繼續走就能看到設施了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2262856151" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="我跟你，我們都是……惡魔。戰爭的走狗">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2266896512" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="祝你好運，Boss">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2292908545" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="先前往油廠">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2297001597" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="他們只教導他們如何作戰">
+          <Timing Start="0" End="154" />
+        </Line>
+        <Line Text="等到他們長大了，也只會用相同的方式&#xD;&#xA;教育下一代">
+          <Timing Start="180" End="572" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2304898172" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="首先，前往石油設施">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2336343413" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="你最好小心點">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2339513014" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="步行機甲……">
+          <Timing Start="0" End="112" />
+        </Line>
+        <Line Text="艾默里奇替蘇聯開發的&#xD;&#xA;尖端武器系統">
+          <Timing Start="120" End="480" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2369138098" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="立刻離開那裡">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2402010694" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="那一定是送油幫浦">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2403772726" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="附近應該有緊急關閉按鈕">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2410730502" Priority="10" Flags="1026" CharacterId="207" AdditionalLength="0">
+      <Lines>
+        <Line Text="「[L=ki]看到敵人的時候，不要猶豫&#xD;&#xA;開槍就對了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2429051567" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="煙還真濃&#xD;&#xA;他們一定在焚燒雜質">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2449705862" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="從上下兩方皆清晰可見">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2453991459" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="不過爆炸後，敵人已經加強戒備了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2468066053" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="曾經和我們並肩作戰的同伴們&#xD;&#xA;在世界各地犧牲性命。死得不明不白──">
+          <Timing Start="0" End="360" />
+        </Line>
+        <Line Text="沒有歸屬">
+          <Timing Start="398" End="472" />
+        </Line>
+        <Line Text="但他們只能如此求生">
+          <Timing Start="553" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2470974355" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，我們需要一名精通南非語的口譯人才，&#xD;&#xA;才聽得懂他們的對話">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2478015575" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="等抵達安全距離再引爆">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2480971207" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="他們的溝通語言是南非話，&#xD;&#xA;這個國家的官方語言">
+          <Timing Start="0" End="388" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2501597869" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="立刻離開那裡">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2536634230" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="幫浦的附近應該會有一枚緊急關閉按鈕">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2555391155" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="可是敵人已經加強警戒了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2598836269" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="躲在叢林裡很難被人察覺">
+          <Timing Start="0" End="165" />
+        </Line>
+        <Line Text="可是敵人將具備相同優勢">
+          <Timing Start="186" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2641082611" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=15]諜報小組的報告">
+          <Timing Start="955" End="1075" />
+        </Line>
+        <Line Text="[C=15]目標是安哥拉的恩芬達油田&#xD;&#xA;降落點的上游處">
+          <Timing Start="1162" End="1567" />
+        </Line>
+        <Line Text="[C=15]漏油導致整個區域受到汙染">
+          <Timing Start="1622" End="1829" />
+        </Line>
+        <Line Text="[C=15]橫跨穆內內河的輸油管外洩，&#xD;&#xA;造成整個河岸生靈塗炭">
+          <Timing Start="1905" End="2268" />
+        </Line>
+        <Line Text="[C=15]下游的村莊如今連水源都沒了">
+          <Timing Start="2697" End="2983" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2645763793" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們尚未掌握它的確切位置&#xD;&#xA;你必須到現場搜索">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2701720784" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="你必須計算好時間">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2705912386" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="私人武力的士兵在說南非話……">
+          <Timing Start="0" End="258" />
+        </Line>
+        <Line Text="那是南非共和國的官方語言之一">
+          <Timing Start="258" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2717342382" Priority="10" Flags="1027" CharacterId="207" AdditionalLength="0">
+      <Lines>
+        <Line Text="「[L=ki]槍舉高！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2757072921" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="那是目標之一：送油幫浦">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2784123825" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="詳細資訊在你的iDROID上">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2804550558" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="直走就能抵達目的地">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2805370894" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="送油幫浦在設施的正中央的上方樓層">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2855006172" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="他們沒花多少功夫就撲滅設施的火勢，&#xD;&#xA;可是來不及阻止外洩的原油燃燒">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2864813679" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="嗯，或許你可以直接硬闖大門">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2891464840" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="手榴彈或是無後座力砲&#xD;&#xA;也能摧毀分離槽">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2957384864" Priority="10" Flags="1026" CharacterId="207" AdditionalLength="0">
+      <Lines>
+        <Line Text="「[L=ki]下一個！換你來">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2961305967" Priority="10" Flags="1027" CharacterId="207" AdditionalLength="0">
+      <Lines>
+        <Line Text="「[L=ki]快，往前靠">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2967413132" Priority="10" Flags="1027" CharacterId="207" AdditionalLength="0">
+      <Lines>
+        <Line Text="「[L=ki]放在肩膀那，像個男人一樣！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2980715154" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="假設艾默里奇說的是實話，&#xD;&#xA;Cipher當真在此地圖謀不軌，">
+          <Timing Start="0" End="260" />
+        </Line>
+        <Line Text="那我們遲早會遇到他們">
+          <Timing Start="290" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2996887450" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="爆炸後，敵人的警備已經加強了&#xD;&#xA;請小心">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3026628183" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="但是它非常堅固，&#xD;&#xA;你必須使用炸彈才有辦法摧毀它">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3040306200" Priority="10" Flags="1026" CharacterId="207" AdditionalLength="0">
+      <Lines>
+        <Line Text="「[L=ki]瞄準心臟">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3133484616" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="他們硬是啟動這台老機器，&#xD;&#xA;即便它已經破舊不堪了">
+          <Timing Start="0" End="381" />
+        </Line>
+        <Line Text="如今石油外洩，河川汙染">
+          <Timing Start="433" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3160353548" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="有敵人的跡象嗎？&#xD;&#xA;請務必掌握引爆時機">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3168027446" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="河川已經遭到石油汙染了&#xD;&#xA;裡面的魚群不可能存活">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3173863137" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="別把這裡當作阿富汗">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3184496333" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="整個火勢持續數天">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3230709358" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="如果距離C-4太遠，&#xD;&#xA;你會無法確認爆炸成果">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3248302261" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="在iDROID上確認目的細節">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3249588127" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=史內克|Snake&gt;，">
+          <Timing Start="0" End="70" />
+        </Line>
+        <Line Text="我只是想提醒你一下，&#xD;&#xA;不要傷害那些小孩">
+          <Timing Start="95" End="424" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3389448539" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="別害羞">
+          <Timing Start="0" End="91" />
+        </Line>
+        <Line Text="它們值得讓更適合的人使用">
+          <Timing Start="129" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3450919857" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="摧毀它，整座設施就無法再度運作">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3468870807" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="這是追蹤&lt;I=R=骷髏臉|Skull Face&gt;的第一步">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="找到他，就找到Cipher" />
+      </Lines>
+    </Entry>
+    <Entry Id="3516724100" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="一旦引爆，敵人就會傾巢而出">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3519069939" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="孩童手上有槍，就跟大人一樣危險">
+          <Timing Start="0" End="316" />
+        </Line>
+        <Line Text="但是，差別在於他們分不清楚對錯">
+          <Timing Start="316" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3532270886" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="引爆C-4前，先淨空區域">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3539120173" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="遮蔽物那麼多，要在不被發現的情況下&#xD;&#xA;通過應該很容易">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3539479360" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="看看有沒有派得上用場的">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3561102049" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="是要先處理幫浦還是分離槽，&#xD;&#xA;都由你決定">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3562636761" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="最近UNITA開始快速現代化他們的裝備">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3564819014" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="據說有人在販賣美國軍事硬體給他們">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3627782049" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="繼續朝石油設施前進&#xD;&#xA;在河的上游處">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3639039822" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="摧毀設施。阻止漏油">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3639363717" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="因意外引起的原油燃燒並不罕見">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3650835347" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="引爆時可別離太遠了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3667920555" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="你只需要……">
+          <Timing Start="0" End="123" />
+        </Line>
+        <Line Text="按下去……">
+          <Timing Start="140" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3678839929" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="他們數量很多">
+          <Timing Start="0" End="100" />
+        </Line>
+        <Line Text="一定是從其他村落綁架來的">
+          <Timing Start="151" End="344" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3696028790" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="恩芬達油田的中繼站">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3745929189" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="石油從那座設施流進輸油管">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3753926070" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="石油公司根本不在乎他們&#xD;&#xA;只有設施才重要">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3754297578" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="諜報小組的報告">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3761984907" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="接下來，去摧毀油水分離槽">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3781143548" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="這次的客戶是一家環保NGO">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3795916960" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="敵方單位正在前往山丘">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3803037545" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="那就是訓練孩童們的混蛋">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3809838359" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="幫浦在設施的正中央">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3819800566" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="這裡已經成了UNITA的物資樞紐">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3833800070" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="就在那裡">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3865717716" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="就像你說的，">
+          <Timing Start="0" End="111" />
+        </Line>
+        <Line Text="我們在為了未來而戰">
+          <Timing Start="161" End="322" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3870611240" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="它淨化油中的雜質，是整個設施的骨幹">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3880857402" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="那是目標之一：油水分離槽，摧毀它">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3921319449" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="訓練">
+          <Timing Start="0" End="80" />
+        </Line>
+        <Line Text="我猜是在招募更多的少年兵……">
+          <Timing Start="110" End="346" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3936014326" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="你已經通過村莊了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3945421800" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="對SANR而言，&#xD;&#xA;油田被UNITA佔領是完美的藉口">
+          <Timing Start="0" End="340" />
+        </Line>
+        <Line Text="現在他們可以把漏油事件全怪罪到&#xD;&#xA;那群「石油小偷」頭上">
+          <Timing Start="387" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3961385772" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="不管從什麼角度看，">
+          <Timing Start="0" End="121" />
+        </Line>
+        <Line Text="SANR都很有問題">
+          <Timing Start="150" End="363" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3975577014" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="等等……">
+          <Timing Start="0" End="40" />
+        </Line>
+        <Line Text="你不會想做傻事吧？">
+          <Timing Start="62" End="236" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3976917564" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="他們封鎖你的出路了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3991466694" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="送油幫浦的緊急關閉按鈕">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4032922473" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="送油幫浦確認關閉&#xD;&#xA;目的達成">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4058352352" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="代表村莊裡堆積大量武器和材料">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4129888335" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="不過，我必須承認……">
+          <Timing Start="0" End="185" />
+        </Line>
+        <Line Text="他對槍械真的很有一套……">
+          <Timing Start="185" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4145641546" Priority="10" Flags="1026" CharacterId="207" AdditionalLength="0">
+      <Lines>
+        <Line Text="「[L=ki]很好。你現在是士兵了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4208455608" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=15]這是追蹤&lt;I=R=骷髏臉|Skull Face&gt;的第一步">
+          <Timing Start="627" End="875" />
+        </Line>
+        <Line Text="找到他，就找到Cipher">
+          <Timing Start="925" End="1044" />
+        </Line>
+        <Line Text="[C=15]祝你好運，Boss">
+          <Timing Start="1126" End="1230" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4213197222" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，我剛獲得諜報小組的回報">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4232363608" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="那是目標之一：油水分離槽">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4238668636" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="破壞它">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4266666977" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="還有他胸口的水泡……">
+          <Timing Start="0" End="198" />
+        </Line>
+        <Line Text="他肯定不是淹死的">
+          <Timing Start="270" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4267331198" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="為什麼會落入西方陣營的私人武力手裡？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+  </Entries>
+</SubpFile>

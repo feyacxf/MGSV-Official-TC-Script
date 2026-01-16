@@ -1,0 +1,243 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SubpFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Entries>
+    <Entry Id="34435722" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="謹記這麼做的風險吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="146004460" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="根據我們獲得的情報，目標是一個底片膠筒">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="199434935" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="尋找與&lt;I=R=照片|VI&gt;相符的地形吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="204024652" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="但那麼一來，&#xD;&#xA;你自然得和&lt;I=R=特種部隊|Spetsnaz&gt;交手">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="277082967" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="你的首要任務&#xD;&#xA;是要比敵人還早回收目標">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="376802746" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="在此處埋葬&lt;I=R=骷髏臉|Skull Face&gt;最後的遺物吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="403599623" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="把它帶回基地來吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="410804867" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="目前我們唯一的線索只有&#xD;&#xA;線人在死前試圖傳給我們的模糊照片">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="516092201" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="藏匿目標的場所已經水落石出了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="573033035" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="和當地的地形比對後，&#xD;&#xA;應該就能找出東西藏在哪裡了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="790040780" Priority="29" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="目標應該就藏在那裡的某處">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1640873902" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們正在加緊腳步分析資料，&#xD;&#xA;但沒時間慢慢等了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1739017655" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="目標底片膠筒應該&#xD;&#xA;就藏在&lt;I=R=斯普格麥離宮|Spugmay Keep&gt;的某處">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1958337665" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=我們|Diamond Dogs&gt;的反撲也是從這裡開始的">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2054950203" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="那一定就是我們要的底片膠筒了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2116925016" Priority="29" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=斯普格麥離宮|Spugmay Keep&gt;……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2296508056" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="但是那裡活動空間狹小，&#xD;&#xA;可供躲藏的地方不多">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2338149301" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="很好，Boss">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2534281491" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="去找出目標吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2692149918" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="如果你自己找不到，&#xD;&#xA;可以讓敵人去找，然後搶過來">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2794799095" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="要是被敵人發現，&#xD;&#xA;免不了要吃子彈了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2814717387" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss！">
+          <Timing Start="0" End="60" />
+        </Line>
+        <Line Text="前往&lt;I=R=斯普格麥離宮|Spugmay Keep&gt;，&#xD;&#xA;靠著&lt;I=R=照片|VI&gt;找出底片膠筒在哪吧">
+          <Timing Start="65" End="558" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2903726109" Priority="23" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="任務失敗了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3299782801" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，請去回收線人在死前&#xD;&#xA;藏在&lt;I=R=斯普格麥離宮|Spugmay Keep&gt;裡的底片膠筒">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3301529885" Priority="23" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss！">
+          <Timing Start="0" End="43" />
+        </Line>
+        <Line Text="目標被破壞了！">
+          <Timing Start="44" End="181" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3312022320" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=斯普格麥離宮|Spugmay Keep&gt;……">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="這會讓你想起救出米勒的時候吧？" />
+      </Lines>
+    </Entry>
+    <Entry Id="3603284812" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss">
+          <Timing Start="0" End="56" />
+        </Line>
+        <Line Text="我們成功解碼了線人傳來的那張&lt;I=R=照片|VI&gt;的資料">
+          <Timing Start="59" End="499" />
+        </Line>
+        <Line Text="現在影像更清楚了">
+          <Timing Start="503" End="624" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3908059567" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="在你的iDROID上確認吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3975287662" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="目標應該就被藏在那裡">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4028826542" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="&lt;I=R=照片|VI&gt;解碼完畢" />
+      </Lines>
+    </Entry>
+    <Entry Id="4148529246" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="KGB的&lt;I=R=特種部隊|Spetsnaz&gt;也在試圖找到目標">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4158298763" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="那裡面裝有&lt;I=R=骷髏臉|Skull Face&gt;的計畫的重要資訊">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+  </Entries>
+</SubpFile>

@@ -1,0 +1,2020 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SubpFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Entries>
+    <Entry Id="2139153" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=俘虜|POW&gt;周遭的戒備通常十分森嚴">
+          <Timing Start="0" End="278" />
+        </Line>
+        <Line Text="也許你可以從對方的防守分佈推測出米勒的位置">
+          <Timing Start="312" End="627" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="9119238" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="確保&lt;I=R=米勒|target&gt;安全了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="18785569" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，難道你是大老遠特地跑來殺他的嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="42429418" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="小心點">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="57349758" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="看到了嗎？">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="66710475" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="米勒就被關在那座村子裡的某個地方">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="71336843" Priority="23" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="米勒也在上面">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="77320369" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="再往前走就脫離任務區域了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="82266779" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=阿和|Kaz&gt;">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="123092871" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="看起來是個哨站，但敵人應該都外出巡邏去了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="131900036" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="進入任務的第四天了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="151686168" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=阿和|Kaz&gt;，是我">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="我是來帶你離開這裡的" />
+      </Lines>
+    </Entry>
+    <Entry Id="156858243" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="就算關閉地圖之後，還是會繼續顯示標記">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="210353608" Priority="23" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=米勒|target&gt;死了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="216069287" Priority="19" Flags="768" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="找到村莊了嗎？">
+          <Timing Start="0" End="118" />
+        </Line>
+        <Line Text="放大一點看吧">
+          <Timing Start="150" End="237" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="222738272" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="走道路太顯眼了&#xD;&#xA;想低調行事的話，就離道路遠一點吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="226772272" Priority="23" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們太遲了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="242888688" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="至於該從哪裡、如何潛入……">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="就隨你高興了" />
+      </Lines>
+    </Entry>
+    <Entry Id="245201710" Priority="19" Flags="768" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="問題是，我們不知道他的確切位置">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="274167867" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="不，只是……">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="300863470" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="米勒想必已經性命垂危……">
+          <Timing Start="0" End="179" />
+        </Line>
+        <Line Text="但還是有一絲希望">
+          <Timing Start="220" End="335" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="309677132" Priority="19" Flags="768" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="你的優先目標就是找到他在哪裡">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="346061251" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=阿和|Kaz&gt;？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="346670153" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="很好">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="358066491" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="讓傳說復活！">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="374629512" Priority="23" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="你……和米勒有仇嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="390540665" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="途中是要避開敵人還是擊倒他們，&#xD;&#xA;都隨你決定">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="400148492" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="除了你剛才看到的以外，蘇聯軍還有其他哨站">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="402463261" Priority="30" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="他目前的狀況應該比這張照片糟糕得多&#xD;&#xA;不過我想等你見到本人，一定能認得出他來">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="410276629" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="從對方的通聯紀錄分析出&#xD;&#xA;他們把米勒關在哪裡了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="416186919" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="時間拖得越久，米勒生存的機率越低">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="511579604" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="533722650" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="我要重建那一切">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="539767430" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="他一定很想念這玩意">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="你是唯一能讓它物歸失主的人" />
+      </Lines>
+    </Entry>
+    <Entry Id="540152058" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="去吧！">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="555267632" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="若你就這樣直接衝進&lt;I=R=汪迪聚落|Da Ghwandai Khar&gt;，&#xD;&#xA;你們兩個都會有生命危險">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="571956098" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="路上多留意這類岩縫吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="612915128" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="你們被一團不知道是什麼的霧包圍住">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="627823216" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=阿和|Kaz&gt;！！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="656741719" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="習慣了嗎？">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="657317418" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="把它帶回基地去吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="730300075" Priority="19" Flags="768" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="設個標記吧，免得你之後找不到它">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="746001839" Priority="19" Flags="768" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="好了，關上iDROID吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="756376209" Priority="19" Flags="768" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="再右邊一點……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="765163717" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="運氣真差，竟然被&lt;I=R=長程偵察巡邏|LRRP&gt;隊逮到">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="772477003" Priority="19" Flags="768" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="確認聚落的所在地吧……拿出你的iDROID來">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="774809528" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="只是覺得有點刺眼……">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="775928721" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="如今要單獨潛入蘇聯軍的地面主力部隊……">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="796426470" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，小心──是骷髏部隊！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="802716292" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="我會派直昇機過去接你們">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="807677266" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="前面就是&lt;I=R=威亞洛村|Da Wialo Kallai&gt;了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="811085594" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="那座哨站的防備相對薄弱">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="831819803" Priority="29" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="幾天前，米勒被轉送到&lt;I=R=汪迪聚落|Da Ghwandai Khar&gt;途中，曾經經過那裡">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="845969882" Priority="19" Flags="768" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="用你的望遠鏡聚焦在&lt;I=R=威亞洛村|Da Wialo Kallai&gt;上，&#xD;&#xA;把它標記起來">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="848662799" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="打開iDROID確認一下位置吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="857285075" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=史內克|Snake&gt;……">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="867495612" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="回想一下從前你是怎麼對付敵人的">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="870375593" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="那些資源已經加工完畢了……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="884195854" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="那是鑽石的原石">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="904185105" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="或許我們能藉此找出米勒人在哪裡">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="916573964" Priority="19" Flags="768" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="那是&lt;I=R=威亞洛村|Da Wialo Kallai&gt;">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="928351114" Priority="19" Flags="768" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="好了，那就是我們要找的村莊">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="968008403" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="還沒找到&lt;I=R=米勒|target&gt;嗎？ ">
+          <Timing Start="0" End="151" />
+        </Line>
+        <Line Text="也許可以考慮&#xD;&#xA;先去&lt;I=R=威亞洛村|Da Wialo Kallai&gt;搜尋情報">
+          <Timing Start="197" End="582" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="969524707" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="米勒看起來狀況如何？">
+          <Timing Start="0" End="124" />
+        </Line>
+        <Line Text="快帶他離開吧">
+          <Timing Start="166" End="249" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="975487180" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="距開始執行任務已經過了24小時了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1014846808" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="那是&lt;I=R=長程偵察巡邏|LRRP&gt;">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1019937066" Priority="23" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1023667525" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="米勒幾天前曾經過&lt;I=R=威亞洛村|Da Wialo Kallai&gt;">
+          <Timing Start="0" End="280" />
+        </Line>
+        <Line Text="也許那裡還找得到關於他的轉送紀錄">
+          <Timing Start="327" End="542" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1070253028" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="……&lt;I=R=鑽石犬|Diamond Dogs&gt;">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1077969288" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="希望他沒事……">
+          <Timing Start="0" End="187" />
+        </Line>
+        <Line Text="他可是很重要的委託人">
+          <Timing Start="208" End="374" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1084894837" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="找到了&#xD;&#xA;是米勒">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1142400814" Priority="19" Flags="768" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="拿起你的望遠鏡來，還是說我應該叫它智慧型望遠鏡？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1150203644" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="建議設個標記，才不會迷路">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1154114148" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="徒步會被追上的！&#xD;&#xA;騎馬吧！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1162957616" Priority="19" Flags="768" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="透過望遠鏡看向遠方">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1166084248" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="射擊、找掩護、攀爬障礙物……&#xD;&#xA;設法彌補9年的空窗期吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1171798964" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="專心執行任務">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1213309993" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="時間所剩無幾了">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1251949639" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="我想那也會是「&lt;I=R=阿和|Kaz&gt;」希望看到的">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1323777489" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="我把&lt;I=R=會合點|RV&gt;改在那陣霧籠罩範圍之外的地方">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1345194243" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="別不小心暴露行蹤了">
+          <Timing Start="0" End="230" />
+        </Line>
+        <Line Text="繞路吧，以免引起不必要的注意">
+          <Timing Start="275" End="519" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1378680803" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=阿和|Kaz&gt;？">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1386363302" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="想辦法抵達&lt;I=R=會合點|RV&gt;吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1401823375" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="先偵查一下">
+          <Timing Start="0" End="110" />
+        </Line>
+        <Line Text="附近有沒有可以俯瞰村莊的地點？">
+          <Timing Start="134" End="355" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1402591578" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="不要把倒地的敵人留在原地&#xD;&#xA;找個地方把他們藏起來">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1438310820" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="你將跨越9年的時光……">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="重新以Big Boss之姿歸來" />
+      </Lines>
+    </Entry>
+    <Entry Id="1453563996" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="對戰場上的人來說，&#xD;&#xA;你是活生生的傳說">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1459937302" Priority="23" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="直昇機墜毀了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1471865463" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們的新家">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1486660900" Priority="19" Flags="768" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="空中有東西嗎？">
+          <Timing Start="0" End="80" />
+        </Line>
+        <Line Text="我沒聽見飛機的聲音……">
+          <Timing Start="114" End="228" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1498977624" Priority="29" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="朝那裡前進吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1563544341" Priority="19" Flags="768" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="再左邊一點……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1595071374" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="你打算對米勒見死不救嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1683364448" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們不曉得米勒的確切位置&#xD;&#xA;你得先蒐集更多情報">
+          <Timing Start="0" End="430" />
+        </Line>
+        <Line Text="去&lt;I=R=威亞洛村|Da Wialo Kallai&gt;看看">
+          <Timing Start="463" End="637" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1710567525" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="那是電源系統──&#xD;&#xA;一定是所有燈光的動力來源">
+          <Timing Start="0" End="371" />
+        </Line>
+        <Line Text="換句話說，如果它遭到破壞，&#xD;&#xA;一定能讓敵人很頭大……">
+          <Timing Start="393" End="718" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1719400958" Priority="30" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="目前他被蘇聯軍抓住，&#xD;&#xA;囚禁在汪迪聚落">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1752669695" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="目的地是塞席爾">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1756066518" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="當心點">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1759220581" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="那是哨站">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1817436883" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="在思考接下來該怎麼做時，&#xD;&#xA;你應該會常需要用到望遠鏡">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1827351318" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="何不在那座遺跡裡練習一下？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1831836622" Priority="19" Flags="768" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="我會把我所知道的都告訴你">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1835669300" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="在iDROID上確認他的位置">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1840498209" Priority="23" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="那架直昇機……為什麼？Boss！？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1856539139" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="要是我們失手……">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="他就會沒命" />
+        <Line Text="同時，我們也會失去復仇的機會" />
+      </Lines>
+    </Entry>
+    <Entry Id="1905290711" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="我已經沒有利用價值了，是吧？">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1915432609" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="帶著米勒到&lt;I=R=會合點|RV&gt;去">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1918333457" Priority="29" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="那是你目前所在地">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1922987500" Priority="2" Flags="1024" CharacterId="28" AdditionalLength="0">
+      <Lines>
+        <Line Text="某種氣體覆蓋了著陸點。我們無法降落！">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1934759084" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="他們對你的眼睛動了什麼手腳嗎？">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1943759697" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="把米勒放上去！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1949493851" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="別被他們發現了！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1967466642" Priority="19" Flags="768" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="很好，這麼一來你就不必擔心迷路了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1976970074" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="提早熟悉如何運用你的武器和隨身物品吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1990112716" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="裡頭的兵力比&lt;I=R=威亞洛村|Da Wialo Kallai&gt;還要多">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2003499087" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="往日的我們的&lt;I=R=幻影|phantom&gt;">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2016360185" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="好了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2022298001" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2028390544" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="你弄到了一份&lt;I=R=情資檔案|intel file&gt;吧？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2047458374" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="我會隨時透過無線電發額外情報給你">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2069344919" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="那是蘇聯軍的通訊站">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2071621697" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=13]&lt;I=R=阿和|Kaz&gt;？">
+          <Timing Start="494" End="617" />
+        </Line>
+        <Line Text="[C=15]我已經沒有利用價值了，是吧？">
+          <Timing Start="1071" End="1278" />
+        </Line>
+        <Line Text="[C=13]&lt;I=R=阿和|Kaz&gt;，是我">
+          <Timing Start="1506" End="1648" />
+        </Line>
+        <Line Text="我是來帶你離開這裡的">
+          <Timing Start="1740" End="1883" />
+        </Line>
+        <Line Text="[C=15]&lt;I=R=史內克|Snake&gt;……">
+          <Timing Start="1970" End="2133" />
+        </Line>
+        <Line Text="[C=13]他們對你的眼睛動了什麼手腳嗎？">
+          <Timing Start="2265" End="2398" />
+        </Line>
+        <Line Text="[C=15]不，只是……">
+          <Timing Start="2670" End="2823" />
+        </Line>
+        <Line Text="[C=15]只是覺得有點刺眼……">
+          <Timing Start="2953" End="3173" />
+        </Line>
+        <Line Text="[C=15]你來得也太慢了吧？">
+          <Timing Start="5266" End="5447" />
+        </Line>
+        <Line Text="[C=13]之後再說，先離開這裡吧">
+          <Timing Start="5494" End="5674" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2076100581" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="到那裡去吧&#xD;&#xA;直昇機會在那等著">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2081359030" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="是那些傢伙……">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2095476572" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="9年沒實際上陣了，">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2129268554" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="就算是險峻的峭壁，只要上面有岩縫，&#xD;&#xA;就可以用來當作攀爬時的施力點">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2143622690" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="把他們甩掉！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2158490465" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="別讓他再等下去了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2194660239" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2201324894" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="你得把他救出來">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2205031741" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="不過，我們需要更多情報">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2214220655" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="沒錯，">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="我全都記得……" />
+      </Lines>
+    </Entry>
+    <Entry Id="2248431107" Priority="30" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="目標是&lt;I=R=和平‧米勒|Kazuhira Miller&gt;，你的老搭檔">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2267889963" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="躲在Cipher看不見的地方，偷偷摸摸地過日子">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="不管再髒的錢我們都賺" />
+        <Line Text="你能想到的，" />
+        <Line Text="我們都做過" />
+      </Lines>
+    </Entry>
+    <Entry Id="2281002692" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="甚至可能從中得知&#xD;&#xA;米勒人在哪裡">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2284627862" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="他們會持續在哨站間的道路上巡邏">
+          <Timing Start="0" End="240" />
+        </Line>
+        <Line Text="別忘了，你正置身敵方勢力範圍">
+          <Timing Start="270" End="476" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2287081897" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="就是那棟建築物，Boss&#xD;&#xA;他們把米勒關在那裡">
+          <Timing Start="0" End="269" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2287311624" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="總有一天會派上用場的">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2372496007" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="從你開始執行任務，已經過了兩天">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2373290199" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="這就是為什麼你必須&#xD;&#xA;單獨完成這項任務">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2401876057" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="附近有高地嗎？ ">
+          <Timing Start="0" End="165" />
+        </Line>
+        <Line Text="四處找一找吧">
+          <Timing Start="180" End="267" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2424672492" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="也許可以藉此找出意料之外的路線">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2449004750" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，你要丟下他自己跑嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2475143804" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="知道&lt;I=R=米勒|target&gt;在哪了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2483623708" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="現在我們知道米勒在哪裡了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2486336744" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=阿和|Kaz&gt;，是我">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="我是來帶你離開這裡的" />
+      </Lines>
+    </Entry>
+    <Entry Id="2506613215" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="燈開著，表示那裡應該有人">
+          <Timing Start="0" End="270" />
+        </Line>
+        <Line Text="也許是負責監視米勒的衛兵……">
+          <Timing Start="325" End="478" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2514649838" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="米勒應該快不行了&#xD;&#xA;依我看，他最多再撐3天">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2527832989" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="接下來，">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="你得完全靠自己了" />
+      </Lines>
+    </Entry>
+    <Entry Id="2581717884" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="那是一種藥用植物">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2583359192" Priority="19" Flags="768" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="幾天前，米勒被轉送到&lt;I=R=汪迪聚落|Da Ghwandai Khar&gt;途中，曾經經過那裡">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2604981769" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="密閉的容器是最好的選擇，&#xD;&#xA;例如垃圾桶和行動廁所">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2605667168" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="你抵達汪迪聚落了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2639850416" Priority="29" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="但我們不知道他的確切位置">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2694285431" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="看一看地圖吧">
+          <Timing Start="0" End="140" />
+        </Line>
+        <Line Text="打開iDROID就能看了">
+          <Timing Start="148" End="290" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2719371867" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="先看看你能查出些什麼">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2771979600" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="總有一天會有用的">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2775126992" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="好東西……可以賣個好價錢">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2777032707" Priority="19" Flags="768" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="看見地圖上有個叫做&lt;I=R=汪迪|Ghwandai&gt;的地方嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2797177321" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2813804440" Priority="19" Flags="768" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="你也許能在村中找到一些線索">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2814121745" Priority="2" Flags="1024" CharacterId="28" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=28]&lt;I=R=亞哈|Ahab&gt;，這裡是&lt;I=R=皮廓德|Pequod&gt;，聽到請回答！">
+          <Timing Start="223" End="500" />
+        </Line>
+        <Line Text="[C=28]某種氣體覆蓋了著陸點。我們無法降落！">
+          <Timing Start="580" End="873" />
+        </Line>
+        <Line Text="[C=28]暫時撤離！">
+          <Timing Start="933" End="1040" />
+        </Line>
+        <Line Text="[C=15]氣體……？">
+          <Timing Start="1566" End="1616" />
+        </Line>
+        <Line Text="[C=15]是那些傢伙……">
+          <Timing Start="2380" End="2430" />
+        </Line>
+        <Line Text="[C=15]Boss，小心──是骷髏部隊！">
+          <Timing Start="4726" End="4910" />
+        </Line>
+        <Line Text="[C=15]別被他們發現了！">
+          <Timing Start="4983" End="5086" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2826451617" Priority="19" Flags="768" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="看見村莊了嗎？就在正前方">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2836027727" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="將敵人保持在你的視野中央">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2841690770" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="米勒已經被抓住10天">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2899619710" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2915448171" Priority="19" Flags="768" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="值得調查一下">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2968319145" Priority="19" Flags="768" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="米勒就被關在那裡">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2988805262" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="離村子還有一段距離">
+          <Timing Start="0" End="169" />
+        </Line>
+        <Line Text="有辦法再靠近一點嗎？">
+          <Timing Start="183" End="302" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3001582869" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="位於西北方的聚落，就是&lt;I=R=威亞洛村|Da Wialo Kallai&gt;">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3014523672" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="現在和&lt;I=R=米勒|target&gt;接觸太危險了">
+          <Timing Start="0" End="279" />
+        </Line>
+        <Line Text="先等到敵方解除戰鬥狀態再說吧">
+          <Timing Start="309" End="503" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3016613431" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=13]&lt;I=R=阿和|Kaz&gt;？">
+          <Timing Start="490" End="566" />
+        </Line>
+        <Line Text="[C=13]&lt;I=R=阿和|Kaz&gt;，是我">
+          <Timing Start="1494" End="1622" />
+        </Line>
+        <Line Text="我是來帶你離開這裡的">
+          <Timing Start="1726" End="1870" />
+        </Line>
+        <Line Text="[C=13]&lt;I=R=阿和|Kaz&gt;">
+          <Timing Start="2083" End="2171" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3018249671" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="敵方目前處於戰鬥狀態&#xD;&#xA;先等風頭過了再去和米勒接觸">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3029998514" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=16]再往前就進入蘇聯勢力範圍了">
+          <Timing Start="2696" End="3026" />
+        </Line>
+        <Line Text="[C=16]米勒已經被抓住10天">
+          <Timing Start="3256" End="3486" />
+        </Line>
+        <Line Text="[C=16]時間所剩無幾了">
+          <Timing Start="3546" End="3680" />
+        </Line>
+        <Line Text="[C=16]沙暴就要過去了">
+          <Timing Start="4086" End="4213" />
+        </Line>
+        <Line Text="[C=16]習慣了嗎？">
+          <Timing Start="7410" End="7544" />
+        </Line>
+        <Line Text="[C=16]9年沒實際上陣了，">
+          <Timing Start="9713" End="9927" />
+        </Line>
+        <Line Text="[C=16]如今要單獨潛入蘇聯軍的地面主力部隊……">
+          <Timing Start="10053" End="10470" />
+        </Line>
+        <Line Text="[C=16]想必是完美的熱身運動">
+          <Timing Start="10859" End="11049" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3058488293" Priority="19" Flags="768" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="村民都已逃離村莊，以免遭到戰火波及">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="之後，那裡就變成了蘇聯第40軍的據點了" />
+      </Lines>
+    </Entry>
+    <Entry Id="3073873947" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="那是米勒！&#xD;&#xA;你不能就這樣把他丟在那！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3104883767" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="記住，狀況有可能在轉眼間改變">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3108129957" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="就快要脫離那陣霧了！">
+          <Timing Start="0" End="136" />
+        </Line>
+        <Line Text="快跑！">
+          <Timing Start="148" End="190" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3124428244" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="特別繞路看看風景嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3141210749" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="村裡到處都是敵人">
+          <Timing Start="0" End="201" />
+        </Line>
+        <Line Text="可別大搖大擺晃進去啊">
+          <Timing Start="218" End="366" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3147299623" Priority="23" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="任務失敗">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3148007407" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="那是蘇聯軍的&lt;I=R=瓦克‧辛德屯駐地|Wakh Sind Barracks&gt;">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3197663183" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們曾經擁有過一股勢力，對吧？">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="大概9年前的事了……？  " />
+      </Lines>
+    </Entry>
+    <Entry Id="3205040815" Priority="19" Flags="768" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="正面望向村莊，並按下CALL按鈕">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3219148441" Priority="19" Flags="768" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，看一下iDROID">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3224078262" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=15]目的地是塞席爾">
+          <Timing Start="341" End="523" />
+        </Line>
+        <Line Text="[C=15]我們的新家在那裡">
+          <Timing Start="582" End="789" />
+        </Line>
+        <Line Text="[C=15]欸">
+          <Timing Start="1000" End="1086" />
+        </Line>
+        <Line Text="[C=15]我們曾經擁有過一股勢力，對吧？">
+          <Timing Start="1293" End="1506" />
+        </Line>
+        <Line Text="大概9年前的事了……？  ">
+          <Timing Start="1546" End="1724" />
+        </Line>
+        <Line Text="[C=15]親手刻劃屬於我們自己的世界……">
+          <Timing Start="1773" End="1985" />
+        </Line>
+        <Line Text="創造屬於我們自己的未來">
+          <Timing Start="2031" End="2241" />
+        </Line>
+        <Line Text="[C=15]那些全都被奪走了">
+          <Timing Start="2275" End="2462" />
+        </Line>
+        <Line Text="[C=15]我要重建那一切">
+          <Timing Start="3773" End="3977" />
+        </Line>
+        <Line Text="[C=15]一起建立一個……">
+          <Timing Start="4056" End="4224" />
+        </Line>
+        <Line Text="新的地方">
+          <Timing Start="4259" End="4392" />
+        </Line>
+        <Line Text="一個我們可以稱之為家的場所">
+          <Timing Start="4482" End="4663" />
+        </Line>
+        <Line Text="[C=15]沒錯……我們都曾經過著如同狗一般的生活">
+          <Timing Start="5348" End="5535" />
+        </Line>
+        <Line Text="[C=15]躲在Cipher看不見的地方，偷偷摸摸地過日子">
+          <Timing Start="5583" End="5827" />
+        </Line>
+        <Line Text="不管再髒的錢我們都賺">
+          <Timing Start="5891" End="6187" />
+        </Line>
+        <Line Text="你能想到的，">
+          <Timing Start="6251" End="6371" />
+        </Line>
+        <Line Text="我們都做過">
+          <Timing Start="6423" End="6543" />
+        </Line>
+        <Line Text="[C=15]看到了嗎？">
+          <Timing Start="6706" End="6846" />
+        </Line>
+        <Line Text="[C=15]……&lt;I=R=鑽石犬|Diamond Dogs&gt;">
+          <Timing Start="6983" End="7126" />
+        </Line>
+        <Line Text="[C=15]我們的新家">
+          <Timing Start="7261" End="7428" />
+        </Line>
+        <Line Text="[C=15]往日的我們的&lt;I=R=幻影|phantom&gt;">
+          <Timing Start="7636" End="7896" />
+        </Line>
+        <Line Text="[C=15]無論是勝利……">
+          <Timing Start="8000" End="8106" />
+        </Line>
+        <Line Text="或是死亡……">
+          <Timing Start="8163" End="8281" />
+        </Line>
+        <Line Text="我們都不配擁有">
+          <Timing Start="8548" End="8761" />
+        </Line>
+        <Line Text="[C=15]沒錯，">
+          <Timing Start="8937" End="9039" />
+        </Line>
+        <Line Text="我全都記得……">
+          <Timing Start="9188" End="9379" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3224547872" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="米勒就被關在那裡">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3232266206" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="還有這個">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3234802360" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="確認過&lt;I=R=威亞洛村|Da Wialo Kallai&gt;在哪裡了嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3270368350" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="你必須學會如何快速切換它們，以應付各種威脅">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3304797850" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="地點可以在iDROID上確認">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3327222793" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="再往前就進入蘇聯勢力範圍了">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3352540305" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="是米勒！">
+          <Timing Start="0" End="80" />
+        </Line>
+        <Line Text="……你沒能趕上">
+          <Timing Start="255" End="395" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3375705520" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=米勒|target&gt;就在那裡去和他接觸吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3384429386" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="那不是往汪迪聚落的路">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3438407261" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="沙暴就要過去了">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3439368756" Priority="19" Flags="768" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="再上面一點……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3448803013" Priority="23" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們截聽到敵方的通訊">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3452616716" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="之後再說，先離開這裡吧">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3497449546" Priority="19" Flags="768" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="目標錯了，Boss">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3498475121" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們的新家在那裡">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3517977511" Priority="29" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="或許在那還能找到轉送紀錄">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3547431397" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="你來得也太慢了吧？">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3560209639" Priority="2" Flags="1024" CharacterId="28" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=亞哈|Ahab&gt;，這裡是&lt;I=R=皮廓德|Pequod&gt;，聽到請回答！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3577086451" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="適合讓你用來熱身">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3581104603" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="無線電通聯紀錄應該有調查的價值">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3593564739" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="一起建立一個……">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="新的地方" />
+        <Line Text="一個我們可以稱之為家的場所" />
+      </Lines>
+    </Entry>
+    <Entry Id="3603891558" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="能見度太差了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3611727823" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="欸">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3654983420" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="等等，是蘇聯軍的哨站">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3679566588" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="但我們還不知道他的確切位置">
+          <Timing Start="0" End="190" />
+        </Line>
+        <Line Text="你可以繼續蒐集情報，&#xD;&#xA;或直接潛入聚落……">
+          <Timing Start="206" End="573" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3680403228" Priority="23" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3737279955" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="米勒沒剩多少時間了">
+          <Timing Start="0" End="180" />
+        </Line>
+        <Line Text="快點，否則就太遲了">
+          <Timing Start="196" End="359" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3771507964" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="沒錯……我們都曾經過著如同狗一般的生活">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3774584815" Priority="2" Flags="1024" CharacterId="28" AdditionalLength="0">
+      <Lines>
+        <Line Text="暫時撤離！">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3787004466" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="想必是完美的熱身運動">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3801919918" Priority="19" Flags="768" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="怎麼了嗎？">
+          <Timing Start="0" End="89" />
+        </Line>
+        <Line Text="幫這村莊設個標記吧，Boss">
+          <Timing Start="140" End="297" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3813853880" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="快跑！Boss！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3816383423" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="親手刻劃屬於我們自己的世界……">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="創造屬於我們自己的未來" />
+      </Lines>
+    </Entry>
+    <Entry Id="3881042674" Priority="19" Flags="768" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="這裡">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3901771839" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="氣體……？">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3914557537" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="路上的重要戰略地點&#xD;&#xA;都設有敵方的哨站">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3914781963" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="到汪迪聚落去吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3927669001" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="我把地點標記在你的iDROID上">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3931493209" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="阿富汗大得很">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3936637785" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，沒時間享受打獵樂趣了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4008641101" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="差不多要抵達敵人的哨站，&lt;I=R=威亞洛村|Da Wialo Kallai&gt;了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4024650028" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="結論很清楚了">
+          <Timing Start="0" End="100" />
+        </Line>
+        <Line Text="你得深入汪迪聚落">
+          <Timing Start="144" End="288" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4051201859" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=16]米勒應該快不行了&#xD;&#xA;依我看，他最多再撐3天">
+          <Timing Start="150" End="558" />
+        </Line>
+        <Line Text="[C=16]要是我們失手……">
+          <Timing Start="605" End="718" />
+        </Line>
+        <Line Text="他就會沒命">
+          <Timing Start="752" End="877" />
+        </Line>
+        <Line Text="同時，我們也會失去復仇的機會">
+          <Timing Start="913" End="1106" />
+        </Line>
+        <Line Text="[C=16]不過，我們需要更多情報">
+          <Timing Start="1273" End="1433" />
+        </Line>
+        <Line Text="[C=16]若你就這樣直接衝進&lt;I=R=汪迪聚落|Da Ghwandai Khar&gt;，&#xD;&#xA;你們兩個都會有生命危險">
+          <Timing Start="1481" End="2006" />
+        </Line>
+        <Line Text="[C=16]先看看你能查出些什麼">
+          <Timing Start="2054" End="2258" />
+        </Line>
+        <Line Text="[C=16]除了你剛才看到的以外，蘇聯軍還有其他哨站">
+          <Timing Start="2334" End="2715" />
+        </Line>
+        <Line Text="[C=16]阿富汗大得很">
+          <Timing Start="2774" End="3048" />
+        </Line>
+        <Line Text="[C=16]在思考接下來該怎麼做時，&#xD;&#xA;你應該會常需要用到望遠鏡">
+          <Timing Start="3108" End="3598" />
+        </Line>
+        <Line Text="[C=16]至於該從哪裡、如何潛入……">
+          <Timing Start="3637" End="3829" />
+        </Line>
+        <Line Text="就隨你高興了">
+          <Timing Start="3907" End="4036" />
+        </Line>
+        <Line Text="[C=16]接下來，">
+          <Timing Start="4132" End="4267" />
+        </Line>
+        <Line Text="你得完全靠自己了">
+          <Timing Start="4308" End="4436" />
+        </Line>
+        <Line Text="[C=16]對戰場上的人來說，&#xD;&#xA;你是活生生的傳說">
+          <Timing Start="4864" End="5214" />
+        </Line>
+        <Line Text="[C=16]這就是為什麼你必須&#xD;&#xA;單獨完成這項任務">
+          <Timing Start="5312" End="5588" />
+        </Line>
+        <Line Text="[C=16]你將跨越9年的時光……">
+          <Timing Start="5779" End="5994" />
+        </Line>
+        <Line Text="重新以Big Boss之姿歸來">
+          <Timing Start="6038" End="6345" />
+        </Line>
+        <Line Text="[C=16]我想那也會是「&lt;I=R=阿和|Kaz&gt;」希望看到的">
+          <Timing Start="6491" End="6670" />
+        </Line>
+        <Line Text="[C=16]我會隨時透過無線電發額外情報給你">
+          <Timing Start="6794" End="7041" />
+        </Line>
+        <Line Text="[C=16]當心點">
+          <Timing Start="7068" End="7195" />
+        </Line>
+        <Line Text="[C=16]儘管米勒的護衛個個都很有本事……">
+          <Timing Start="7348" End="7651" />
+        </Line>
+        <Line Text="[C=16]但他們還是全都掛了">
+          <Timing Start="7765" End="7870" />
+        </Line>
+        <Line Text="[C=16]我們在現場只找到他們的屍體……">
+          <Timing Start="7964" End="8282" />
+        </Line>
+        <Line Text="[C=16]還有這個">
+          <Timing Start="8362" End="8540" />
+        </Line>
+        <Line Text="[C=16]他一定很想念這玩意">
+          <Timing Start="8724" End="8858" />
+        </Line>
+        <Line Text="你是唯一能讓它物歸失主的人">
+          <Timing Start="8939" End="9195" />
+        </Line>
+        <Line Text="[C=16]去吧！">
+          <Timing Start="10723" End="10835" />
+        </Line>
+        <Line Text="[C=16]讓傳說復活！">
+          <Timing Start="10898" End="11155" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4062028090" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="裡面應該有衛兵&#xD;&#xA;用望遠鏡看一下吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4076888456" Priority="19" Flags="768" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=和平‧米勒|Kazuhira Miller&gt;被關在北方的&lt;I=R=汪迪聚落|Da Ghwandai Khar&gt;">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4105595696" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="儘管米勒的護衛個個都很有本事……">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4137909928" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="那是蘇聯軍的通訊站">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4150710925" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="無論是勝利……">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="或是死亡……" />
+        <Line Text="我們都不配擁有" />
+      </Lines>
+    </Entry>
+    <Entry Id="4164318733" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="有機會就多收集一些來吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4173186372" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="那個通訊站的某處應該有關於轉送俘虜的紀錄吧？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4239909851" Priority="19" Flags="768" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="當你用望遠鏡捕捉了某件東西，&#xD;&#xA;想要知道它的詳細資訊時，就呼叫我吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4250699328" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="先讓米勒上去！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4276118948" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="那些全都被奪走了">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4279385421" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="但他們還是全都掛了">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4288459904" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們在現場只找到他們的屍體……">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+  </Entries>
+</SubpFile>

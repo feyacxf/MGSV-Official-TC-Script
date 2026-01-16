@@ -1,0 +1,281 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SubpFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Entries>
+    <Entry Id="125192058" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="剩下的可能性是……">
+          <Timing Start="0" End="240" />
+        </Line>
+        <Line Text="XOF的殘黨？">
+          <Timing Start="273" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="229954126" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="他們提到「宮殿」">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="234897250" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="他或許可以告訴我們&#xD;&#xA;當時OKB Zero中的詳細情況">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="272754250" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="目標的穿著會是標準的蘇聯士兵制服">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="502354437" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="目標在聲帶寄生蟲那起事件期間&#xD;&#xA;一直躲在友好的聖戰士那裡">
+          <Timing Start="0" End="453" />
+        </Line>
+        <Line Text="後來可能前往被蘇聯奪回的OKB Zero了">
+          <Timing Start="481" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="962599541" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="要是在母基地裡發現這種人，一定會被我轟出去">
+          <Timing Start="0" End="263" />
+        </Line>
+        <Line Text="不過，他卻得知了關於聲帶寄生蟲的情報">
+          <Timing Start="297" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1352288735" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="雖然他們可能還是會徒步前進，&#xD;&#xA;但至少你爭取到了一些時間">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1390092315" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="我把預測路線傳到你的iDROID裡">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1452019588" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=拉瑪‧哈特宮殿|Lamar Khaate Palace&gt;北方的哨站被人佔領了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1603293530" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，">
+          <Timing Start="0" End="55" />
+        </Line>
+        <Line Text="你得活捉目標">
+          <Timing Start="90" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1642346677" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們得回收他，確保美蘇雙方&#xD;&#xA;不會察覺聲帶寄生蟲的存在">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1643187146" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="有辦法在他們抵達前逮到目標嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1766918249" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="現在只要回收他就行了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1865203014" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="很好，這樣他們就不會用車輛&#xD;&#xA;把目標載走了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1892663407" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="他是佔領北方哨站那支部隊的成員嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2258730752" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="這樣就處理掉也在搜尋目標的那隊人馬了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2261547121" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="目標遭到隔離，剛好方便我們下手">
+          <Timing Start="0" End="223" />
+        </Line>
+        <Line Text="但在最糟糕的情況下，我們或許得殺了他">
+          <Timing Start="256" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2387173456" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="這次的目標是&#xD;&#xA;對&lt;I=R=中情局|Langley&gt;回報祖國活動的蘇聯士兵">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2408616617" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="仔細看看當地每一張臉孔，&#xD;&#xA;找出符合敘述的人">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2642756203" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="找出並回收失蹤的CIA探員吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2698213708" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="他好像朝遭到隔離的目標去了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3029534460" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="小心點。或許和目標有關">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3047941727" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="他們好像朝遭到隔離的目標去了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3062966259" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="如何行動由你決定，但可別考慮太久">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3272546568" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss！">
+          <Timing Start="0" End="58" />
+        </Line>
+        <Line Text="我們收到來自諜報小組的緊急聯絡">
+          <Timing Start="78" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3345842900" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="他們打算用那輛車來&#xD;&#xA;運送目標？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3647808098" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="等等……">
+          <Timing Start="0" End="91" />
+        </Line>
+        <Line Text="難道他們是來殺掉目標滅口的？">
+          <Timing Start="107" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3653583231" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="應該是&lt;I=R=拉瑪‧哈特宮殿|Lamar Khaate Palace&gt;……">
+          <Timing Start="0" End="200" />
+        </Line>
+        <Line Text="那裡想必戒備森嚴">
+          <Timing Start="239" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3849238818" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="他們也是來找我們的目標嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3859603958" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="聽見了嗎，Boss？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3966393482" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="他們是佔領北方監視哨站那批人嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3987534701" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="如果難以回收乘車中的目標，&#xD;&#xA;你可以等他們抵達哨站再動手">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4157395851" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="你得快點行動">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4162343844" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="而且有輛車剛駛出哨站，往宮殿那裡去了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4180504465" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="兵力還真不少啊">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4236139051" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="如果他和佔領北方哨站的那群人是一夥的，&#xD;&#xA;那他不可能是蘇聯兵">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+  </Entries>
+</SubpFile>

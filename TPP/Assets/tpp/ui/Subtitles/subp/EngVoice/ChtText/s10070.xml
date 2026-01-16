@@ -1,0 +1,2221 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SubpFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Entries>
+    <Entry Id="8401195" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="把艾默里奇帶去&lt;I=R=降落區|LZ&gt;">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="38290731" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="137333073" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="138971153" Priority="29" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="目標艾默里奇應該就在那裡">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="156243249" Priority="2" Flags="1024" CharacterId="37" AdditionalLength="0">
+      <Lines>
+        <Line Text="看吧！">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="今天起，武器學會了如何起身行走！" />
+      </Lines>
+    </Entry>
+    <Entry Id="164381793" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="先回來吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="187929030" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="目的是幫助艾默里奇逃亡">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="248726230" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，現在不是&lt;I=R=懷舊|nostalgic&gt;的時候">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="280967794" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="我曾聽說……那是克里姆林宮的最高機密">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="292628399" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="自從你在&lt;I=R=蜜蜂|Honey Bee&gt;任務遇上&lt;I=R=骷髏部隊|Skulls&gt;，&#xD;&#xA;我就一直很在意。看來果然沒錯">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="335441513" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="前往基地營區吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="346254741" Priority="23" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="任務失敗&#xD;&#xA;現在我們永遠不可能知道真相了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="405176498" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，利用步行機甲脫身">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="408165659" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="你想死嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="426942204" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們會讓他在裡頭繼續進行研究">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="451042081" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="那是目標艾默里奇">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="463837392" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="艾默里奇……有了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="476033977" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text="但是……">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="完成還需要時間" />
+      </Lines>
+    </Entry>
+    <Entry Id="501244779" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="看來只能由我們主動前往迎接了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="522013998" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="不要忘記艾默里奇">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="536703257" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="甩掉那個，搭上直昇機">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="538468873" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="艾默里奇一定知道是怎麼回事">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="547493430" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="你看那個體積……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="559302437" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="艾默里奇的研究設施裡&#xD;&#xA;顯然有兵器機體">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="573270051" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="你覺得他有涉入嗎？">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="590688108" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text="沒有我，他們怎麼有辦法完成？">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="596876871" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text="放開我！">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="602645333" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="那不會也是艾默里奇的傑作吧？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="610240996" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text="喂！你幹嘛？！">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="621136189" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="總比一路扛著他用走的好">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="650673733" Priority="23" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="艾默里奇死了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="688011914" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，不會錯的">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="712977803" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="先不要殺了他">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="727457574" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="蘇聯軍的二足步行兵器……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="765397095" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="快一點！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="776990918" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text="什麼……？">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="806238789" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="等待敵人解除戰鬥狀態">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="872472796" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="為何不用用看那傢伙的二足步行兵器？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="900270431" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text="為什麼？！">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="908699983" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，不要忘了艾默里奇">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="934784832" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="「之後Cipher威脅我替他們進行研究」">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="938652344" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="誰知道他的破銅爛鐵到底會不會動">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="943707487" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="這是為了他好">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="資深的人員會要他付出代價，" />
+        <Line Text="要是讓他到外面，無法保證他能活命  " />
+      </Lines>
+    </Entry>
+    <Entry Id="948771394" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="如果這是事實，那我們就是因為這傢伙……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="972362878" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text="好……">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="976139975" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="剩下的回基地再說">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="982152314" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text="你難道……要把我殺了？">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1002861733" Priority="2" Flags="1024" CharacterId="125" AdditionalLength="0">
+      <Lines>
+        <Line Text="不是你吧……">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="是嗎？" />
+      </Lines>
+    </Entry>
+    <Entry Id="1024203085" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，艾默里奇想要投誠，&#xD;&#xA;希望我們去帶他出來">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1039333757" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="……你自己決定，Boss">
+          <Timing Start="70" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1054334001" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="目標艾默里奇就在裡面">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1074174384" Priority="2" Flags="1024" CharacterId="125" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=125]你是誰？">
+          <Timing Start="1623" End="1750" />
+        </Line>
+        <Line Text="[C=125]&lt;I=R=史內克|Snake&gt;……？">
+          <Timing Start="1946" End="2070" />
+        </Line>
+        <Line Text="[C=125]不是你吧……">
+          <Timing Start="2763" End="2898" />
+        </Line>
+        <Line Text="是嗎？">
+          <Timing Start="2935" End="3033" />
+        </Line>
+        <Line Text="[C=29]喂！">
+          <Timing Start="3083" End="3146" />
+        </Line>
+        <Line Text="[C=29]那只是&lt;I=R=機器|A.I.&gt;">
+          <Timing Start="3310" End="3450" />
+        </Line>
+        <Line Text="[C=29]你是……？">
+          <Timing Start="5056" End="5133" />
+        </Line>
+        <Line Text="[C=13]「艾默里奇博士」">
+          <Timing Start="5496" End="5616" />
+        </Line>
+        <Line Text="[C=29]&lt;I=R=史內克|Snake&gt;？">
+          <Timing Start="5726" End="5823" />
+        </Line>
+        <Line Text="[C=29]喂！你幹嘛？！">
+          <Timing Start="5983" End="6133" />
+        </Line>
+        <Line Text="[C=29]放開我！">
+          <Timing Start="6516" End="6636" />
+        </Line>
+        <Line Text="[C=29]住手！把腿還給我！">
+          <Timing Start="6778" End="7036" />
+        </Line>
+        <Line Text="[C=15]一切按照計畫">
+          <Timing Start="7119" End="7226" />
+        </Line>
+        <Line Text="現在把他帶回母基地">
+          <Timing Start="7237" End="7405" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1079606714" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，動作快">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1087607052" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=史內克|Snake&gt;，他才是叛徒！">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1098770360" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="那就是艾默里奇開發的新兵器……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1109483099" Priority="2" Flags="1024" CharacterId="37" AdditionalLength="0">
+      <Lines>
+        <Line Text="打算逃離我是吧，博士？">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1112360225" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text="遠距離操作和控制A.I.的技術&#xD;&#xA;還不到應用階段">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1115583067" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="那是裝備在和平行者上的&lt;I=R=人工智慧|A.I.&gt;嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1119532885" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text="更多的自白劑？">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1121144839" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="把敵人甩掉！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1165581975" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="小心一點">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1178475885" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1180890366" Priority="2" Flags="1024" CharacterId="37" AdditionalLength="0">
+      <Lines>
+        <Line Text="這變更已經定案了">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1198772082" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="他們剛才說這還沒完成，但是……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1199221981" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="他顯然讓蘇聯軍對他百依百順，">
+          <Timing Start="0" End="265" />
+        </Line>
+        <Line Text="得以借用艾默里奇開發武器">
+          <Timing Start="266" End="554" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1207641701" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="可是沒想到那個博士居然和那種東西有關係……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1226452223" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="……就是接受過&lt;I=R=基因療法|gene therapy&gt;。">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1230095907" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="朝那玩意開火！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1230783361" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="看起來並不是他在操作那台機器">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1242334861" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="艾默里奇應該就在基地營區裡面">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1273395375" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text="那是什麼？">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1277167200" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="敵人來了！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1333724860" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們得聽聽博士的說詞">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1338312608" Priority="10" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="進去！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1338312608" Priority="10" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="進去！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1361182341" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text="……拜託！">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1366780286" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text="我也很想加快速度">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1368018947" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="看來艾默里奇很忙碌啊">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1391266455" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=29]等一下！">
+          <Timing Start="3696" End="3796" />
+        </Line>
+        <Line Text="[C=29]這和說好的不一樣！">
+          <Timing Start="3846" End="4013" />
+        </Line>
+        <Line Text="[C=37]這變更已經定案了">
+          <Timing Start="4050" End="4273" />
+        </Line>
+        <Line Text="[C=29]它還無法運作">
+          <Timing Start="4296" End="4523" />
+        </Line>
+        <Line Text="[C=29]遠距離操作和控制A.I.的技術&#xD;&#xA;還不到應用階段">
+          <Timing Start="4583" End="5033" />
+        </Line>
+        <Line Text="[C=37]誰說要A.I.了？">
+          <Timing Start="5070" End="5286" />
+        </Line>
+        <Line Text="10年前&lt;I=R=寇曼|Coldman&gt;就是敗在這一點">
+          <Timing Start="5333" End="5636" />
+        </Line>
+        <Line Text="[C=29]就算如此，但如果要當作有人機，&#xD;&#xA;還需要改良姿態控制">
+          <Timing Start="5663" End="6243" />
+        </Line>
+        <Line Text="[C=29]我也很想加快速度">
+          <Timing Start="6320" End="6536" />
+        </Line>
+        <Line Text="[C=29]但是……">
+          <Timing Start="6550" End="6594" />
+        </Line>
+        <Line Text="完成還需要時間">
+          <Timing Start="6711" End="6953" />
+        </Line>
+        <Line Text="[C=127]通聯紀錄分析完畢&#xD;&#xA;他曾經跟Big Boss聯絡過">
+          <Timing Start="6966" End="7280" />
+        </Line>
+        <Line Text="[C=37]知道了">
+          <Timing Start="7293" End="7366" />
+        </Line>
+        <Line Text="[C=37]打算逃離我是吧，博士？">
+          <Timing Start="7896" End="8146" />
+        </Line>
+        <Line Text="[C=37]把你的「腿」給我還來！">
+          <Timing Start="8726" End="8923" />
+        </Line>
+        <Line Text="[C=29]你難道……要把我殺了？">
+          <Timing Start="10190" End="10403" />
+        </Line>
+        <Line Text="[C=37]&lt;I=R=薩赫勒猿人|Sahelanthropus&gt;是我的了">
+          <Timing Start="10823" End="11103" />
+        </Line>
+        <Line Text="[C=37]聽著！">
+          <Timing Start="12186" End="12303" />
+        </Line>
+        <Line Text="或許我是黑暗的居民，但我可不想和你這種&#xD;&#xA;爛人相提並論，叛徒">
+          <Timing Start="12326" End="13076" />
+        </Line>
+        <Line Text="[C=37]你就等著「朋友們」給你應得的報應吧">
+          <Timing Start="13526" End="13886" />
+        </Line>
+        <Line Text="[C=37]把他帶去&lt;I=R=基地|base&gt;">
+          <Timing Start="14353" End="14481" />
+        </Line>
+        <Line Text="[C=127]遵命。將艾默里奇送往基地營區後，&#xD;&#xA;就會回到崗位">
+          <Timing Start="14486" End="14853" />
+        </Line>
+        <Line Text="[C=128]這裡將會關閉，&#xD;&#xA;各小組盡快撤退">
+          <Timing Start="14956" End="15303" />
+        </Line>
+        <Line Text="[C=37]他還有用處">
+          <Timing Start="15463" End="15750" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1397688903" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="目標就在基地營區裡面">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1406902563" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="9年前，我們邀請核武調查團進入母基地">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1407395883" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text="你是……？">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1412923834" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1426185626" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，你要使用「二足步行兵器」&#xD;&#xA;離開這個地方嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1440825971" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="找出他並回收">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1441091915" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text="薩赫勒猿人？">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="怎麼會？！" />
+      </Lines>
+    </Entry>
+    <Entry Id="1462224907" Priority="29" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="瑟拉克發電廠……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1482060941" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1496391459" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="一定要回收">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1511165899" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="你到基地營區了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1513389244" Priority="2" Flags="1024" CharacterId="125" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=史內克|Snake&gt;……？">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1520623843" Priority="2" Flags="1024" CharacterId="37" AdditionalLength="0">
+      <Lines>
+        <Line Text="博士，">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="你果然跟我想的一樣沒用" />
+      </Lines>
+    </Entry>
+    <Entry Id="1532422629" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text="那只是&lt;I=R=機器|A.I.&gt;">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1533153922" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1551854951" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text="直立型二足步行武器">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="用靈長類來比喻的話，就是「薩赫勒猿人」" />
+      </Lines>
+    </Entry>
+    <Entry Id="1652135584" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text="這和說好的不一樣！">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1676590657" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1680672752" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="秘密和Cipher合作">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1698806028" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="如果不甩掉那個玩意，&#xD;&#xA;直昇機會被擊落的">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1700839387" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="好，我讓直昇機降落">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1713200246" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="現在應該專心回收艾默里奇">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1716317741" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="那是9年來我一直在追緝的目標">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1723870802" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="一切按照計畫">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="現在把他帶回母基地" />
+      </Lines>
+    </Entry>
+    <Entry Id="1735582090" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="……似乎是因為資金轉而流到中非">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1742935722" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="……只有你不一樣">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1751333891" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="他替蘇聯開發二足步行兵器……？">
+          <Timing Start="0" End="287" />
+        </Line>
+        <Line Text="如果這是事實……">
+          <Timing Start="380" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1779160332" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="那個東西正在走路……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1808295790" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="想辦法從那裡撤退">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1825607969" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text="我來啟動。快把這個拿掉">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1833116861" Priority="2" Flags="1024" CharacterId="37" AdditionalLength="0">
+      <Lines>
+        <Line Text="把你的「腿」給我還來！">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1885421497" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text="讓我待在這裡，我需要保護！">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1899508805" Priority="2" Flags="1024" CharacterId="127" AdditionalLength="0">
+      <Lines>
+        <Line Text="遵命。將艾默里奇送往基地營區後，&#xD;&#xA;就會回到崗位">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1904186907" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="現在最好還是保持距離">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1910844766" Priority="29" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="入口在哪裡……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1919477430" Priority="29" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="艾默里奇就在這裡">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1935299007" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=29]……為什麼懷疑我？&#xD;&#xA;我做了什麼？我是你們這邊的！">
+          <Timing Start="2033" End="2530" />
+        </Line>
+        <Line Text="[C=29]怎麼不問問他？">
+          <Timing Start="2673" End="2840" />
+        </Line>
+        <Line Text="[C=29]米勒9年前曾經和Cipher接觸">
+          <Timing Start="3713" End="3991" />
+        </Line>
+        <Line Text="那時候他們就聯手了！">
+          <Timing Start="4037" End="4203" />
+        </Line>
+        <Line Text="[C=29]&lt;I=R=史內克|Snake&gt;，他才是叛徒！">
+          <Timing Start="4326" End="4490" />
+        </Line>
+        <Line Text="[C=29]那是什麼？">
+          <Timing Start="4656" End="4773" />
+        </Line>
+        <Line Text="[C=29]更多的自白劑？">
+          <Timing Start="4780" End="4926" />
+        </Line>
+        <Line Text="[C=16]不，是更強的自白劑">
+          <Timing Start="4999" End="5242" />
+        </Line>
+        <Line Text="[C=29]……拜託！">
+          <Timing Start="5245" End="5330" />
+        </Line>
+        <Line Text="[C=29]讓我待在這裡，我需要保護！">
+          <Timing Start="5370" End="5730" />
+        </Line>
+        <Line Text="[C=29]為什麼？！">
+          <Timing Start="6933" End="7146" />
+        </Line>
+        <Line Text="[C=15]……只有你不一樣">
+          <Timing Start="7156" End="7300" />
+        </Line>
+        <Line Text="[C=29]我怎麼了？">
+          <Timing Start="7410" End="7613" />
+        </Line>
+        <Line Text="[C=15]我們都失去了某些事物……">
+          <Timing Start="7826" End="7976" />
+        </Line>
+        <Line Text="[C=29]什麼……？">
+          <Timing Start="7950" End="8066" />
+        </Line>
+        <Line Text="[C=15]只有你沒有">
+          <Timing Start="8146" End="8276" />
+        </Line>
+        <Line Text="[C=29]拜託……">
+          <Timing Start="9730" End="9896" />
+        </Line>
+        <Line Text="[C=29]不要……">
+          <Timing Start="10013" End="10116" />
+        </Line>
+        <Line Text="[C=15]自白劑沒有用">
+          <Timing Start="14530" End="14706" />
+        </Line>
+        <Line Text="[C=15]他要不是做過增加代謝酵素的手術……">
+          <Timing Start="14813" End="15176" />
+        </Line>
+        <Line Text="[C=15]……就是接受過&lt;I=R=基因療法|gene therapy&gt;。">
+          <Timing Start="15266" End="15570" />
+        </Line>
+        <Line Text="[C=13]他在說什麼？">
+          <Timing Start="15660" End="15756" />
+        </Line>
+        <Line Text="[C=15]這6小時都講一樣的話">
+          <Timing Start="15883" End="16090" />
+        </Line>
+        <Line Text="[C=15]「9年前，我不知道核武調查團是假的」">
+          <Timing Start="16210" End="16576" />
+        </Line>
+        <Line Text="[C=15]「之後Cipher威脅我替他們進行研究」">
+          <Timing Start="16693" End="17043" />
+        </Line>
+        <Line Text="[C=13]你覺得他有涉入嗎？">
+          <Timing Start="17126" End="17296" />
+        </Line>
+        <Line Text="[C=15]我認為有，">
+          <Timing Start="17496" End="17593" />
+        </Line>
+        <Line Text="但還沒有證據  ">
+          <Timing Start="17727" End="17851" />
+        </Line>
+        <Line Text="[C=15]你之後聽聽這個">
+          <Timing Start="17976" End="18113" />
+        </Line>
+        <Line Text="[C=13]我們需要證據才能「定罪」">
+          <Timing Start="18480" End="18693" />
+        </Line>
+        <Line Text="[C=13]繼續盯著他">
+          <Timing Start="18873" End="19006" />
+        </Line>
+        <Line Text="[C=13]先不要讓其他人知道他在這裡">
+          <Timing Start="19046" End="19196" />
+        </Line>
+        <Line Text="[C=15]我們會讓他在裡頭繼續進行研究">
+          <Timing Start="19373" End="19596" />
+        </Line>
+        <Line Text="[C=15]這是為了他好">
+          <Timing Start="19726" End="19870" />
+        </Line>
+        <Line Text="資深的人員會要他付出代價，">
+          <Timing Start="19942" End="20104" />
+        </Line>
+        <Line Text="要是讓他到外面，無法保證他能活命  ">
+          <Timing Start="20176" End="20410" />
+        </Line>
+        <Line Text="[C=16]Boss！">
+          <Timing Start="20710" End="20783" />
+        </Line>
+        <Line Text="[C=16]他說了很有意思的事">
+          <Timing Start="21403" End="21570" />
+        </Line>
+        <Line Text="[C=16]為何他們會中止在阿富汗的研究……">
+          <Timing Start="21596" End="21920" />
+        </Line>
+        <Line Text="[C=16]……似乎是因為資金轉而流到中非">
+          <Timing Start="21956" End="22283" />
+        </Line>
+        <Line Text="[C=16]他說：「Cipher">
+          <Timing Start="22316" End="22393" />
+        </Line>
+        <Line Text="在非洲">
+          <Timing Start="22397" End="22571" />
+        </Line>
+        <Line Text="進行新研究」">
+          <Timing Start="22578" End="22650" />
+        </Line>
+        <Line Text="[C=13]非洲？">
+          <Timing Start="22746" End="22833" />
+        </Line>
+        <Line Text="[C=13]是什麼研究？">
+          <Timing Start="22943" End="23066" />
+        </Line>
+        <Line Text="[C=16]艾默里奇不知道詳細情形，&#xD;&#xA;但他提到的一件事確實說得通">
+          <Timing Start="23676" End="24056" />
+        </Line>
+        <Line Text="[C=16]只靠薩赫勒猿人，&#xD;&#xA;不可能掀起&lt;I=R=軍事革命|RMA&gt;">
+          <Timing Start="24156" End="24493" />
+        </Line>
+        <Line Text="[C=16]他宣稱他們在非洲製造的東西，&#xD;&#xA;就是缺少的那塊拼圖──">
+          <Timing Start="24510" End="24816" />
+        </Line>
+        <Line Text="[C=16]一種「超越合金機甲的武器」">
+          <Timing Start="24873" End="25176" />
+        </Line>
+        <Line Text="[C=13]表示那並不只是另一個核武">
+          <Timing Start="25580" End="25800" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1937773549" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="要不要對敵軍逼供看看？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1956591782" Priority="2" Flags="1024" CharacterId="37" AdditionalLength="0">
+      <Lines>
+        <Line Text="你跟你這位朋友就一起死吧！">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1976438814" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="小心一點">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1985829458" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1988035095" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="我可是有成串的問題等著他解答">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1989948252" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="非洲？">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1996230695" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="帶著艾默里奇前往&lt;I=R=降落區|LZ&gt;">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2004692024" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=29]我來啟動。快把這個拿掉">
+          <Timing Start="1346" End="1583" />
+        </Line>
+        <Line Text="[C=29]好……">
+          <Timing Start="2080" End="2180" />
+        </Line>
+        <Line Text="[C=29]這只能單人乘坐，我會……">
+          <Timing Start="2706" End="2850" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2014582668" Priority="2" Flags="1024" CharacterId="37" AdditionalLength="0">
+      <Lines>
+        <Line Text="聽著！">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="或許我是黑暗的居民，但我可不想和你這種&#xD;&#xA;爛人相提並論，叛徒" />
+      </Lines>
+    </Entry>
+    <Entry Id="2057404767" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，">
+          <Timing Start="0" End="52" />
+        </Line>
+        <Line Text="艾默里奇想要逃離東方陣營">
+          <Timing Start="106" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2064854258" Priority="29" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="是蘇聯軍基地營區">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2072902603" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="我已經在地圖上標記地點">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2090945520" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="恐怕他也是9年前那起事件的主謀">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2097092176" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="只靠薩赫勒猿人，&#xD;&#xA;不可能掀起&lt;I=R=軍事革命|RMA&gt;">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2136672553" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="還有很長一段路要走">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2141743339" Priority="2" Flags="1024" CharacterId="37" AdditionalLength="0">
+      <Lines>
+        <Line Text="你就等著「朋友們」給你應得的報應吧">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2193848901" Priority="2" Flags="1024" CharacterId="127" AdditionalLength="0">
+      <Lines>
+        <Line Text="通聯紀錄分析完畢&#xD;&#xA;他曾經跟Big Boss聯絡過">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2194951686" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2206717281" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="艾默里奇博士會在哪裡呢……？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2217258783" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="艾默里奇所在的研究設施，&#xD;&#xA;就是北邊的&lt;I=R=拱頂|vault&gt;建築">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2221239420" Priority="2" Flags="1024" CharacterId="37" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=薩赫勒猿人|Sahelanthropus&gt;是我的了">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2239394545" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="但是他應該已經和&lt;I=R=瑟羅|Zero&gt;斷絕關係了……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2242142938" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="艾默里奇還在那裡嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2242903884" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text="">
+          <Timing Start="1485" End="1623" />
+        </Line>
+        <Line Text="[C=29]薩赫勒猿人？">
+          <Timing Start="3266" End="3426" />
+        </Line>
+        <Line Text="怎麼會？！">
+          <Timing Start="3454" End="3526" />
+        </Line>
+        <Line Text="[C=16]那就是他替蘇聯打造的合金機甲啊……">
+          <Timing Start="3556" End="3800" />
+        </Line>
+        <Line Text="[C=29]這怎麼可能，它不可能有辦法運作！">
+          <Timing Start="3803" End="4080" />
+        </Line>
+        <Line Text="[C=37]博士，">
+          <Timing Start="4110" End="4198" />
+        </Line>
+        <Line Text="你果然跟我想的一樣沒用">
+          <Timing Start="4249" End="4526" />
+        </Line>
+        <Line Text="[C=37]這才是真正的薩赫勒猿人">
+          <Timing Start="4606" End="4972" />
+        </Line>
+        <Line Text="[C=37]你跟你這位朋友就一起死吧！">
+          <Timing Start="5219" End="5627" />
+        </Line>
+        <Line Text="[C=37]看吧！">
+          <Timing Start="5754" End="5877" />
+        </Line>
+        <Line Text="今天起，武器學會了如何起身行走！">
+          <Timing Start="5916" End="6378" />
+        </Line>
+        <Line Text=" ">
+          <Timing Start="8906" End="8983" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2269358624" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="目標應該在基地營區某處">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2327847402" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="打算睡到什麼時候？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2328002760" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="那是他沒有錯">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2330831107" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，我變更了&lt;I=R=降落區|LZ&gt;">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2353715913" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text="米勒9年前曾經和Cipher接觸">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="那時候他們就聯手了！" />
+      </Lines>
+    </Entry>
+    <Entry Id="2401540101" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="如果沒有動力，就沒有辦法行走">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2409299134" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="二足步行兵器……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2414104863" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們懷疑他9年前涉嫌協助Cipher&#xD;&#xA;攻擊母基地">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2415100303" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="直昇機一著陸，就立刻登機">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2438405475" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="回收想要逃亡的科學家&#xD;&#xA;艾默里奇">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2439007698" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="利用直昇機的&lt;I=R=機槍|minigun&gt;！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2442062695" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="只有他才知道這種武器的詳細性能">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2466472585" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="為何他們會中止在阿富汗的研究……">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2493831075" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="就是&lt;I=R=奇愛|Strangelove&gt;製作的那些……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2510723121" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="Cipher似乎設法使計讓&#xD;&#xA;蘇聯軍開發這種武器">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2516457334" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="艾默里奇的步行裝置停了，&#xD;&#xA;根本不能走">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2521071367" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="現在你就專注在任務上">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2521672867" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="艾默里奇不知道詳細情形，&#xD;&#xA;但他提到的一件事確實說得通">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2522377066" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text="這只能單人乘坐，我會……">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2526000664" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="先不要讓其他人知道他在這裡">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2534066922" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="在洞窟深處消失的兵器，&#xD;&#xA;還有跟它一起的男人……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2535554168" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text="我怎麼了？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2538420004" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="他就是Cipher的攻擊部隊&#xD;&#xA;「XOF」的指揮官">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2578861583" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="我會調查看看">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2582652924" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="讓他們進來基地的是艾默里奇">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2589862249" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="想辦法跟目標接觸">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2615844949" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="好，我會派支援直昇機到附近">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2623047348" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="他現在似乎在瑟拉克發電廠">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2652778659" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，在抵達&lt;I=R=降落區|LZ&gt;之前，&#xD;&#xA;把敵人全都甩掉">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2658089665" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="那種A.I.過去曾裝在無人機上……">
+          <Timing Start="0" End="323" />
+        </Line>
+        <Line Text="大概就是和哺乳類莢艙融合的爬蟲類莢艙">
+          <Timing Start="364" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2675799187" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text="怎麼不問問他？">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2706373891" Priority="2" Flags="1024" CharacterId="37" AdditionalLength="0">
+      <Lines>
+        <Line Text="誰說要A.I.了？">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="10年前&lt;I=R=寇曼|Coldman&gt;就是敗在這一點" />
+      </Lines>
+    </Entry>
+    <Entry Id="2746463610" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=史內克|Snake&gt;？">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2771002056" Priority="2" Flags="1024" CharacterId="37" AdditionalLength="0">
+      <Lines>
+        <Line Text="這才是真正的薩赫勒猿人">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2779395437" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="他宣稱他們在非洲製造的東西，&#xD;&#xA;就是缺少的那塊拼圖──">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2785462497" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss！">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2815943304" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="是蘇聯製的合金機甲？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2850259663" Priority="29" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="艾默里奇似乎就在那座設施裡">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2879199773" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，跟他接觸">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2888089381" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="那個消失在洞窟裡的巨大兵器">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2904928432" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text="這怎麼可能，它不可能有辦法運作！">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2952551811" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="不然會墜機的！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2954896632" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text="等一下！">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2965001030" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="在又搞丟他之前，得先去問出真相">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2973979213" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="前往&lt;I=R=降落區|LZ&gt;！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2975891134" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text="就算如此，但如果要當作有人機，&#xD;&#xA;還需要改良姿態控制">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2986136654" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text="拜託……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3007765595" Priority="29" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，其他事情之後再說">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3022331831" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="那個骷髏臉的男人……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3030353517" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="但核武調查團只是個幌子，&#xD;&#xA;那其實是Cipher的攻擊部隊！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3043330007" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="他在說什麼？">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3081378600" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="你能悄悄過去，不被發現嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3083614995" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text="它還無法運作">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3091370824" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="記住，那裡是敵人的根據地">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3096248545" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="在那之後，他就人間蒸發了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3099013464" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="那是蘇聯軍的主根據地">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3104201746" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="前往瑟拉克發電廠，&#xD;&#xA;與艾默里奇接觸">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3121476697" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="趕快把艾默里奇帶回母基地">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3147523977" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="只能由你直接把他搬到直昇機了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3166867867" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="艾默里奇……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3182099025" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="你之後聽聽這個">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3189611290" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=29]直立型二足步行武器">
+          <Timing Start="443" End="637" />
+        </Line>
+        <Line Text="用靈長類來比喻的話，就是「薩赫勒猿人」">
+          <Timing Start="680" End="969" />
+        </Line>
+        <Line Text="[C=29]沒有我，他們怎麼有辦法完成？">
+          <Timing Start="1003" End="1241" />
+        </Line>
+        <Line Text="[C=15]剩下的回基地再說">
+          <Timing Start="1291" End="1437" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3222412871" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="艾默里奇的腿……">
+          <Timing Start="0" End="120" />
+        </Line>
+        <Line Text="裝著某種步行裝置嗎？">
+          <Timing Start="171" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3235802847" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="喂，趕快坐上直昇機！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3263869332" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text="……為什麼懷疑我？&#xD;&#xA;我做了什麼？我是你們這邊的！">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3268913815" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="只有你沒有">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3270241515" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="那就是他替蘇聯打造的合金機甲啊……">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3282141772" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="這6小時都講一樣的話">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3292307315" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="是什麼研究？">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3306071480" Priority="29" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="先前往這個發電廠">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3306191541" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，看到了嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3311273764" Priority="2" Flags="1024" CharacterId="125" AdditionalLength="0">
+      <Lines>
+        <Line Text="你是誰？">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3364942125" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，現在以接觸艾默里奇為優先">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3378865226" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="表示那並不只是另一個核武">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3379626392" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="麻煩「活捉」他">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3402847690" Priority="2" Flags="1024" CharacterId="37" AdditionalLength="0">
+      <Lines>
+        <Line Text="把他帶去&lt;I=R=基地|base&gt;">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3415190003" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3430156460" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="剛才的男人就是艾默里奇，&#xD;&#xA;這一次要回收的目標">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3461093600" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="不過若處於戰鬥狀態，門好像會上鎖">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3473644010" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="他研究機器人學，&#xD;&#xA;是專精二足步行技術的科學家">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3481192983" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="讓我聽聽他有什麼話要說">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3531448367" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="目標被移送到蘇聯的基地營區了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3537602956" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="以回收艾默里奇為優先">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3538324962" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="他說了很有意思的事">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3549463248" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="繼續盯著他">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3552391372" Priority="2" Flags="1024" CharacterId="37" AdditionalLength="0">
+      <Lines>
+        <Line Text="知道了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3554664763" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="用富爾頓回收不夠安全">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3595606403" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="回收目標艾默里奇">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3596723328" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="艾默里奇應該就在基地某處">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3606683685" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="不行。我們不能信任他">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3665882718" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="前往基地營區吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3677136497" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text="住手！把腿還給我！">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3678424399" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="還有那個整張臉都是骷髏的男人">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3730569794" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="帶著艾默里奇前往&lt;I=R=降落區|LZ&gt;">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3738250323" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="我認為有，">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="但還沒有證據  " />
+      </Lines>
+    </Entry>
+    <Entry Id="3740644973" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text="不要……">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3752267072" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="一種「超越合金機甲的武器」">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3758616989" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="等我們問出所有情報之後再說">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3762511797" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="把他回收到母基地">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3763633718" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="「9年前，我不知道核武調查團是假的」">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3764575550" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="快離開那裡，Boss">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3778920927" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們不需要他的發條玩具">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3808707505" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="博士似乎在北邊的研究機構裡">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3826251591" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，你想想看">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3826722188" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="他說：「Cipher">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="在非洲" />
+        <Line Text="進行新研究」" />
+      </Lines>
+    </Entry>
+    <Entry Id="3854164820" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="不行，直昇機沒辦法靠近">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3867081138" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="他看起來似乎不能行動">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3881592115" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3907379162" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="甩開那個">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3929556428" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Cipher能夠從中獲得什麼好處？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3989544340" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="「艾默里奇博士」">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4008870902" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="他應該就在蘇聯軍基地營區的&#xD;&#xA;某個地方">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4021468528" Priority="2" Flags="1024" CharacterId="128" AdditionalLength="0">
+      <Lines>
+        <Line Text="這裡將會關閉，&#xD;&#xA;各小組盡快撤退">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4052489601" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="如果他現在死掉，我們會很傷腦筋">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4082495219" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="你得把他帶回來">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4099806856" Priority="2" Flags="1024" CharacterId="37" AdditionalLength="0">
+      <Lines>
+        <Line Text="他還有用處">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4114115147" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="活捉艾默里奇並回收">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4115997258" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們需要證據才能「定罪」">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4120149851" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="算了，現在以回收艾默里奇為優先">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4126250362" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="他要不是做過增加代謝酵素的手術……">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4129642820" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="別管艾默里奇">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4159986770" Priority="25" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="利用遮蔽物前進">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4162311432" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="和洞窟裡的是同一型嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4171861246" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="不，是更強的自白劑">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4183253201" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="看來不用多久就能當作實戰配備來運用了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4227364995" Priority="2" Flags="1024" CharacterId="29" AdditionalLength="0">
+      <Lines>
+        <Line Text="喂！">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4236000994" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們都失去了某些事物……">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4278128544" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="在那裡。步行機甲">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4278817189" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="自白劑沒有用">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+  </Entries>
+</SubpFile>

@@ -1,0 +1,557 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SubpFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Entries>
+    <Entry Id="273071819" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們為什麼還在這裡？">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="384274614" Priority="1" Flags="768" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="來找我吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="514231084" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="讓他們說">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="534987346" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="而我過去曾寄生其中，仰賴&lt;I=R=瑟羅|Zero&gt;的權力維生">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="702588286" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="天曉得現在他們的規模有多大了？">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="742781049" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="我不知道要花上多久，">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="825187955" Priority="2" Flags="1024" CharacterId="28" AdditionalLength="0">
+      <Lines>
+        <Line Text="接近母基地">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="859075084" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="你也感覺得到吧？">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="903233449" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="吞噬途中遇到的一切……">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="不斷地變大……" />
+      </Lines>
+    </Entry>
+    <Entry Id="929702355" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="奪回我們所失去的一切">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="987147643" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="那我該做什麼？">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1130134918" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1212585914" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=阿和|Kaz&gt;……">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1475829601" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="就算必須舔拭戰場上沾染鮮血的泥巴也在所不辭">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="一切都是為了復仇" />
+      </Lines>
+    </Entry>
+    <Entry Id="1485625996" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="直到達成目的之前……">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="都不會善罷干休" />
+      </Lines>
+    </Entry>
+    <Entry Id="1506975226" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們之所以籌募資金和人力，&#xD;&#xA;都只是為了對抗Cipher">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1540592873" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="那是一個凌駕在國家之上的團體……就連美國也不例外">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1618125440" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="難道只是為了承受痛苦？">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1850572725" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="想要把人才帶到基地來，就得用這個……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1911888223" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="畢竟天堂從來就不是為我這種人準備的">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1912310850" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="這叫「富爾頓回收裝置」">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2033433192" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss……？">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2163162532" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Cipher……仍在持續成長">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2166114916" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="告訴我吧。就像以前那樣">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2307050511" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2375375468" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="每天晚上，">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="我都能感覺到我的腳和手臂……" />
+        <Line Text="甚至是每一個指尖……" />
+      </Lines>
+    </Entry>
+    <Entry Id="2434516421" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="但我會讓它變得比之前的母基地更大、更好">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2440912298" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="情況不一樣了，Boss">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2465689369" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="以及我所失去的戰友們……">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="一直刺痛著我" />
+      </Lines>
+    </Entry>
+    <Entry Id="2502709157" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="讓我們打倒Cipher吧，Boss">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="你有能力建立一支辦得到這件事的軍隊" />
+      </Lines>
+    </Entry>
+    <Entry Id="2571239457" Priority="1" Flags="768" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，我有重要的事情要找你討論">
+          <Timing Start="0" End="180" />
+        </Line>
+        <Line Text="和營運母基地有關">
+          <Timing Start="190" End="363" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2783604446" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="新的母基地">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2842045987" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="是我和Cipher扯上關係的">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2960185589" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="一直到阿富汗……">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2980329997" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2981980779" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="如今你已醒來，&#xD;&#xA;我們將不再是以垃圾堆為家的野狗">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="我們是&lt;I=R=鑽石犬|Diamond Dogs&gt;" />
+      </Lines>
+    </Entry>
+    <Entry Id="3087878610" Priority="2" Flags="1024" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=16]想要把人才帶到基地來，就得用這個……">
+          <Timing Start="716" End="986" />
+        </Line>
+        <Line Text="[C=16]這叫「富爾頓回收裝置」">
+          <Timing Start="1116" End="1290" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3143621024" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3147967352" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="在戰場上當了9年的流浪狗……">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="但那只到今天為止了" />
+      </Lines>
+    </Entry>
+    <Entry Id="3155740603" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="我所失去的身體部位……">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3205139470" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="既非為了大義，也非為了正義">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3301727876" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="如同他們還在那裡一般">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3345782759" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=史內克|Snake&gt;……">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3351141792" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="我知道 ">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="我已經是個惡魔了……" />
+      </Lines>
+    </Entry>
+    <Entry Id="3442505147" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="我要從他們手中奪回我們的過去……">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3511008765" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=阿和|Kaz&gt;……">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3541684875" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=15]&lt;I=R=史內克|Snake&gt;……">
+          <Timing Start="250" End="395" />
+        </Line>
+        <Line Text="[C=15]我們為什麼還在這裡？">
+          <Timing Start="763" End="913" />
+        </Line>
+        <Line Text="[C=15]難道只是為了承受痛苦？">
+          <Timing Start="1060" End="1226" />
+        </Line>
+        <Line Text="[C=15]每天晚上，">
+          <Timing Start="1316" End="1438" />
+        </Line>
+        <Line Text="我都能感覺到我的腳和手臂……">
+          <Timing Start="1522" End="1909" />
+        </Line>
+        <Line Text="甚至是每一個指尖……">
+          <Timing Start="1959" End="2140" />
+        </Line>
+        <Line Text="[C=15]我所失去的身體部位……">
+          <Timing Start="2343" End="2530" />
+        </Line>
+        <Line Text="[C=15]以及我所失去的戰友們……">
+          <Timing Start="2590" End="2774" />
+        </Line>
+        <Line Text="一直刺痛著我">
+          <Timing Start="2887" End="3093" />
+        </Line>
+        <Line Text="[C=15]如同他們還在那裡一般">
+          <Timing Start="3170" End="3413" />
+        </Line>
+        <Line Text="[C=15]你也感覺得到吧？">
+          <Timing Start="3556" End="3753" />
+        </Line>
+        <Line Text="[C=15]是我和Cipher扯上關係的">
+          <Timing Start="3790" End="4036" />
+        </Line>
+        <Line Text="[C=15]那是一個凌駕在國家之上的團體……就連美國也不例外">
+          <Timing Start="4036" End="4346" />
+        </Line>
+        <Line Text="[C=15]而我過去曾寄生其中，仰賴&lt;I=R=瑟羅|Zero&gt;的權力維生">
+          <Timing Start="4433" End="4846" />
+        </Line>
+        <Line Text="[C=15]他們一路從賽普勒斯開始追殺你……">
+          <Timing Start="5740" End="5916" />
+        </Line>
+        <Line Text="[C=15]一直到阿富汗……">
+          <Timing Start="6026" End="6193" />
+        </Line>
+        <Line Text="[C=15]Cipher……仍在持續成長">
+          <Timing Start="6296" End="6680" />
+        </Line>
+        <Line Text="[C=15]吞噬途中遇到的一切……">
+          <Timing Start="6773" End="7059" />
+        </Line>
+        <Line Text="不斷地變大……">
+          <Timing Start="7160" End="7349" />
+        </Line>
+        <Line Text="[C=15]天曉得現在他們的規模有多大了？">
+          <Timing Start="7583" End="7816" />
+        </Line>
+        <Line Text="[C=15]Boss">
+          <Timing Start="8000" End="8109" />
+        </Line>
+        <Line Text="[C=15]我要從他們手中奪回我們的過去……">
+          <Timing Start="8306" End="8530" />
+        </Line>
+        <Line Text="[C=15]奪回我們所失去的一切">
+          <Timing Start="8566" End="8776" />
+        </Line>
+        <Line Text="[C=15]直到達成目的之前……">
+          <Timing Start="8793" End="8968" />
+        </Line>
+        <Line Text="都不會善罷干休">
+          <Timing Start="9010" End="9143" />
+        </Line>
+        <Line Text="[C=28]接近母基地">
+          <Timing Start="9363" End="9476" />
+        </Line>
+        <Line Text="[C=15]新的母基地">
+          <Timing Start="10403" End="10610" />
+        </Line>
+        <Line Text="[C=15]我不知道要花上多久，">
+          <Timing Start="10820" End="11013" />
+        </Line>
+        <Line Text="[C=15]但我會讓它變得比之前的母基地更大、更好">
+          <Timing Start="11070" End="11423" />
+        </Line>
+        <Line Text="[C=13]&lt;I=R=阿和|Kaz&gt;……">
+          <Timing Start="11763" End="11850" />
+        </Line>
+        <Line Text="[C=13]那我該做什麼？">
+          <Timing Start="11956" End="12116" />
+        </Line>
+        <Line Text="[C=15]Boss……？">
+          <Timing Start="12313" End="12440" />
+        </Line>
+        <Line Text="[C=13]告訴我……">
+          <Timing Start="12530" End="12630" />
+        </Line>
+        <Line Text="[C=13]告訴我吧。就像以前那樣">
+          <Timing Start="12716" End="12873" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3556429548" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="記住，&lt;I=R=阿和|Kaz&gt;">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="這麼做不是為了過去" />
+        <Line Text="我們是為了未來而戰" />
+      </Lines>
+    </Entry>
+    <Entry Id="3658378311" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="他們一路從賽普勒斯開始追殺你……">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3840452810" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="只要有人需要別人替他幹&lt;I=R=髒活|wetwork&gt;，我們就替他服務">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3840459243" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=15]情況不一樣了，Boss">
+          <Timing Start="2464" End="2658" />
+        </Line>
+        <Line Text="[C=15]我們之所以籌募資金和人力，&#xD;&#xA;都只是為了對抗Cipher">
+          <Timing Start="2730" End="3173" />
+        </Line>
+        <Line Text="[C=15]就算必須舔拭戰場上沾染鮮血的泥巴也在所不辭">
+          <Timing Start="3208" End="3527" />
+        </Line>
+        <Line Text="一切都是為了復仇">
+          <Timing Start="3563" End="3728" />
+        </Line>
+        <Line Text="[C=15]只要有人需要別人替他幹&lt;I=R=髒活|wetwork&gt;，我們就替他服務">
+          <Timing Start="3941" End="4291" />
+        </Line>
+        <Line Text="[C=15]既非為了大義，也非為了正義">
+          <Timing Start="4344" End="4744" />
+        </Line>
+        <Line Text="[C=13]&lt;I=R=阿和|Kaz&gt;……">
+          <Timing Start="4890" End="5063" />
+        </Line>
+        <Line Text="[C=15]Cipher令我們墜入地獄……">
+          <Timing Start="5179" End="5404" />
+        </Line>
+        <Line Text="但我們將會墮入比地獄更深的地方">
+          <Timing Start="5594" End="5757" />
+        </Line>
+        <Line Text="[C=13]我知道 ">
+          <Timing Start="5766" End="5864" />
+        </Line>
+        <Line Text="我已經是個惡魔了……">
+          <Timing Start="5957" End="6151" />
+        </Line>
+        <Line Text="[C=13]畢竟天堂從來就不是為我這種人準備的">
+          <Timing Start="6240" End="6420" />
+        </Line>
+        <Line Text="[C=15]在戰場上當了9年的流浪狗……">
+          <Timing Start="8400" End="8717" />
+        </Line>
+        <Line Text="但那只到今天為止了">
+          <Timing Start="8759" End="8932" />
+        </Line>
+        <Line Text="[C=15]如今你已醒來，&#xD;&#xA;我們將不再是以垃圾堆為家的野狗">
+          <Timing Start="9106" End="9538" />
+        </Line>
+        <Line Text="我們是&lt;I=R=鑽石犬|Diamond Dogs&gt;">
+          <Timing Start="9610" End="9775" />
+        </Line>
+        <Line Text="[C=16]讓他們說">
+          <Timing Start="10400" End="10500" />
+        </Line>
+        <Line Text="[C=15]讓我們打倒Cipher吧，Boss">
+          <Timing Start="11060" End="11256" />
+        </Line>
+        <Line Text="你有能力建立一支辦得到這件事的軍隊">
+          <Timing Start="11307" End="11556" />
+        </Line>
+        <Line Text="[C=13]記住，&lt;I=R=阿和|Kaz&gt;">
+          <Timing Start="11620" End="11770" />
+        </Line>
+        <Line Text="這麼做不是為了過去">
+          <Timing Start="11841" End="12028" />
+        </Line>
+        <Line Text="我們是為了未來而戰">
+          <Timing Start="12061" End="12249" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3977525894" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="告訴我……">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4200104135" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Cipher令我們墜入地獄……">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="但我們將會墮入比地獄更深的地方" />
+      </Lines>
+    </Entry>
+  </Entries>
+</SubpFile>

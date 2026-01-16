@@ -1,0 +1,1730 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SubpFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Entries>
+    <Entry Id="10385059" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="但以他的年紀來說，用富爾頓系統回收的風險太高了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="66314137" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="很好，現在就這樣帶著目標脫離&lt;I=R=交戰區|hot zone&gt;">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="74443593" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="我不知道你的手下身上的蟲&#xD;&#xA;會對什麼語言有反應">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="84868960" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="當牠們持續暴露在特定的聲響之下時，">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="便會觸發交配效應" />
+      </Lines>
+    </Entry>
+    <Entry Id="118772518" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="是不是曾經被挖開過？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="126970014" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="牠們會攻擊說特定語言的人">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="135617122" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="他們是實驗的犧牲者">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="156039327" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="沒看見敵人的蹤影">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="166779084" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="在那裡自己多小心，好嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="173380331" Priority="29" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="他們之前恐怕是將那裡偽裝成空屋，&#xD;&#xA;藉此藏匿&lt;I=R=譯碼者|Code Talker&gt;吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="175371486" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="雖然牠可以阻止感染，">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="但你或你手下的人們，" />
+        <Line Text="都將無法生育" />
+      </Lines>
+    </Entry>
+    <Entry Id="212286446" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="牠們可能在裡面了">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="212883389" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="你在做什麼！？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="216537671" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="告訴我要如何對抗這種蟲">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="222427183" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="它的自動加農砲可以把你打成碎片">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="234647010" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="你會來到這裡，">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="也許是&lt;I=R=精靈|ni'ii'shi'a&gt;的指引吧" />
+      </Lines>
+    </Entry>
+    <Entry Id="237692018" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="所有人都靠你了">
+          <Timing Start="0" End="131" />
+        </Line>
+        <Line Text="我們都相信你，Boss">
+          <Timing Start="163" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="243516128" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="離開那陣霧了……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="246310972" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="和&lt;I=R=靜寂|Quiet&gt;一樣">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="283839682" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="他們在哪？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="300145972" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們有好幾個人在那一帶失蹤">
+          <Timing Start="0" End="264" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="301557111" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="牠們會代替宿主的皮膚，">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="在吸取養分的同時，" />
+        <Line Text="賦予宿主力量" />
+      </Lines>
+    </Entry>
+    <Entry Id="314034174" Priority="29" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="洋房有私人武力的士兵在負責看守">
+          <Timing Start="0" End="190" />
+        </Line>
+        <Line Text="真不知道他們從哪裡冒出來的">
+          <Timing Start="243" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="341085537" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們沒有任何他的相關情報">
+          <Timing Start="0" End="143" />
+        </Line>
+        <Line Text="所有紀錄都是一片空白">
+          <Timing Start="169" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="344189781" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="就已經沒救了">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="360872854" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="有辦法治療嗎？">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="373343541" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="目標是被稱為&lt;I=R=譯碼者|Code Talker&gt;的老人">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="383059869" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="譯碼者人在&lt;I=R=盧夫瓦|迷失&gt;溪谷裡&#xD;&#xA;一棟洋房內的某個地方">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="417173483" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="難道……你把它們全都解決掉了！？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="453632357" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="是荒誕的迷信……">
+          <Timing Start="0" End="153" />
+        </Line>
+        <Line Text="還是為了掩人耳目而編造出的一則傳聞？">
+          <Timing Start="216" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="489694704" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="這裡面加了牠們討厭的藥草">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="500755487" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="無論如何，你都得把&lt;I=R=譯碼者|Code Talker&gt;帶回來">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="515532238" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="如果你無法標記他們，&#xD;&#xA;就沒辦法預測他們接下來會從哪裡發動攻擊">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="517616602" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="根據周遭的戒備狀況來推斷，&#xD;&#xA;照理說至少也該有人在巡邏……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="531919497" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="但是，我事前並不曉得">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="那些人遭到感染" />
+      </Lines>
+    </Entry>
+    <Entry Id="574291177" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="如果被他們抓住，你會變成狙擊手的活靶的">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="579933903" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="他們根本沒發現你來過">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="626099283" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="只要他打個噴嚏， ">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="就連美國也會跟著打冷顫" />
+      </Lines>
+    </Entry>
+    <Entry Id="629939105" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="那個&lt;I=R=惡魔之家|Nzo ya Badiabulu&gt;也是為了……">
+          <Timing Start="0" End="299" />
+        </Line>
+        <Line Text="Boss！">
+          <Timing Start="385" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="666318437" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="但他們之中有幾個現在仍舊&lt;I=R=失蹤|MIA&gt;">
+          <Timing Start="0" End="192" />
+        </Line>
+        <Line Text="他們會在哪裡呢……？">
+          <Timing Start="220" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="740932354" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="保持安靜。否則你會有生命危險">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="749274883" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="敵人正在警戒狀態當中">
+          <Timing Start="0" End="147" />
+        </Line>
+        <Line Text="小心點">
+          <Timing Start="147" End="294" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="796665051" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="他們是私人武力「&lt;I=R=零風險保安|Zero Risk Security&gt;」的人">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="808556736" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="我沒辦法違抗他的意思">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="816144847" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="根據你回收的情報小組成員表示，">
+          <Timing Start="0" End="253" />
+        </Line>
+        <Line Text="他知道傳染病的成因……&#xD;&#xA;以及如何治療">
+          <Timing Start="290" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="818475507" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="828038099" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="要不是諜報小組那幾個人，&#xD;&#xA;我們永遠找不到這裡">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="872577132" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="那些傢伙到底躲在哪？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="903587769" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="從這一邊無法開鎖">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="904106070" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="帶著目標脫離&lt;I=R=交戰區|hot zone&gt;">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="906997019" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="前來竊取我的研究成果">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="910649019" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="那裡的地面顏色不太一樣">
+          <Timing Start="109" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="949716837" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="我需要你幫忙">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="997122003" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="可惡！">
+          <Timing Start="0" End="0" />
+        </Line>
+        <Line Text="那些骷髏部隊的傢伙簡直無所不在！" />
+      </Lines>
+    </Entry>
+    <Entry Id="1007719899" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="那麼自然就得">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="由我來負責善後" />
+      </Lines>
+    </Entry>
+    <Entry Id="1016351610" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="可惡……">
+          <Timing Start="0" End="82" />
+        </Line>
+        <Line Text="當地人口中的「鬼魂」搞不好真的存在">
+          <Timing Start="130" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1023053439" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="雖然我想目標也不是&#xD;&#xA;來這裡隱居的……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1086828611" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="你看到他們的車了沒？">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1134434890" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=骷髏臉|Skull Face&gt;……">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1185415271" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="是他們！？">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1189129467" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="在非洲的荒野中&#xD;&#xA;很少會有這種洋房">
+          <Timing Start="0" End="268" />
+        </Line>
+        <Line Text="似乎是某個地方軍閥下令蓋的">
+          <Timing Start="306" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1197670604" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="很好。這樣應該能讓牠們聽不見一陣子">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1204259007" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="不過……">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="這種微生物不只會影響寄生蟲" />
+        <Line Text="就連寄生蟲的宿主也會一併遭到影響" />
+      </Lines>
+    </Entry>
+    <Entry Id="1252213509" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="進而預防感染">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1253029550" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="穿過森林之後會進入一座山谷&#xD;&#xA;他就在谷地深處的一棟洋房裡">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1365827753" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="當地的戒備想必相當森嚴">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1371605738" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="如果她是骷髏部隊的人，附近一定還有其他隊員">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1413831468" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們曾經逮到過一輛他們護衛的車輛&#xD;&#xA;上面的貨物是某種礦石">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1421594427" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1443059625" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="混帳東西……">
+          <Timing Start="0" End="75" />
+        </Line>
+        <Line Text="他們會為此付出代價的">
+          <Timing Start="130" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1482446022" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=117]他們是實驗的犧牲者">
+          <Timing Start="170" End="456" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1500477249" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="太厲害了，Boss">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1526691187" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="但我們若想終結這裡的疫情，&#xD;&#xA;就得查出他知道些什麼">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1536717862" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="它的機槍可以把你打成碎片">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1543194341" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="繼續保持">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1543672760" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="霧……？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1548078932" Priority="29" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="目標就在那洋房裡的某個地方">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1604442213" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="不過……">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1672578877" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=譯碼者|Code Talker&gt;就在那間洋房裡……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1684800227" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="為了這則情報，我們付出了相當高的代價">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1693519623" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="目標「&lt;I=R=譯碼者|Code Talker&gt;」就在那裡">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1697335253" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="這房子還真是蓋得挺漂亮的……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1704602807" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="而且不單只是一個人">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1705046760" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="不過，想要防止牠們繁衍後代，">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="最好的辦法就是保持沉默" />
+      </Lines>
+    </Entry>
+    <Entry Id="1713373697" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss！是骷髏部隊！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1734235965" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="根據當地的傳說，軍閥的鬼魂&#xD;&#xA;仍在洋房附近徘徊，想要伺機報仇">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1756190702" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="總之，趕緊朝洋房去吧。動作快">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="1899558803" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="別說話……">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="否則就死定了" />
+      </Lines>
+    </Entry>
+    <Entry Id="1912800938" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="如果我的「孩子們」">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="破壞了" />
+        <Line Text="世界的&lt;I=R=均衡|hozho&gt;……" />
+      </Lines>
+    </Entry>
+    <Entry Id="1995934091" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="你一定要把他帶回來">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2041880354" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="無論如何，把&lt;I=R=譯碼者|Code Talker&gt;帶回來就對了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2083978203" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=納瓦霍族|Dine&gt;的命運，">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="就掌握在……" />
+        <Line Text="他的手中" />
+      </Lines>
+    </Entry>
+    <Entry Id="2121629504" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="答案就在牠身上帶有的某種微生物">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2121691305" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2146663899" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="難道是骷髏部隊？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2246737679" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="就是他">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="他就是&lt;I=R=譯碼者|Code Talker&gt;" />
+      </Lines>
+    </Entry>
+    <Entry Id="2251717096" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="一旦開始出現症狀，">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="表示幼蟲已經開始侵蝕肺葉" />
+      </Lines>
+    </Entry>
+    <Entry Id="2252560884" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="「民族淨化蟲」……">
+          <Timing Start="0" End="130" />
+        </Line>
+        <Line Text="那就是&lt;I=R=骷髏臉|Skull Face&gt;的目的嗎？">
+          <Timing Start="214" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2272265105" Priority="2" Flags="1024" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="那些&lt;I=R=鈾精礦|yellowcake&gt;……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2280171613" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="我等很久了，&lt;I=R=蛇|tl'iish&gt;">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="還是說，我該叫你&lt;I=R=惡魔|bidee' holoni&gt;？" />
+      </Lines>
+    </Entry>
+    <Entry Id="2297244421" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss，保護好目標">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2318202217" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="目標的重要性相當高，&#xD;&#xA;他很可能和Cipher的研究有關">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2319028087" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="後來那些貨物……">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="那些&lt;I=R=金屬古菌|metallic archaea&gt;怎麼了？" />
+      </Lines>
+    </Entry>
+    <Entry Id="2329489950" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="鑰匙孔被堵住了……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2343525513" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="小心點……">
+          <Timing Start="0" End="107" />
+        </Line>
+        <Line Text="那個女的身上的裝備相當精良">
+          <Timing Start="140" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2400908805" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="用直昇機或乾脆走陸路把他帶離&lt;I=R=交戰區|hot zone&gt;吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2404669559" Priority="29" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="但如今他在這裡的消息已經傳出去，">
+          <Timing Start="0" End="177" />
+        </Line>
+        <Line Text="就沒有必要偷偷摸摸地了">
+          <Timing Start="218" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2428386989" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="你可以就這樣避開她……&#xD;&#xA;或者趁機偷襲">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2439903967" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="那難道是……？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2473423370" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="坐下">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2510274010" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="你成功確保目標了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2516756972" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2552209703" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="看來已經進入警戒狀態了……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2558327553" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="他打算讓除了英語以外的語言都從地表上消失！！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2582681607" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="似乎是在保護目標的樣子">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2596850259" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="狙擊手！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2600449890" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="他們察覺剛才那場戰鬥了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2611152914" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text=" ">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2614827952" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="要是他死了，母基地也會完蛋的">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2621991917" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="你得沿著遮蔽物前進了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2653010997" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="把他找出來">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2690709387" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=117]我等很久了，&lt;I=R=蛇|tl'iish&gt;">
+          <Timing Start="2756" End="3063" />
+        </Line>
+        <Line Text="還是說，我該叫你&lt;I=R=惡魔|bidee' holoni&gt;？">
+          <Timing Start="3103" End="3383" />
+        </Line>
+        <Line Text="[C=15]就是他">
+          <Timing Start="5056" End="5158" />
+        </Line>
+        <Line Text="他就是&lt;I=R=譯碼者|Code Talker&gt;">
+          <Timing Start="5212" End="5345" />
+        </Line>
+        <Line Text="[C=13]看起來很眼熟嗎？">
+          <Timing Start="5440" End="5540" />
+        </Line>
+        <Line Text="[C=13]我手下的人感染了那玩意。要怎樣才能治──">
+          <Timing Start="5936" End="6097" />
+        </Line>
+        <Line Text="[C=117]別說話……">
+          <Timing Start="6099" End="6277" />
+        </Line>
+        <Line Text="否則就死定了">
+          <Timing Start="6345" End="6464" />
+        </Line>
+        <Line Text="[C=13]你在說什──">
+          <Timing Start="6549" End="6579" />
+        </Line>
+        <Line Text="[C=117]牠們可能在裡面了">
+          <Timing Start="6578" End="6735" />
+        </Line>
+        <Line Text="[C=117]保持安靜。否則你會有生命危險">
+          <Timing Start="6956" End="7236" />
+        </Line>
+        <Line Text="[C=117]坐下">
+          <Timing Start="7410" End="7483" />
+        </Line>
+        <Line Text="[C=117]你的手下感染的是一種寄生蟲">
+          <Timing Start="7950" End="8216" />
+        </Line>
+        <Line Text="[C=117]這是牠的幼蟲">
+          <Timing Start="8333" End="8480" />
+        </Line>
+        <Line Text="[C=117]牠們會鑽進人類的咽喉，&#xD;&#xA;附著在聲帶上">
+          <Timing Start="8635" End="9094" />
+        </Line>
+        <Line Text="牠們可以完美無瑕地&#xD;&#xA;針對宿主的聲帶黏膜進行擬態">
+          <Timing Start="9177" End="9534" />
+        </Line>
+        <Line Text="兩者間完全分不出差別">
+          <Timing Start="9642" End="9830" />
+        </Line>
+        <Line Text="[C=117]成長為成體之後，">
+          <Timing Start="9886" End="10046" />
+        </Line>
+        <Line Text="牠們便會尋找伴侶">
+          <Timing Start="10104" End="10206" />
+        </Line>
+        <Line Text="[C=117]當牠們持續暴露在特定的聲響之下時，">
+          <Timing Start="10240" End="10574" />
+        </Line>
+        <Line Text="便會觸發交配效應">
+          <Timing Start="10578" End="10726" />
+        </Line>
+        <Line Text="[C=117]之後生下的大量幼蟲，">
+          <Timing Start="10733" End="10864" />
+        </Line>
+        <Line Text="會以宿主的肺作為食物……">
+          <Timing Start="10874" End="11143" />
+        </Line>
+        <Line Text="[C=117]導致宿主死亡">
+          <Timing Start="11233" End="11332" />
+        </Line>
+        <Line Text="[C=117]而所謂「特定的聲響」……">
+          <Timing Start="11666" End="11830" />
+        </Line>
+        <Line Text="[C=117]就是「語言」">
+          <Timing Start="12656" End="12820" />
+        </Line>
+        <Line Text="[C=117]牠們會攻擊說特定語言的人">
+          <Timing Start="12916" End="13266" />
+        </Line>
+        <Line Text="[C=117]而且不單只是一個人">
+          <Timing Start="13373" End="13520" />
+        </Line>
+        <Line Text="[C=117]我不知道你的手下身上的蟲&#xD;&#xA;會對什麼語言有反應">
+          <Timing Start="13670" End="14130" />
+        </Line>
+        <Line Text="[C=117]不過，想要防止牠們繁衍後代，">
+          <Timing Start="14253" End="14587" />
+        </Line>
+        <Line Text="最好的辦法就是保持沉默">
+          <Timing Start="14611" End="14773" />
+        </Line>
+        <Line Text="[C=117]這裡面加了牠們討厭的藥草">
+          <Timing Start="14870" End="15236" />
+        </Line>
+        <Line Text="[C=117]很好。這樣應該能讓牠們聽不見一陣子">
+          <Timing Start="16363" End="16963" />
+        </Line>
+        <Line Text="[C=117]你為自己爭取到了一點時間">
+          <Timing Start="16991" End="17277" />
+        </Line>
+        <Line Text="可以開口了">
+          <Timing Start="17317" End="17407" />
+        </Line>
+        <Line Text="[C=13]有辦法治療嗎？">
+          <Timing Start="17656" End="17813" />
+        </Line>
+        <Line Text="[C=117]一旦開始出現症狀，">
+          <Timing Start="18026" End="18233" />
+        </Line>
+        <Line Text="表示幼蟲已經開始侵蝕肺葉">
+          <Timing Start="18264" End="18620" />
+        </Line>
+        <Line Text="[C=117]到了這個階段……">
+          <Timing Start="18690" End="18803" />
+        </Line>
+        <Line Text="[C=117]就已經沒救了">
+          <Timing Start="19036" End="19230" />
+        </Line>
+        <Line Text="[C=117]有一個辦法可以抑止發作，">
+          <Timing Start="19455" End="19693" />
+        </Line>
+        <Line Text="[C=117]進而預防感染">
+          <Timing Start="19754" End="19959" />
+        </Line>
+        <Line Text="[C=13]我需要你幫忙">
+          <Timing Start="21073" End="21246" />
+        </Line>
+        <Line Text="[C=117]那個人偷走了我封存起來的蟲……">
+          <Timing Start="21434" End="21720" />
+        </Line>
+        <Line Text="迫使我為他做了那些可怕的事……">
+          <Timing Start="21748" End="22064" />
+        </Line>
+        <Line Text="[C=13]&lt;I=R=骷髏臉|Skull Face&gt;……">
+          <Timing Start="22336" End="22446" />
+        </Line>
+        <Line Text="[C=117]只要他打個噴嚏， ">
+          <Timing Start="22673" End="22893" />
+        </Line>
+        <Line Text="就連美國也會跟著打冷顫">
+          <Timing Start="22916" End="23076" />
+        </Line>
+        <Line Text="[C=117]我沒辦法違抗他的意思">
+          <Timing Start="23130" End="23293" />
+        </Line>
+        <Line Text="[C=117]&lt;I=R=納瓦霍族|Dine&gt;的命運，">
+          <Timing Start="23413" End="23514" />
+        </Line>
+        <Line Text="就掌握在……">
+          <Timing Start="23537" End="23653" />
+        </Line>
+        <Line Text="他的手中">
+          <Timing Start="23676" End="23820" />
+        </Line>
+        <Line Text="[C=117]不過……">
+          <Timing Start="23920" End="24000" />
+        </Line>
+        <Line Text="[C=117]你會來到這裡，">
+          <Timing Start="24100" End="24261" />
+        </Line>
+        <Line Text="也許是&lt;I=R=精靈|ni'ii'shi'a&gt;的指引吧">
+          <Timing Start="24318" End="24423" />
+        </Line>
+        <Line Text="[C=117]如果我的「孩子們」">
+          <Timing Start="24610" End="24768" />
+        </Line>
+        <Line Text="破壞了">
+          <Timing Start="24816" End="24984" />
+        </Line>
+        <Line Text="世界的&lt;I=R=均衡|hozho&gt;……">
+          <Timing Start="25053" End="25160" />
+        </Line>
+        <Line Text="[C=117]那麼自然就得">
+          <Timing Start="25343" End="25495" />
+        </Line>
+        <Line Text="由我來負責善後">
+          <Timing Start="25540" End="25695" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2708133756" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="[C=13]告訴我要如何對抗這種蟲">
+          <Timing Start="283" End="410" />
+        </Line>
+        <Line Text="[C=117]答案就在牠身上帶有的某種微生物">
+          <Timing Start="773" End="1196" />
+        </Line>
+        <Line Text="[C=117]牠會將雄性的寄生蟲轉化為雌性……">
+          <Timing Start="1310" End="1670" />
+        </Line>
+        <Line Text="[C=117]……讓牠們無法繼續繁衍">
+          <Timing Start="1800" End="1996" />
+        </Line>
+        <Line Text="[C=117]簡單來說，就是「寄生蟲身上的寄生蟲」">
+          <Timing Start="2176" End="2416" />
+        </Line>
+        <Line Text="[C=117]不過……">
+          <Timing Start="2586" End="2696" />
+        </Line>
+        <Line Text="這種微生物不只會影響寄生蟲">
+          <Timing Start="2776" End="3061" />
+        </Line>
+        <Line Text="就連寄生蟲的宿主也會一併遭到影響">
+          <Timing Start="3221" End="3483" />
+        </Line>
+        <Line Text="[C=117]雖然牠可以阻止感染，">
+          <Timing Start="3513" End="3729" />
+        </Line>
+        <Line Text="但你或你手下的人們，">
+          <Timing Start="3829" End="4006" />
+        </Line>
+        <Line Text="都將無法生育">
+          <Timing Start="4080" End="4380" />
+        </Line>
+        <Line Text="[C=117]這就是讓你能再次開口說話的代價">
+          <Timing Start="4586" End="4953" />
+        </Line>
+        <Line Text="[C=13]剛才那些怪傢伙……">
+          <Timing Start="5693" End="5886" />
+        </Line>
+        <Line Text="也都是你的「孩子們」的傑作？">
+          <Timing Start="5946" End="6160" />
+        </Line>
+        <Line Text="[C=117]那是有別於聲帶寄生蟲的蟲株">
+          <Timing Start="6363" End="6722" />
+        </Line>
+        <Line Text="我叫牠們「&lt;I=R=覆蓋者|the one that covers&gt;」">
+          <Timing Start="6789" End="7056" />
+        </Line>
+        <Line Text="[C=117]牠們會代替宿主的皮膚，">
+          <Timing Start="7313" End="7539" />
+        </Line>
+        <Line Text="在吸取養分的同時，">
+          <Timing Start="7606" End="7759" />
+        </Line>
+        <Line Text="賦予宿主力量">
+          <Timing Start="7793" End="8006" />
+        </Line>
+        <Line Text="[C=117]但是，我事前並不曉得">
+          <Timing Start="8110" End="8244" />
+        </Line>
+        <Line Text="那些人遭到感染">
+          <Timing Start="8298" End="8513" />
+        </Line>
+        <Line Text="[C=117]他們都被迫服從他……">
+          <Timing Start="8853" End="9093" />
+        </Line>
+        <Line Text="[C=117]前來竊取我的研究成果">
+          <Timing Start="9310" End="9550" />
+        </Line>
+        <Line Text="[C=117]你看到他們的車了沒？">
+          <Timing Start="10056" End="10294" />
+        </Line>
+        <Line Text="[C=15]那些&lt;I=R=鈾精礦|yellowcake&gt;……">
+          <Timing Start="10376" End="10457" />
+        </Line>
+        <Line Text="[C=13]我們曾經逮到過一輛他們護衛的車輛&#xD;&#xA;上面的貨物是某種礦石">
+          <Timing Start="10460" End="10858" />
+        </Line>
+        <Line Text="[C=117]後來那些貨物……">
+          <Timing Start="10860" End="11021" />
+        </Line>
+        <Line Text="那些&lt;I=R=金屬古菌|metallic archaea&gt;怎麼了？">
+          <Timing Start="11041" End="11183" />
+        </Line>
+        <Line Text="[C=28]前方出現氣體！">
+          <Timing Start="11630" End="11753" />
+        </Line>
+        <Line Text="[C=117]是他們！？">
+          <Timing Start="12156" End="12263" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2750430737" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="洋房有複數個入口……">
+          <Timing Start="0" End="159" />
+        </Line>
+        <Line Text="你打算怎麼潛進去？">
+          <Timing Start="206" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2768966241" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="保持警覺">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2783077177" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="因此村民們沒人敢靠近那個地方">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2790886403" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="牠會將雄性的寄生蟲轉化為雌性……">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2792295068" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="連個人影都沒有">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2834432229" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="之後生下的大量幼蟲，">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="會以宿主的肺作為食物……" />
+      </Lines>
+    </Entry>
+    <Entry Id="2837900371" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="太精彩了，Boss">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2868777520" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="但我們還是有機會能成功的&#xD;&#xA;拿出你的實力來就行了，Boss">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2878426188" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="小心">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2887269511" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=在任務中失蹤|MIA&gt;的諜報小組人員也都被埋在那裡嗎？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2915902637" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="我手下的人感染了那玩意。要怎樣才能治──">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2934375312" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="那是有別於聲帶寄生蟲的蟲株">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="我叫牠們「&lt;I=R=覆蓋者|the one that covers&gt;」" />
+      </Lines>
+    </Entry>
+    <Entry Id="2941698877" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="離那棟洋房不遠了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2957492349" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="到了這個階段……">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="2991708658" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="有一個辦法可以抑止發作，">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3023098019" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="你的手下感染的是一種寄生蟲">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3026605386" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="保持警戒">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3047577757" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="Boss……">
+          <Timing Start="0" End="59" />
+        </Line>
+        <Line Text="請去和那個叫&lt;I=R=譯碼者|Code Talker&gt;的老人接觸吧">
+          <Timing Start="89" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3086274803" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="他們已經知道你解決掉那幾個骷髏部隊士兵了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3101411674" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="找別的方法進去吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3104453783" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="骷髏部隊的狙擊手……">
+          <Timing Start="0" End="94" />
+        </Line>
+        <Line Text="她還沒有發現你">
+          <Timing Start="100" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3111556377" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="我們得把他活著帶回來啊！">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3120856091" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="你在說什──">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3122591453" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="簡單來說，就是「寄生蟲身上的寄生蟲」">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3142882738" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="這樣一來我們的弟兄也能安息了">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3169792722" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="事到如今，趕也沒用">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3177134713" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="那個人偷走了我封存起來的蟲……">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="迫使我為他做了那些可怕的事……" />
+      </Lines>
+    </Entry>
+    <Entry Id="3216962791" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="小心點">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3256698622" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="這是牠的幼蟲">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3262759492" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="他們都被迫服從他……">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3271069516" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="看起來很眼熟嗎？">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3272345846" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="而所謂「特定的聲響」……">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3282990413" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="……讓牠們無法繼續繁衍">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3297688347" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="別讓目標涉險">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3310326116" Priority="29" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="如此一來他們終於可以光明正大地進行戒備">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3342861711" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="他想必過著奢華的生活……">
+          <Timing Start="0" End="208" />
+        </Line>
+        <Line Text="直到被政府誣陷而遭殺害為止">
+          <Timing Start="261" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3356430022" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="找出並回收他吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3384427591" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="那就是目標，">
+          <Timing Start="0" End="98" />
+        </Line>
+        <Line Text="&lt;I=R=譯碼者|Code Talker&gt;">
+          <Timing Start="130" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3409932416" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="你就站在那棟洋房前了">
+          <Timing Start="0" End="126" />
+        </Line>
+        <Line Text="目標近在咫尺&#xD;&#xA;小心行事">
+          <Timing Start="150" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3426256470" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="你為自己爭取到了一點時間">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="可以開口了" />
+      </Lines>
+    </Entry>
+    <Entry Id="3445477837" Priority="30" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="看起來他身邊的戒備挺森嚴的……">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3449047136" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="要不要試著抓一個人來逼問看看？">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3492972382" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="可惡……">
+          <Timing Start="0" End="61" />
+        </Line>
+        <Line Text="所以背後果然是Cipher在搞鬼！">
+          <Timing Start="114" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3533159113" Priority="2" Flags="1024" CharacterId="28" AdditionalLength="0">
+      <Lines>
+        <Line Text="前方出現氣體！">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3585140329" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="我有不好的預感">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3641410298" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="留意背後">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3660498070" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="骷髏部隊的狙擊手……">
+          <Timing Start="0" End="182" />
+        </Line>
+        <Line Text="所以他們已經料到我們會來了">
+          <Timing Start="182" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3691042857" Priority="9" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="目標就在這棟洋房中的某處">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3691364809" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="靜靜等著看對方的下一步吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3721466960" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="沒有任何狙擊手的動靜……">
+          <Timing Start="0" End="134" />
+        </Line>
+        <Line Text="他們放棄了嗎？">
+          <Timing Start="176" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3728337697" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="那是洋房的警備計畫書">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3752695832" Priority="6" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="去和目標「&lt;I=R=譯碼者|Code Talker&gt;」接觸">
+          <Timing Start="0" End="240" />
+        </Line>
+        <Line Text="如果需要他才能治療那種病，&#xD;&#xA;就把他回收到母基地來">
+          <Timing Start="284" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3759177726" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="警衛的行動有點古怪。看起來……">
+          <Timing Start="0" End="179" />
+        </Line>
+        <Line Text="就像傀儡一樣">
+          <Timing Start="179" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3810044214" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="他就是那個知道如何治療&#xD;&#xA;在母基地中肆虐著的傳染病的人">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3824792587" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="不能讓他們解決掉目標&#xD;&#xA;提高警覺吧">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3920850730" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="可惡！">
+          <Timing Start="0" End="26" />
+        </Line>
+        <Line Text="他們控制了那些士兵">
+          <Timing Start="27" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="3942884670" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="就是「語言」">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4028187732" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="也許是骷髏部隊幹的好事">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4044360739" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="&lt;I=R=零風險保安|Zero Risk Security&gt;的士兵……">
+          <Timing Start="0" End="138" />
+        </Line>
+        <Line Text="跟在草原區幫Cipher護送貨物的&#xD;&#xA;是同一夥人……">
+          <Timing Start="143" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4048622468" Priority="2" Flags="1024" CharacterId="13" AdditionalLength="0">
+      <Lines>
+        <Line Text="剛才那些怪傢伙……">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="也都是你的「孩子們」的傑作？" />
+      </Lines>
+    </Entry>
+    <Entry Id="4064607020" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="導致宿主死亡">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4066883854" Priority="25" Flags="512" CharacterId="15" AdditionalLength="0">
+      <Lines>
+        <Line Text="不管是搭直昇機或走陸路都可以">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4083097272" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="西北方的路線被裝甲車擋住了">
+          <Timing Start="0" End="246" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4095431050" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="這就是讓你能再次開口說話的代價">
+          <Timing Start="0" End="600" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4120172531" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="成長為成體之後，">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="牠們便會尋找伴侶" />
+      </Lines>
+    </Entry>
+    <Entry Id="4160091469" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="看見沒？">
+          <Timing Start="0" End="137" />
+        </Line>
+        <Line Text="那個狙擊手憑空消失了……">
+          <Timing Start="137" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4167074648" Priority="9" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="你正在護衛&lt;I=R=重要目標|HVT&gt;&#xD;&#xA;別心存僥倖">
+          <Timing Start="0" End="164" />
+        </Line>
+        <Line Text="">
+          <Timing Start="164" End="328" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4169551978" Priority="6" Flags="512" CharacterId="16" AdditionalLength="0">
+      <Lines>
+        <Line Text="他們或許知道目標的確切所在地">
+          <Timing Start="0" End="0" />
+        </Line>
+      </Lines>
+    </Entry>
+    <Entry Id="4189502012" Priority="2" Flags="1024" CharacterId="117" AdditionalLength="0">
+      <Lines>
+        <Line Text="牠們會鑽進人類的咽喉，&#xD;&#xA;附著在聲帶上">
+          <Timing Start="0" End="600" />
+        </Line>
+        <Line Text="牠們可以完美無瑕地&#xD;&#xA;針對宿主的聲帶黏膜進行擬態" />
+        <Line Text="兩者間完全分不出差別" />
+      </Lines>
+    </Entry>
+  </Entries>
+</SubpFile>
